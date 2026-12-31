@@ -9,15 +9,15 @@ ano: "2025"
 revogada: null
 versao_texto: "publicação original"
 extrator: "geometria-colunas-v2"
-sha256_classificador: "67e09d023142ac880fff821625376b0b5c145a18430c00ab5f7d05e0c45f1833"
-sha256_extrator: "b0ada6127bdc5ec29da6e8087a8f1c6195e6cb0aefc2071f4962df23c73a3c94"
+sha256_classificador: "8e5d18199008420932d40314d571378f67321cc2cd642df9b348b6fdf3ee1753"
+sha256_extrator: "b430d0546a6b600eadc8f8c2d42381bd7316cf71779fe73b23f98bbb26804826"
 sha256_pdf: "f12da98f5d70387c969f0d48d68fe624748743844cf57f9085500a9c6d364e8e"
-sha256_texto_pdf: "f3c7ea086f1c144f504bd569fd25dbd60747392af7842d976771d78a1978fdf0"
+sha256_texto_pdf: "d95d30892f52bdfa79fa9c43a7bfd97a698d88135ed896424e9a34c9360b5c58"
 publicacao: "Diário Oficial de 02/01/2026"
 data_publicacao: 2026-01-02
 codigo_identificador: "37FD79E4"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_110045_2025-12-31_40b8ae0996483314e8d5894679ff676b.pdf"
-baixado_em: 2026-10-16
+baixado_em: 2026-12-31
 ---
 # LEI MUNICIPAL Nº 4.044 DE 31 DE DEZEMBRO DE 2025
 
@@ -39,36 +39,26 @@ Art.  1º  É  criada,  na  estrutura  administrativa  básica  do  Executivo
 Municipal, constante na Lei Municipal nº 2.709 de 24 de agosto de
 2017,   a   Secretaria   Municipal   de   Cultura,   Turismo,   Esporte   e
 Desenvolvimento Econômico, com as seguintes atribuições:
-–
-I    promover a proteção e defesa dos interesses culturais e turísticos
+I – promover a proteção e defesa dos interesses culturais e turísticos
 do Município;
-–
-II       promover   a   valorização   dos   elementos   natureza,   tradição,
+II  –   promover   a   valorização   dos   elementos   natureza,   tradição,
 costumes,  manifestações  culturais  e  outras  que  constituam  atração
 turística;
-–
-III      estimular  a  iniciativa  privada  no  sentido  do  incremento  do
+III  –  estimular  a  iniciativa  privada  no  sentido  do  incremento  do
 turismo;
-–
-IV      promover  a  realização  de  festividades  de  cunho  artístico  e
+IV  –  promover  a  realização  de  festividades  de  cunho  artístico  e
 folclórico que, por sua importância e proporção, tenham influência na
 movimentação turística;
-–
-V     fiscalizar hotéis, restaurantes, pousadas, campings e paradouros
+V –  fiscalizar hotéis, restaurantes, pousadas, campings e paradouros
 para fins turísticos;
-–
-VI     promover  e  fomentar  o  aproveitamento  de  recursos  naturais,
+VI –  promover  e  fomentar  o  aproveitamento  de  recursos  naturais,
 como parques, montanhas, vales e bosques do Município;
-–
-VII      organizar  o  cadastro  de  entidades  culturais  e  turísticas  do
+VII  –  organizar  o  cadastro  de  entidades  culturais  e  turísticas  do
 Município;
-–
-VIII    executar outras tarefas correlatas.
-–
-IX     apoiar  e  incentivar  à  produção,  difusão  e  circulação  dos  bens
+VIII – executar outras tarefas correlatas.
+IX –  apoiar  e  incentivar  à  produção,  difusão  e  circulação  dos  bens
 culturais;
-–
-X       promover   o   acesso   ao   patrimônio   cultural   do   Município,
+X  –   promover   o   acesso   ao   patrimônio   cultural   do   Município,
 entendendo-se  como  tal  o  patrimônio  natural  e  os  bens de  natureza
 material e imaterial, portadores de referências à identidade, à ação e à
 memória dos diferentes grupos formadores da sociedade são-pedrense,
@@ -82,64 +72,45 @@ públicas, artísticas e culturais;
 e)  os  conjuntos  urbanos  e  sítios  de  valor  históricos,  paisagísticos,
 artísticos  arqueológicos,  científicos  e  ecológicos,  paleontológico  e
 paleobotânico.
-–
-XI      Promover  eventos  esportivos,  a  valorização  do  esporte,  e  a
+XI  –  Promover  eventos  esportivos,  a  valorização  do  esporte,  e  a
 realização de eventos desportivos no Município, bem como fomentar
 o desenvolvimento de diferentes modalidades esportivas;
-–
-XII    Executar a política de desporto e turismo;
-–
-XIII    Elaborar estudos e políticas de investimentos do Município na
+XII – Executar a política de desporto e turismo;
+XIII – Elaborar estudos e políticas de investimentos do Município na
 área  esportiva;  elaborar  o  calendário  de  eventos  desportivos  no
 Município; formular as políticas para o incentivo ao desporto amador;
-–
-XIV    Correlacionar as atividades desportivas e turísticas, salientando
+XIV – Correlacionar as atividades desportivas e turísticas, salientando
 principalmente as datas comemorativas;
-–
-XV    Incentivar a realização de festividades populares;
-–
-XVI     Efetuar campanhas de divulgação, visando a conscientização
+XV – Incentivar a realização de festividades populares;
+XVI – Efetuar campanhas de divulgação, visando a conscientização
 da população das vantagens do desenvolvimento do turismo;
-–
-XVII    Manter permanente contato com proprietários de hotéis, bares
+XVII – Manter permanente contato com proprietários de hotéis, bares
 e restaurantes, visando proporcionar aos turistas melhores condições
 de atendimento;
-–
-XVIII    Articular-se com órgãos federais e estaduais de turismo a fim
+XVIII – Articular-se com órgãos federais e estaduais de turismo a fim
 de estabelecer planos de mútuo interesse;
-–
-XIX       Planejar,  coordenar  e  executar  políticas  de  fomento  ao
+XIX  –  Planejar,  coordenar  e  executar  políticas  de  fomento  ao
 desenvolvimento econômico local;
-–
-XX    Estimular o empreendedorismo, a inovação, a formalização de
+XX – Estimular o empreendedorismo, a inovação, a formalização de
 negócios e a geração de emprego e renda;
-–
-XXI     Apoiar  e  fortalecer  o  comércio,  a  indústria,  os  serviços,  o
+XXI –  Apoiar  e  fortalecer  o  comércio,  a  indústria,  os  serviços,  o
 agronegócio, a economia solidária e os arranjos produtivos locais;
-–
-XXII    Promover a atração de investimentos e a instalação de novos
+XXII – Promover a atração de investimentos e a instalação de novos
 empreendimentos no Município;
-–
-XXIII         Apoiar    a    qualificação    profissional,    a    capacitação
+XXIII   –    Apoiar    a    qualificação    profissional,    a    capacitação
 empreendedora e o desenvolvimento de competências da população;
-–
-XXIV    Estimular parcerias com instituições públicas e privadas para
+XXIV – Estimular parcerias com instituições públicas e privadas para
 o fortalecimento do ambiente de negócios;
-–
-XXV    Promover políticas de desenvolvimento territorial sustentável,
+XXV – Promover políticas de desenvolvimento territorial sustentável,
 inclusão produtiva e diversificação da base econômica municipal.
-–
-XXVI      Incentivar  iniciativas  baseadas  na  criatividade,  inovação,
+XXVI  –  Incentivar  iniciativas  baseadas  na  criatividade,  inovação,
 tecnologia, cultura e identidade local;
-–
-XXVII      Estimular  a  profissionalização  e  a  geração  de  renda  de
+XXVII  –  Estimular  a  profissionalização  e  a  geração  de  renda  de
 agentes   culturais,   artistas,   artesãos,   produtores   e   trabalhadores
 criativos;
-–
-XXVIII      Integrar  a  economia  criativa  às  estratégias  de  turismo,
+XXVIII  –  Integrar  a  economia  criativa  às  estratégias  de  turismo,
 cultura e desenvolvimento econômico;
-–
-XXIX     Desenvolver programas, projetos e parcerias que articulem
+XXIX –  Desenvolver programas, projetos e parcerias que articulem
 cultura, tecnologia, inovação e economia local de forma sustentável.
 Art. 2º Altera o caput e o inciso III do Parágrafo único do Art. 1º,
 altera o inciso VII e insere o inciso XI no art. 2º, altera o art. 10, todos
@@ -226,8 +197,7 @@ secretários, fixado em lei;
 Art.  5º  Extingue  do  quadro  de  Funções  Gratificadas  constante  no
 Anexo II, Lei Municipal nº 314/1990 o cargo de Diretor de Turismo;
 Art. 6º Os seguintes cargos já existentes no atual Grupo IV, do Anexo
-–
-II,  da  Lei  Municipal  nº  314/1990,  passam  a  integrar  o  Grupo  X
+II,  da  Lei  Municipal  nº  314/1990,  passam  a  integrar  o  Grupo  X –
 Secretaria Municipal de Cultura, Turismo, Esporte e Desenvolvimento
 Econômico, os quais cumprirão as atribuições descritas nos Anexos da
 Lei Municipal nº 314/1990 e nos Anexos desta Lei.

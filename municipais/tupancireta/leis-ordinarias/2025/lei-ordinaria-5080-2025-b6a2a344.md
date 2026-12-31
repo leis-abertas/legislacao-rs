@@ -9,23 +9,21 @@ ano: "2025"
 revogada: null
 versao_texto: "publicação original"
 extrator: "geometria-colunas-v2"
-sha256_classificador: "67e09d023142ac880fff821625376b0b5c145a18430c00ab5f7d05e0c45f1833"
-sha256_extrator: "b0ada6127bdc5ec29da6e8087a8f1c6195e6cb0aefc2071f4962df23c73a3c94"
+sha256_classificador: "8e5d18199008420932d40314d571378f67321cc2cd642df9b348b6fdf3ee1753"
+sha256_extrator: "b430d0546a6b600eadc8f8c2d42381bd7316cf71779fe73b23f98bbb26804826"
 sha256_pdf: "f12da98f5d70387c969f0d48d68fe624748743844cf57f9085500a9c6d364e8e"
-sha256_texto_pdf: "f3c7ea086f1c144f504bd569fd25dbd60747392af7842d976771d78a1978fdf0"
+sha256_texto_pdf: "d95d30892f52bdfa79fa9c43a7bfd97a698d88135ed896424e9a34c9360b5c58"
 publicacao: "Diário Oficial de 02/01/2026"
 data_publicacao: 2026-01-02
 codigo_identificador: "B6A2A344"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_110045_2025-12-31_40b8ae0996483314e8d5894679ff676b.pdf"
-baixado_em: 2026-10-16
+baixado_em: 2026-12-31
 ---
 # LEI ORDINÁRIA Nº 5080 DE 31 DE DEZEMBRO DE 2025
 
 LEI ORDINÁRIA Nº 5080 DE 31 DE DEZEMBRO DE 2025
-–             –
-Ratifica o Termo de Convênio     Serviços     Parcela
-–
-Única    FPE nº 3239/2025, celebrado entre o Estado
+Ratifica o Termo de Convênio – Serviços – Parcela
+Única – FPE nº 3239/2025, celebrado entre o Estado
 do Rio Grande do Sul, por intermédio da Secretaria
 de  Trabalho  e  Desenvolvimento  Profissional,  e  o
 Município     de     Tupanciretã/RS,     e     dá     outras
@@ -36,15 +34,13 @@ Municipal e demais fontes do Estado Democrático de Direito,
 FAZ SABER, que a Câmara Municipal de Vereadores aprovou e eu
 sanciono e promulgo a seguinte Lei Ordinária:
 Art.  1º  Fica  ratificado,  para  que  produza  seus  jurídicos  e  legais
-–             –                   –
-efeitos, o Termo de Convênio     Serviços     Parcela Única     FPE nº
+efeitos, o Termo de Convênio – Serviços – Parcela Única – FPE nº
 3239/2025,  celebrado  entre  o  Estado  do  Rio  Grande  do  Sul,  por
 intermédio da Secretaria de Trabalho e Desenvolvimento Profissional,
 e  o  Município  de  Tupanciretã,  que  tem  por  objeto  a  oferta  de
 qualificação   e   capacitação   profissional,   visando   à   recuperação
 socioeconômica  do  Estado,  em  conformidade  com  as  diretrizes  do
-–
-Programa   RS   Qualificação         Recomeçar,   conforme   Processo
+Programa   RS   Qualificação   –   Recomeçar,   conforme   Processo
 Administrativo nº 25/3200-0000823-0.
 Art.  2º  A  ratificação  prevista  no  artigo  anterior  abrange  todas  as
 cláusulas,  obrigações,  condições  e  anexos  que  compõem  o  referido
