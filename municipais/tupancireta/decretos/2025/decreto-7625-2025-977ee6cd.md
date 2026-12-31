@@ -10,7 +10,7 @@ revogada: null
 versao_texto: "publicação original"
 extrator: "geometria-colunas-v2"
 sha256_classificador: "d882ada1894a8837e343d5c80285b67c82ea5d22f7d74d6c02d9a19dd9d80175"
-sha256_extrator: "4651fe55fbe389539d6037bbb06efafe66f8cb302b5e9085b3e6b2f19b283907"
+sha256_extrator: "b0ada6127bdc5ec29da6e8087a8f1c6195e6cb0aefc2071f4962df23c73a3c94"
 sha256_pdf: "f12da98f5d70387c969f0d48d68fe624748743844cf57f9085500a9c6d364e8e"
 sha256_texto_pdf: "f3c7ea086f1c144f504bd569fd25dbd60747392af7842d976771d78a1978fdf0"
 publicacao: "Diário Oficial de 02/01/2026"
