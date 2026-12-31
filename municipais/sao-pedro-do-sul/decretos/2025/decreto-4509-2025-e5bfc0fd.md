@@ -9,15 +9,15 @@ ano: "2025"
 revogada: null
 versao_texto: "publicação original"
 extrator: "geometria-colunas-v2"
-sha256_classificador: "67e09d023142ac880fff821625376b0b5c145a18430c00ab5f7d05e0c45f1833"
-sha256_extrator: "b0ada6127bdc5ec29da6e8087a8f1c6195e6cb0aefc2071f4962df23c73a3c94"
+sha256_classificador: "8e5d18199008420932d40314d571378f67321cc2cd642df9b348b6fdf3ee1753"
+sha256_extrator: "b430d0546a6b600eadc8f8c2d42381bd7316cf71779fe73b23f98bbb26804826"
 sha256_pdf: "f12da98f5d70387c969f0d48d68fe624748743844cf57f9085500a9c6d364e8e"
-sha256_texto_pdf: "f3c7ea086f1c144f504bd569fd25dbd60747392af7842d976771d78a1978fdf0"
+sha256_texto_pdf: "d95d30892f52bdfa79fa9c43a7bfd97a698d88135ed896424e9a34c9360b5c58"
 publicacao: "Diário Oficial de 02/01/2026"
 data_publicacao: 2026-01-02
 codigo_identificador: "E5BFC0FD"
 fonte: "https://www-storage.voxtecnologia.com.br/?m=sigpub.publicacao&f=159&i=publicado_110045_2025-12-31_40b8ae0996483314e8d5894679ff676b.pdf"
-baixado_em: 2026-10-16
+baixado_em: 2026-12-31
 ---
 # DECRETO MUNICIPAL Nº 4.509 DE 31 DE DEZEMBRO DE 2025.
 
@@ -46,10 +46,8 @@ Art. 2º O crédito especial será coberto pela redução de dotações do orça
 319011                   VENCIMENTOS E VANTAGENS FIXAS PESSOAL CIVIL                        R$ 7.322,46
 Total                        R$ 7.322,46
 Art.  3º  Autoriza  o  remanejamento  de  unidades  orçamentárias  dentro  do  Orçamento  do  Município  para  o  Exercício  de  2026,  constante  da  Lei
-–                        –
-Municipal n° 4.028, de 03 de Dezembro de 2025, que deixarão de estar vinculadas aos órgãos 03    Secretaria Municipal de Administração e 08
-–
-Secretaria Municipal de Agricultura, Desenvolvimento Econômico e Meio Ambiente, e passarão a se vincular ao órgão 10    Secretaria Municipal de
+Municipal n° 4.028, de 03 de Dezembro de 2025, que deixarão de estar vinculadas aos órgãos 03 – Secretaria Municipal de Administração e 08 –
+Secretaria Municipal de Agricultura, Desenvolvimento Econômico e Meio Ambiente, e passarão a se vincular ao órgão 10 – Secretaria Municipal de
 Cultura, Turismo, Esporte e Desenvolvimento, como segue:
 10                      ÓRGÃO: SECRETARIA MUNICIPAL DE CULTURA, TURISMO, ESPORTE E DESENVOLVIMENTO ECONÔMICO
 1001                  UNIDADE: SECRETARIA MUNICIPAL DE CULTURA, TURISMO, ESPORTE E DESENVOLVIMENTO ECONÔMICO
