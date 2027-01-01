@@ -18,16 +18,16 @@ baixado_em: 2026-10-15
 
 LEI COMPLEMENTAR Nº 177, DE 25 DE MARÇO DE 2026
 Inclui dispositivo a Lei nº Lei nº 377, de 22 de
-dezembro de 2000, que ―INSTITUI O CÓDIGO DE
+dezembro de 2000, que “INSTITUI O CÓDIGO DE
 MEIO AMBIENTE E DE POSTURAS DO
 MUNICÍPIO DE XANGRI-LÁ, E DÁ OUTRAS
-PROVIDÊNCIAS‖.
+PROVIDÊNCIAS”.
 O PREFEITO MUNICIPAL DE XANGRI-LÁ, faz saber que a
 Câmara de Vereadores aprovou e eu, em cumprimento ao art. 61, IV
 da Lei Orgânica do Município, sanciono a seguinte Lei
 Complementar:
 Art. 1º. Fica incluído o §6º e §7º ao artigo 89 da Lei nº 377, de 2 de
-dezembro de 2000, que ―INSTITUI O CÓDIGO DE MEIO
+dezembro de 2000, que “INSTITUI O CÓDIGO DE MEIO
 
 Publicado por:
 Carina Rute Scotti

@@ -33,8 +33,8 @@ Geral: Carga horária semanal de 40 horas.
 LEI MUNICIPAL Nº 4020/2026
 Cria o Cargo de Coordenador da Atenção Básica na
 Secretaria Municipal de Saúde e altera a Lei
-Municipal nº 776/2003 que ―dispõe sobre os quadros
-e funções públicas do Município‖.
+Municipal nº 776/2003 que “dispõe sobre os quadros
+e funções públicas do Município”.
 SERGIO LUÍS NEUBERGER, PREFEITO MUNICIPAL DE
 AUGUSTO PESTANA/RS, usando das atribuições que me são
 conferidas por lei, faço saber que a Câmara Municipal de Vereadores

@@ -21,7 +21,7 @@ LEI Nº 4.923, DE 04 DE MAIO DE 2026
 FIRMADO EM:
 06/05/2026
 
-Institui o Programa ―Antes
+Institui o Programa “Antes
 no Município de Guaíba.
 
 Glorinha, 06 de maio de 2026.

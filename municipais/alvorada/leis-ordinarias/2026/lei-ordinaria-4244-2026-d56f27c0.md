@@ -17,13 +17,13 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 4.244, DE SEIS DE MARÇO DE 2026.
 
 LEI MUNICIPAL Nº 4.244, DE SEIS DE MARÇO DE 2026.
-―AUTORIZA
+“AUTORIZA
 O
 PODER
 EXECUTIVO
 MUNICIPAL A ABRIR CRÉDITO ESPECIAL NO
 VALOR DE R$ 182.000,00 (CENTO E OITENTA E
-DOIS MIL REAIS).‖
+DOIS MIL REAIS).”
 Art. 1°. O Fica autorizado o Poder Executivo Municipal a abrir
 Crédito Especial no valor de R$ 182.000,00 (cento e oitenta e dois mil
 reais), para as seguintes dotações orçamentárias:

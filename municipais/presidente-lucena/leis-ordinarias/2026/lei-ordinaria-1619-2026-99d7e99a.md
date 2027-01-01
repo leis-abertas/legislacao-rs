@@ -163,7 +163,7 @@ Pelo serviço acima mencionado e prestado, o Contratado(a)
 perceberá a quantia de R$2.055,17 (dois mil e cinquenta e cinco
 reais e dezessete centavos), pagos em moeda corrente nacional,
 conforme os demais servidores públicos.
-§1º O valor estabelecido no ―caput‖ deste artigo será reajustado na
+§1º O valor estabelecido no “caput” deste artigo será reajustado na
 mesma data e índice que o dos vencimentos e vantagens dos
 servidores públicos municipais.
 §2º O valor estabelecido terá um acréscimo de 40% (quarenta por

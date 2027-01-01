@@ -22,13 +22,13 @@ do Rio Grande do Sul, em cumprimento ao disposto no art. 58 da Lei
 Orgânica do Município. FAÇO SABER que o Poder Legislativo
 aprovou e eu sanciono e promulgo a seguinte Lei: Art. 1º §1º do art. 1º
 da Lei Municipal nº 5.041/2022 passa a vigorar com a seguinte
-redação: municipal: ... ―§ 1º Ficam reservadas às pessoas com
+redação: municipal: ... “§ 1º Ficam reservadas às pessoas com
 deficiência, no âmbito da administração pública I – A cada 10 (dez)
 vagas abertas em concursos públicos, processos seletivos ou
 programas de estágio, 1 (uma) será destinada a pessoa com
 deficiência; II – Quando o número de vagas for inferior a 10 (dez),
 será assegurado o percentual de 20% (vinte por cento) para candidatos
-com deficiência.‖ ... Art. 2° Esta Lei entra em vigor na data de sua
+com deficiência.” ... Art. 2° Esta Lei entra em vigor na data de sua
 publicação.
 Gabinete do Prefeito de Bom Retiro do Sul, 01 de outubro de 2025.
 CELSO PAZUCH

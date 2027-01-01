@@ -20,9 +20,9 @@ LEI COMPLEMENTAR Nº 165, DE 10 DE MARÇO DE 2026
 
 FAÇO SABER que a Câmara Municipal aprovou e eu sanciono e
 promulgo a seguinte Lei:
-Art. 1.º A alínea ―b‖, do art. 134, da Lei Complementar n.º 035, de 7
+Art. 1.º A alínea “b”, do art. 134, da Lei Complementar n.º 035, de 7
 de outubro de 2005, passa a vigorar com a seguinte redação:
-―b)a de um cargo de professor com outro de qualquer natureza;"
+“b)a de um cargo de professor com outro de qualquer natureza;"
 Art. 2.º Esta Lei Complementar entra em vigor na data de sua
 publicação.
 Santo Antônio da Patrulha, 10 de março de 2026.

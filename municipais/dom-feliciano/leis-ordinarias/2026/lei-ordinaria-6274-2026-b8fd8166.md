@@ -25,7 +25,7 @@ Eldorado do Sul, 22 de abril de 2026.
 Autoriza o Poder Executivo Municipal a
 repassar/doar o valor de R$ 13.871,00 (treze mil e
 oitocentos e setenta e um reais), para a realização da
-Cavalgada ―8ª Cavalgada Tia Noeca Mendes‖, e dá
+Cavalgada “8ª Cavalgada Tia Noeca Mendes”, e dá
 outras providências.
 
 JULIANA DIAS FAGUNDES CARVALHO

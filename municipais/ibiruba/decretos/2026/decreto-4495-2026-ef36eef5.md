@@ -17,16 +17,16 @@ baixado_em: 2026-10-15
 # DECRETO MUNICIPAL Nº 4.495 DE 22 DE JANEIRO DE 2026.
 
 DECRETO MUNICIPAL Nº 4.495 DE 22 DE JANEIRO DE 2026.
-―ALTERA O DECRETO MUNICIPAL Nº 4.191,
+“ALTERA O DECRETO MUNICIPAL Nº 4.191,
 DE 14 DE JULHO DE 2023, NO DISPOSITIVO
-QUE MENCIONA.‖
+QUE MENCIONA.”
 LUIS HENRIQUE VEDOVATO, PREFEITO MUNICIPAL DE
 IMBÉ, ESTADO DO RIO GRANDE DO SUL, no uso de suas
 atribuições legais que lhe são conferidas pela Lei Orgânica Municipal,
 DECRETA:
 Art. 1º Fica alterado o Art. 5º do Decreto Municipal nº 4.191, de 14
 de julho de 2023, que passa a vigorar com a seguinte redação:
-―Art. 5º Compete ao servidor responsável pela elaboração do Estudo
+“Art. 5º Compete ao servidor responsável pela elaboração do Estudo
 Técnico Preliminar - ETP, no caso de inexigibilidade de licitação, a
 adoção de providências que assegurem a veracidade dos documentos
 e das assinaturas dos anexos ao ETP, em especial do documento de

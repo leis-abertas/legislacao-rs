@@ -20,7 +20,7 @@ DECRETO MUNICIPAL N° 004/2026 DE 06 DE JANEIRO DE
 2026
 DECRETO MUNICIPAL N° 004/2026 DE 06 DE JANEIRO DE
 2026
-―REGULAMENTA O PROGRAMA DE FOMENTO
+“REGULAMENTA O PROGRAMA DE FOMENTO
 E VALORIZAÇÃO DO COMÉRCIO LOCAL E DO
 ESTÍMULO À EMISSÃO DE NOTAS FISCAIS,
 VISANDO O AUMENTO DA ARRECADAÇÃO
@@ -30,7 +30,7 @@ PELA
 LEI
 MUNICIPAL Nº 952/2005, DE 30 DE SETEMBRO
 DE 2005 E LEI MUNICIPAL Nº 1009/2006 DE
-12/09/2006 E DÁ OUTRAS PROVIDÊNCIAS‖
+12/09/2006 E DÁ OUTRAS PROVIDÊNCIAS”
 FÁBIO LUCIANO SCHAKOFSKI, Prefeito Municipal de
 Alegria, Estado do Rio Grande do Sul, no uso de suas atribuições
 legais e, de conformidade com artigo 3º da Lei Municipal nº 952 de 30
@@ -79,7 +79,7 @@ direito à premiação, os beneficiários que apresentarem documentos
 constantes no artigo 4º do presente Decreto, até a data de 13 de
 dezembro de 2026.
 Art. 7º - Os sorteios, destinados à premiação, serão realizados por
-meio da plataforma online ―SORTEADOR‖, em três datas diversas,
+meio da plataforma online “SORTEADOR”, em três datas diversas,
 nos meses de junho, setembro e dezembro, em ato público, sendo
 divulgado o horário e as datas do sorteio, através das redes sociais da
 Prefeitura Municipal de Alegria. O primeiro e o segundo sorteio

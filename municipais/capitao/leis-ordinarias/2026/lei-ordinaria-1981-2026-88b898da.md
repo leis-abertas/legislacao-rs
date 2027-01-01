@@ -64,7 +64,7 @@ obrigatórias;
 h) O projeto urbanístico seja apresentado e justificado pelo
 responsável técnico, acompanhado de estudo demonstrativo que
 comprove que a redução não acarretará prejuízo à mobilidade, à
-segurança viária ou ao interesse público.‖
+segurança viária ou ao interesse público.”
 Art. 2º Permanecem inalterados os demais artigos da Lei Municipal nº
 100/1995.
 Art. 8º A presente Lei entra em vigor na data de sua publicação,
@@ -75,7 +75,7 @@ abril de 2.026.
 DISPÕE sobre o custeio de Próteses Dentárias à
 população do Município de Capitão, indica recursos e
 dá outras providências; REVOGA a Lei Municipal nº
-1.972/2026 de 12 de março de 2.026,‖
+1.972/2026 de 12 de março de 2.026,”
 MÁRCIO ANDRÉ DA COSTA, Prefeito Municipal do Município
 de Capitão, RS,
 FAÇO SABER, que a Câmara Municipal de Vereadores aprovou e eu

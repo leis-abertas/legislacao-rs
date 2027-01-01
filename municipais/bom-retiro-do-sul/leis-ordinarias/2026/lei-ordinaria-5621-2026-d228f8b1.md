@@ -30,7 +30,7 @@ FAÇO SABER que o Poder Legislativo aprovou e eu sanciono e
 promulgo a seguinte Lei:
 Art. 1º O art. 3º da Lei Municipal nº 4.868, de 18 de fevereiro de
 2021, passa a vigorar com a seguinte redação:
-―Art. 3º Fica o Poder Executivo Municipal autorizado a receber, de
+“Art. 3º Fica o Poder Executivo Municipal autorizado a receber, de
 pessoas físicas ou jurídicas, doação de valores financeiros destinados
 à confecção, aquisição, padronização e instalação das placas de
 nomenclatura de vias e logradouros públicos no Município, cabendo
@@ -38,7 +38,7 @@ ao Município proceder à aquisição e instalação das referidas placas,
 observadas as normas técnicas estabelecidas em regulamento.”
 Art. 2° O art. 4º da Lei Municipal nº 4.868, de 18 de fevereiro de
 2021, passa a vigorar com a seguinte redação:
-―Art. 4º Fica autorizada às pessoas jurídicas doadoras a
+“Art. 4º Fica autorizada às pessoas jurídicas doadoras a
 exploração publicitária institucional nas placas de nomenclatura
 de logradouro público, através de logomarcas, nomes, símbolos ou
 similares, observadas as especificações técnicas e limites na forma

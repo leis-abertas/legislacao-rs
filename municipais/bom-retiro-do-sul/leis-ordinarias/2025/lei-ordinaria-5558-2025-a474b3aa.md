@@ -19,10 +19,10 @@ baixado_em: 2026-10-15
 LEI Nº 5.558 DE 15 DE OUTUBRO DE 2025
 GABINETE DO PREFEITO
 LEI Nº 5.558 DE 15 DE OUTUBRO DE 2025
-―Majora as taxas de coleta de lixo previstas no item
+“Majora as taxas de coleta de lixo previstas no item
 4.1 e seus subitens na Tabela 7 da Lei Municipal
 nº 1858/1997 (Código Tributário Municipal) e dá
-outras providências.‖
+outras providências.”
 CELSO PAZUCH, Prefeito Municipal de Bom Retiro do Sul, Estado
 do Rio Grande do Sul, em cumprimento ao disposto no art. 58 da Lei
 Orgânica do Município.
@@ -66,7 +66,7 @@ URM
 [...]
 
 Art. 2º Esta Lei entra em vigor na data de sua publicação, produzindo
-efeitos após 90 (noventa) dias, nos termos do art. 150, III, ‗c‘, da
+efeitos após 90 (noventa) dias, nos termos do art. 150, III, ‘c’, da
 Constituição Federal.
 Gabinete do Prefeito de Bom Retiro do Sul, 15 de outubro de 2025.
 
@@ -113,7 +113,7 @@ URM
 [...]
 
 Art. 2º Esta Lei entra em vigor na data de sua publicação, produzindo
-efeitos após 90 (noventa) dias, nos termos do art. 150, III, ‗c‘, da
+efeitos após 90 (noventa) dias, nos termos do art. 150, III, ‘c’, da
 Constituição Federal.
 Gabinete do Prefeito de Bom Retiro do Sul, 15 de outubro de 2025.
 CELSO PAZUCH

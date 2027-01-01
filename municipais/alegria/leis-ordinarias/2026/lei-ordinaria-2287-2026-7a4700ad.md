@@ -18,7 +18,7 @@ baixado_em: 2026-10-15
 
 LEI MUNICIPAL Nº 2.287/2026 DE 29 DE ABRIL DE 2026.
 LEI MUNICIPAL Nº 2.287/2026 DE 29 DE ABRIL DE 2026.
-―INSTITUI
+“INSTITUI
 O
 PROGRAMA
 DE
@@ -31,19 +31,19 @@ DE
 CRÉDITOS
 DA
 FAZENDA PÚBLICA DO MUNICÍPIO DE
-ALEGRIA E DÁ OUTRAS PROVIDÊNCIAS.‖
+ALEGRIA E DÁ OUTRAS PROVIDÊNCIAS.”
 FÁBIO LUCIANO SCHAKOFSKI, Prefeito Municipal de Alegria,
 Estado do Rio Grande do Sul, no uso de suas atribuições legais
 conferidas pela Lei Orgânica Municipal, faz saber, que a Câmara
 Municipal de Vereadores aprovou e EU, sanciono e promulgo a
 seguinte LEI:
 Art. 1º. Fica instituído o Programa de Regularização Fiscal de
-Alegria, ―PROREFIS-ALEGRIA‖, a ser promovido pelo Poder
+Alegria, “PROREFIS-ALEGRIA”, a ser promovido pelo Poder
 Executivo com o objetivo de promover a recuperação e a
 
 regularização de créditos de natureza tributária e não tributária do
 Município de Alegria.
-§1º. O programa ―PROREFIS-ALEGRIA” abrange os créditos
+§1º. O programa “PROREFIS-ALEGRIA” abrange os créditos
 tributários e não tributários vencidos até 31/12/2025, devidos por
 pessoas físicas e/ou jurídicas do Município de Alegria que tenham
 sido constituídos em dívida ativa ou não, em fase de cobrança
@@ -54,7 +54,7 @@ esta Lei, a pessoa física ou jurídica que possua débito(s) a qualquer
 título com o Município de Alegria, qualificada como contribuinte,
 responsável ou equivalente, bem como, enquadrada como terceiro
 interessado, nos termos da legislação em vigor.
-Art. 2º. O ingresso no programa ―PROREFIS-ALEGRIA”, conforme
+Art. 2º. O ingresso no programa “PROREFIS-ALEGRIA”, conforme
 o caso, considerado o montante apurado de todos os créditos,
 possibilitará ao sujeito passivo fazer jus à redução dos juros e da(s)
 multa(s) moratória(s), observada a parcela mínima de valor
@@ -141,12 +141,12 @@ III - Relatório do débito total e os descontos concedidos;
 IV - Confissão irrevogável e irretratável do débito;
 V - Comprovante do recolhimento da parcela única em caso de
 amortização integral, ou da inicial no caso de parcelamento.
-§6º. Todo parcelamento decorrente do programa “PROREFISALEGRIA‖ deverá ser quitado junto da tesouraria municipal ou na
+§6º. Todo parcelamento decorrente do programa “PROREFISALEGRIA” deverá ser quitado junto da tesouraria municipal ou na
 rede bancária ou em instituição conveniada ao sistema de
 compensação bancária, através do documento de arrecadação
 municipal – DAM que deverá ser retirado pelo contribuinte na
-Secretaria Municipal da Fazenda, no site da Prefeitura em ―Portal do
-Cidadão‖ ou ainda no estabelecimento conveniado à instituição
+Secretaria Municipal da Fazenda, no site da Prefeitura em “Portal do
+Cidadão” ou ainda no estabelecimento conveniado à instituição
 financeira, Midju Modas, sob pena do contribuinte ser penalizado pelo
 atraso no pagamento, com acréscimo de juros, multa e correção
 monetária prevista na legislação municipal e excluído do programa
@@ -228,7 +228,7 @@ IV - Inadimplência das penúltima e/ou última parcelas;
 Art. 10. A exclusão do contribuinte, do presente programa, acarretará
 a exigibilidade do total do débito confessado, no valor original,
 restabelecendo-se a multa e juros, então reduzidos em função da
-adesão ao programa ―PROREFIS-ALEGRIA”.
+adesão ao programa “PROREFIS-ALEGRIA”.
 Parágrafo Único. Os valores eventualmente pagos dentro do
 programa serão deduzidos da dívida original na proporção da opção
 prevista pelo contribuinte na adesão ao programa.
@@ -246,7 +246,7 @@ ou outras despesas processuais.
 Art. 13. Fica o Poder Executivo autorizado a apresentar proposta de
 acordo, nos termos desta Lei, nas ações judiciais de execução fiscal
 em curso e nos débitos protestados, visando à quitação ou ao
-parcelamento dos créditos abrangidos pelo programa ―PROREFISALEGRIA‖.
+parcelamento dos créditos abrangidos pelo programa “PROREFISALEGRIA”.
 § 1º. No caso de débitos judicializados, a formalização do acordo
 implicará confissão irretratável do débito e suspensão do processo
 judicial até a quitação integral, nos termos da legislação aplicável,

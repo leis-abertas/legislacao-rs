@@ -90,7 +90,7 @@ encaminhamento do projeto de lei orçamentária anual, se verificadas
 alterações no comportamento das variáveis macroeconômicas
 utilizadas nas estimativas das receitas e despesas;
 § 2º Na hipótese prevista pelo § 1º, o demonstrativo de que trata a
-alínea ―a‖ do inciso I do parágrafo único do art. 1º desta Lei deverá
+alínea “a” do inciso I do parágrafo único do art. 1º desta Lei deverá
 ser reelaborado e encaminhado juntamente com o projeto de lei
 orçamentária anual, acompanhado da memória e metodologia de
 cálculo devidamente atualizadas.
@@ -259,7 +259,7 @@ recursos não vinculados, e será fixada em, no mínimo, 0,25% (meio
 por cento) da receita corrente líquida.
 § 1º Para fins de utilização dos recursos a que se refere o caput,
 considera-se como evento fiscal imprevisto, a que se refere a alínea
-―b‖ do inciso III do caput do art. 5º da Lei Complementar nº
+“b” do inciso III do caput do art. 5º da Lei Complementar nº
 101/2000, a abertura de créditos adicionais para o atendimento de
 despesas não previstas ou insuficientemente dotadas na Lei
 Orçamentária.
@@ -834,17 +834,17 @@ lucrativos de que trata o caput somente poderá ocorrer por meio de
 subvenções econômicas, sendo vedada a transferência a título de
 contribuições ou auxílios para despesas de capital.
 § 2º As transferências a entidades privadas com fins lucrativos de que
-trata o ―caput‖ deste artigo, serão executadas na modalidade de
-aplicação ―60 – Transferências a Instituições Privadas com fins
-lucrativos‖ e no elemento de despesa ―45 – Subvenções Econômicas‖.
+trata o “caput” deste artigo, serão executadas na modalidade de
+aplicação “60 – Transferências a Instituições Privadas com fins
+lucrativos” e no elemento de despesa “45 – Subvenções Econômicas”.
 Art. 38. No caso das pessoas físicas, a ajuda financeira referida art. 26
 da Lei Complementar nº 101/2000 será efetivada exclusivamente por
 meio de programas instituídos nas áreas de assistência social, saúde,
 educação, cultura, desporto, geração de trabalho e renda, agricultura e
 política habitacional, nos termos da legislação específica e serão
-executadas na modalidade de aplicação ―90 – Aplicações Diretas‖ e
-no elemento de despesa ―48 – Outros Auxílios Financeiros a Pessoas
-Físicas‖.
+executadas na modalidade de aplicação “90 – Aplicações Diretas” e
+no elemento de despesa “48 – Outros Auxílios Financeiros a Pessoas
+Físicas”.
 
 www.diariomunicipal.com.br/famurs
 
@@ -1086,7 +1086,7 @@ esse mês e os eventuais acréscimos legais com efeito financeiro no
 próximo exercício, inclusive a revisão geral anual da remuneração dos
 servidores públicos e o crescimento vegetativo.
 Art. 53. Para fins dos limites previstos no art. 19, inciso III, alíneas
-―a‖ e ―b‖ da Lei Complementar nº 101/2000, o cálculo das despesas
+“a” e “b” da Lei Complementar nº 101/2000, o cálculo das despesas
 com pessoal dos poderes executivo e legislativo deverá observar as
 prescrições da Instrução Normativa nº 18/2021 do Tribunal de Contas
 do Estado, ou a norma que lhe for superveniente.

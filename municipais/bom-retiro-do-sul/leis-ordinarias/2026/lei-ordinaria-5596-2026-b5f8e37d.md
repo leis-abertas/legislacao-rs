@@ -24,13 +24,13 @@ FAÇO SABER que o Poder Legislativo aprovou e eu sanciono e
 promulgo a seguinte Lei:
 Art. 1º Altera o art. 1º, inciso XIX, da Lei Municipal nº 5.575, de 10
 de dezembro de 2025, passa a vigorar com a seguinte alteração:
-―Art. 1º ...........
+“Art. 1º ...........
 XIX - 55 (cinquenta e cinco) Professor Área I, para atuação na Rede
 Municipal de Ensino, visando o preenchimento de vagas nas Escolas
 Municipais, no período de 02 (dois) de fevereiro de 2026 até 23 (vinte
 e três) de dezembro de 2026, 22 horas semanais, sendo a remuneração
 conforme Plano de Carreira do Magistério Municipal, conforme Lei
-Municipal 5.268, de 09 de novembro de 2023.‖ (NR)
+Municipal 5.268, de 09 de novembro de 2023.” (NR)
 Art. 2º Esta Lei entra em vigor na data de sua publicação.
 
 CELSO PAZUCH, Prefeito Municipal de Bom Retiro do Sul, Estado

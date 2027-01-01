@@ -52,7 +52,7 @@ tradições gaúchas.
 Art. 2º - Fica o Município de Barros Cassal-RS autorizado a efetuar
 repasse no valor de R$ 1.800,00 (um mil e oitocentos reais) mensais,
 pelo período de março a dezembro do ano de 2026, ao grupo de artes
-nativas ―GAN HERANÇA NATIVA‖ com sede neste município.
+nativas “GAN HERANÇA NATIVA” com sede neste município.
 Art. 3º As despesas decorrentes dessa lei ocorrerão por dotações
 orçamentárias próprias.
 Art. 4º - Esta Lei entra em vigor na data da sua publicação, revogando

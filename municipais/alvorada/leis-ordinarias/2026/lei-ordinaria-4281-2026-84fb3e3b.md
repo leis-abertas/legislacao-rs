@@ -19,13 +19,13 @@ baixado_em: 2026-10-15
 LEI MUNICIPAL Nº 4.281, DE 17 DE ABRIL DE 2026.
 
 Art. 3º. Esta Lei entra em vigor na data de sua publicação.
-―AUTORIZA
+“AUTORIZA
 O
 PODER
 EXECUTIVO
 MUNICIPAL A ABRIR CRÉDITO ESPECIAL NO
 VALOR DE R$ 500.000,00 (QUINHENTOS MIL
-REAIS).‖
+REAIS).”
 
 GABINETE DO PREFEITO MUNICIPAL DE ALVORADA, aos
 dezessete dias do mês de abril do ano de dois mil e vinte e seis.

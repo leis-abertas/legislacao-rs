@@ -49,14 +49,14 @@ forma a apresentar um pronunciamento devidamente fundamentado e
 jurídico; assessorar na elaboração de projetos de leis, decretos e outros
 diplomas legais; emitir parecer sobre questões de direito submetidas
 ao seu exame; realizar outras atividades afins.
-(...).‖
-Art. 7º Altera-se a denominação do cargo ―Procurador Geral‖ para
-―Assessor Jurídico‖ no caput e Parágrafo único do art. 5º da Lei nº
+(...).”
+Art. 7º Altera-se a denominação do cargo “Procurador Geral” para
+“Assessor Jurídico” no caput e Parágrafo único do art. 5º da Lei nº
 1.315/2025.
-Art. 8º Altera-se a denominação do cargo ―Procurador Geral‖ para
-―Assessor Jurídico‖ no caput do art. 6º da Lei nº 1.315/2025.
-Art. 9º Alteram-se as denominações do cargo ―Procurador Geral‖
-para ―Assessor Jurídico‖ no inciso I do art. 7º da Lei nº 1.315/2025.
+Art. 8º Altera-se a denominação do cargo “Procurador Geral” para
+“Assessor Jurídico” no caput do art. 6º da Lei nº 1.315/2025.
+Art. 9º Alteram-se as denominações do cargo “Procurador Geral”
+para “Assessor Jurídico” no inciso I do art. 7º da Lei nº 1.315/2025.
 Art. 10 Esta Lei entra em vigor na data de sua publicação.
 Gabinete do Prefeito de Santa Margarida do Sul, 10 de fevereiro de
 2026.

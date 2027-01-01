@@ -24,10 +24,10 @@ www.diariomunicipal.com.br/famurs
 
 Rio Grande do Sul , 24 de Abril de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul •
 LEI Nº 5.572 DE 26 DE NOVEMBRO DE 2025
-―Dispõe sobre a autorização ao Poder Executivo para
+“Dispõe sobre a autorização ao Poder Executivo para
 fomentar o turismo temático no Município, com foco
 no Projeto Rota dos Açores, e dá outras
-providências.‖
+providências.”
 CELSO PAZUCH, Prefeito Municipal de Bom Retiro do Sul, Estado
 do Rio Grande do Sul, em cumprimento ao disposto no art. 58 da Lei
 Orgânica do Município:
@@ -40,7 +40,7 @@ enfoque na valorização do patrimônio histórico e cultural de origem
 açoriana.
 Art. 2º No exercício da autorização prevista no art. 1º, poderá o Poder
 Executivo, a seu exclusivo critério, promover a adesão formal do
-Município ao ―Projeto Rota dos Açores‖, uma iniciativa de
+Município ao “Projeto Rota dos Açores”, uma iniciativa de
 desenvolvimento regional em cooperação com outros municípios do
 Vale do Taquari
 Capítulo I – Dos instrumentos de cooperação
@@ -85,16 +85,16 @@ Matrícula 5454
 
 ANO XVIII | Nº 4315
 
-―Dispõe sobre a criação do Programa Municipal ―Um
-Natal iluminado‖ no âmbito do Município de Bom
-Retiro do Sul - RS.‖
+“Dispõe sobre a criação do Programa Municipal “Um
+Natal iluminado” no âmbito do Município de Bom
+Retiro do Sul - RS.”
 CELSO PAZUCH, Prefeito Municipal de Bom Retiro do Sul, Estado
 do Rio Grande do Sul, em cumprimento ao disposto no art. 58 da Lei
 Orgânica do Município:
 FAÇO SABER que o Poder Legislativo aprovou e eu sanciono e
 promulgo a seguinte Lei:
 Art. 1º Fica instituído, no âmbito do Município de Bom Retiro do Sul,
-o Programa Municipal ―Um Natal Iluminado‖, destinado à promoção,
+o Programa Municipal “Um Natal Iluminado”, destinado à promoção,
 organização e execução de decoração e iluminação natalina em
 espaços públicos.
 Parágrafo único. O Programa terá vigência anual, compreendendo o

@@ -17,9 +17,9 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 3.017/2026
 
 LEI MUNICIPAL Nº 3.017/2026
-―ABRE CRÉDITO ADICIONAL ESPECIAL E
+“ABRE CRÉDITO ADICIONAL ESPECIAL E
 SUPLEMENTAR NO ORÇAMENTO VIGENTE E
-DÁ OUTRAS PROVIDÊNCIAS‖.
+DÁ OUTRAS PROVIDÊNCIAS”.
 MALBERK ANTOINE KUNST DULLIUS, Prefeito Municipal de
 Redentora, Estado do Rio Grande do Sul, no uso das atribuições que
 lhe são conferidas pela Legislação vigente,

@@ -27,7 +27,7 @@ aprovou e eu sanciono a seguinte
 LEI:
 Art. 1º O art. 4º da Lei Municipal nº 1.032, de 16 de julho de 2013,
 passa a vigorar com a seguinte redação:
-―Art. 4º O Quadro de Cargos de Provimento Efetivo é integrado pelas
+“Art. 4º O Quadro de Cargos de Provimento Efetivo é integrado pelas
 seguintes categorias funcionais, com o respectivo número de cargos e
 padrões de vencimentos:
 DENOMINAÇÃO
@@ -125,10 +125,10 @@ ANO XVIII | Nº 4294
 11
 5
 
-‖
+”
 Art. 2º O art. 26 da Lei Municipal nº 1.032, de 16 de julho de 2013,
 passa a vigorar com a seguinte redação:
-―Art. 26. Os vencimentos dos cargos de provimento efetivo, cargos
+“Art. 26. Os vencimentos dos cargos de provimento efetivo, cargos
 em comissão e funções gratificadas serão fixados da seguinte forma:
 I - Cargos de provimento efetivo serão fixados por padrão de
 vencimento conforme valores constantes da tabela abaixo:
@@ -209,12 +209,12 @@ R$ 11.990,98
 R$ 12.913,36
 R$16.105,10
 
-(...)‖
+(...)”
 Art. 3º Altera-se a seguinte redação no Anexo I da Lei Municipal nº
 1.032, de 16 de julho de 2013:
-―CATEGORIA FUNCIONAL: MÉDICO DO ESF
+“CATEGORIA FUNCIONAL: MÉDICO DO ESF
 PADRÃO DE VENCIMENTO: 11
-(...)‖
+(...)”
 Art. 4º Inclui-se a seguinte redação no Anexo I da Lei Municipal n.º
 1.032, de 16 de julho de 2013:
 CATEGORIA FUNCIONAL: ENFERMEIRO DO ESF

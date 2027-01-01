@@ -30,7 +30,7 @@ Convênio Intermunicipal com os Municípios de Três de Maio,
 Alegria, Boa Vista do Buricá, Nova Candelária e São José do
 Inhacorá, para viabilizar a oferta de um centro de referência regional
 para atendimento de mulheres vítimas de violência aos municípios
-conveniados, através da ―Casa Abrigo‖, na forma estabelecida na
+conveniados, através da “Casa Abrigo”, na forma estabelecida na
 minuta de convênio anexa, que passa a integrar a presente Lei.
 Art. 2ºO prazo de vigência deste convênio é de 12 meses, tendo como
 termo inicial a data de 1º de janeiro de 2026, podendo ser renovado no

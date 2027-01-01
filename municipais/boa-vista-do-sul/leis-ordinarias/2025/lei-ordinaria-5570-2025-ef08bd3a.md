@@ -18,12 +18,12 @@ baixado_em: 2026-10-15
 
 LEI Nº 5.570 DE 19 DE NOVEMBRO DE 2025
 LEI Nº 5.570 DE 19 DE NOVEMBRO DE 2025
-―Dispõe sobre a Política Municipal de Proteção aos
+“Dispõe sobre a Política Municipal de Proteção aos
 Direitos da Criança e do Adolescente, cria o
 Conselho Municipal dos Direitos da Criança e do
 Adolescente, o Fundo Municipal dos Direitos da
 Criança e do Adolescente, o Conselho Tutelar e dá
-outras providências.‖
+outras providências.”
 CELSO PAZUCH, Prefeito Municipal de Bom Retiro do Sul, Estado
 do Rio Grande do Sul, em cumprimento ao disposto no art. 58 da Lei
 Orgânica do Município:

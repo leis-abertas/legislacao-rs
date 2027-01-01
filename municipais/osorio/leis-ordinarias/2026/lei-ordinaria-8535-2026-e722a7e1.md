@@ -34,7 +34,7 @@ www.diariomunicipal.com.br/famurs
 Rio Grande do Sul , 31 de Março de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul • ANO XVIII | Nº 4299
 Art. 1º Fica o Executivo Municipal autorizado, de acordo com o disposto no Art. 42 da Lei Federal 4.320/1964, a abrir um Crédito Especial no
 valor de R$ 30.839,80 (trinta mil e oitocentos e trinta e nove reais e oitenta centavos), com inclusão no PPA - Plano Plurianual 2026/2029, na LDO –
-Lei de Diretrizes Orçamentárias e na LOA – Lei Orçamentária Anual, ambas de 2025, nos Programas ―0261 - SUAS – GARANTIA DE
+Lei de Diretrizes Orçamentárias e na LOA – Lei Orçamentária Anual, ambas de 2025, nos Programas “0261 - SUAS – GARANTIA DE
 PROTEÇÃO SOCIAL E CID e 0250 - M P M NTO SO I L
 S NV. POL. PÚBLI S”, na ação “4719 - MANUTENÇÂO DO
 PROCAD - SU S”, com os elementos abaixo relacionados para aplicação na Secretaria Municipal de Assistência e Inclusão Social, como segue:

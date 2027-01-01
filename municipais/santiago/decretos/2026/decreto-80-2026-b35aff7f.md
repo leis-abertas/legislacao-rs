@@ -44,7 +44,7 @@ Almeida e Ana de Medeiros Harle Victorino de Almeida, graduados
 em música, integrantes do trio português Rumos Ensemble, uma
 formação de música erudita portuguesa de destaque internacional,
 celebrada pela fusão de música clássica e popular, que virão a Santo
-Antônio da Patrulha participar do espetáculo ―Tocando Paredes‖, que
+Antônio da Patrulha participar do espetáculo “Tocando Paredes”, que
 ocorrerá no dia 06 de abril de 2026, no Centro Clube, neste município.
 Art. 2° As despesas decorrentes da execução do presente Decreto,
 correrão à conta de dotação prevista no orçamento municipal.

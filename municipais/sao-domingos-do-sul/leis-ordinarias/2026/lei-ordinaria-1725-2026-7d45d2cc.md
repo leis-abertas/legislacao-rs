@@ -37,15 +37,15 @@ www.diariomunicipal.com.br/famurs
 Rio Grande do Sul , 24 de Março de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul •
 LEI:
 Art. 1º A via municipal constante no mapa anexo fica denominada de
-―Estrada das Flores‖.
+“Estrada das Flores”.
 Art. 2º O mapa com a localização da via denominada no art. 1º
 passará a fazer parte integrante da presente Lei como se nela transcrito
 estivesse.
 Art. 3º A via municipal denominada a partir desta Lei tem início junto
 à Estrada Municipal do Morro Canastra, nas coordenadas 29º 21’
-33,51‖S (latitude) e 51º 21’ 7,96‖O (longitude), estendendo-se por um
-trajeto de 200 metros até as coordenadas 29º 21’ 39,90‖S (latitude) e
-51º 21’ 7,33‖O (longitude).
+33,51”S (latitude) e 51º 21’ 7,96”O (longitude), estendendo-se por um
+trajeto de 200 metros até as coordenadas 29º 21’ 39,90”S (latitude) e
+51º 21’ 7,33”O (longitude).
 Art. 4º Esta Lei entra em vigor na data de sua publicação.
 Art. 5º Revogam-se as disposições em contrário.
 GABINETE DO PREFEITO MUNICIPAL

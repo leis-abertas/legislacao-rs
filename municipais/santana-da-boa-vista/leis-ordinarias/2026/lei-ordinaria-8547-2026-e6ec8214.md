@@ -51,12 +51,12 @@ disposto no Art. 42 da Lei Federal 4.320/1964, a abrir um Crédito
 Especial no valor de R$ 150.000,00 (cento e cinquenta mil reais),
 com inclusão no PPA - Plano Plurianual 2026/2029, na LDO – Lei de
 Diretrizes Orçamentárias e na LOA – Lei Orçamentária Anual, ambas
-de 2025, no Programa ―0224 – NCLU O
+de 2025, no Programa “0224 – NCLU O
 G
-L‖, na ação
-―3864 – M N
+L”, na ação
+“3864 – M N
 P C
-‖, com os elementos abaixo
+”, com os elementos abaixo
 relacionados para aplicação junto à Secretaria Municipal de Educação,
 como segue:
 Crédito Especial:

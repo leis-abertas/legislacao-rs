@@ -71,8 +71,8 @@ de ordem fática ou legal que obstam ou suspendam a execução da
 programação orçamentária em consonância com as regras e princípio
 que regem a administração pública, em especial aqueles previstos nos
 incisos I a VI, do §1º do art. 36 da Lei Municipal nº 2.935, de 05 de
-novembro de 2025, que ―Dispõe sobre as diretrizes orçamentárias do
-município de Terra de Areia para o exercício financeiro de 2026‖, e
+novembro de 2025, que “Dispõe sobre as diretrizes orçamentárias do
+município de Terra de Areia para o exercício financeiro de 2026”, e
 ainda:
 a) a incompatibilidade do objeto proposto com a finalidade da ação
 orçamentária;

@@ -69,9 +69,9 @@ INDEPENDÊNCIA/RS, EM 23 DE ABRIL DE 2026.
 
 ANO XVIII | Nº 4315
 
-―Art. 5º A gestão administrativa e financeira do Fundo será realizada
+“Art. 5º A gestão administrativa e financeira do Fundo será realizada
 pelo Poder Executivo Municipal, por meio do Gabinete do Prefeito,
-sob orientação, deliberação e fiscalização do COMDIM.‖.
+sob orientação, deliberação e fiscalização do COMDIM.”.
 Art. 2º Ficam revogadas todas as disposições em contrário.
 Art. 3º Esta Lei entra em vigor na data de sua publicação.
 GABINETE

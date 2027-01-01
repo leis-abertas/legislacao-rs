@@ -32,8 +32,8 @@ seguinte redação:
 Art. 4º O valor do Auxílio-alimentação será de R$ 260,65 (duzentos e
 sessenta reais e sessenta e cinco centavos) e a participação dos
 servidores, mediante desconto em folha devidamente autorizado, no
-percentual de 5,0% (cinco por cento) do valor total.‖ (NR)
-...‖
+percentual de 5,0% (cinco por cento) do valor total.” (NR)
+...”
 Art. 2º - O caput do Art. 4º, combinado com o disposto no § 3º do
 Art. 4º, da Lei Municipal nº 2796/2025, de 29 de agosto de 2025,
 passa a vigorar com a seguinte redação:
@@ -41,9 +41,9 @@ passa a vigorar com a seguinte redação:
 Art. 4º O valor do auxílio-alimentação será de R$ 1.756,78 (Um mil
 setecentos e cinquenta e seis reais e setenta e oito centavos) e a
 participação dos servidores, mediante desconto em folha devidamente
-autorizado, no percentual de 5,0% (cinco por cento) do valor total.‖
+autorizado, no percentual de 5,0% (cinco por cento) do valor total.”
 (NR)
-...‖
+...”
 Art. 3º Permanecem inalterados e em vigor os demais dispositivos das
 Leis Municipais nº 2744/2025, de 23 de abril de 2025, e nº 2796/2025,
 de 29 de agosto de 2025.

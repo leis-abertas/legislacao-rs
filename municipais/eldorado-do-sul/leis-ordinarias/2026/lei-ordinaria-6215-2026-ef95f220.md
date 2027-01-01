@@ -17,10 +17,10 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL N° 6.215, DE 13 DE JANEIRO DE 2026.
 
 LEI MUNICIPAL N° 6.215, DE 13 DE JANEIRO DE 2026.
-―Concede Revisão Geral Anual da Remuneração de
+“Concede Revisão Geral Anual da Remuneração de
 todos os servidores municipais, Conselheiros
 Tutelares e aos Agentes Políticos do Poder Executivo
-Municipal.‖
+Municipal.”
 A PREFEITA MUNICIPAL DE ELDORADO DO SUL, Estado do
 Rio Grande do Sul, JULIANA DIAS FAGUNDES CARVALHO,
 faz saber, que a Câmara Municipal aprovou e que, no uso das

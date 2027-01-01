@@ -17,13 +17,13 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 4.270, DE 01 DE ABRIL DE 2026.
 
 LEI MUNICIPAL Nº 4.270, DE 01 DE ABRIL DE 2026.
-―AUTORIZA
+“AUTORIZA
 O
 PODER
 EXECUTIVO
 MUNICIPAL A ABRIR CRÉDITO ESPECIAL NO
 VALOR DE R$ 610.000,00 (SEISCENTOS E DEZ
-MIL REAIS).‖
+MIL REAIS).”
 DOUGLAS MARTELLO DE SOUZA SILVEIRA, Prefeito
 Municipal de Alvorada, no uso de suas atribuições legais, faz saber
 em cumprimento ao art. 49, inciso IV da Lei Orgânica Municipal que
@@ -76,7 +76,7 @@ Crédito
 Especial........................……….............…......R$ 610.000,00
 Art. 3º. Esta Lei entra em vigor na data de sua publicação.
 
-Art. 1°. Fica denominado ―Avenida Rio Grande do Sul‖ o trecho a
+Art. 1°. Fica denominado “Avenida Rio Grande do Sul” o trecho a
 partir da via pública localizada no Município de Alvorada, cuja
 extensão compreende o percurso do encontro da Avenida Barbosa
 Neto com a Rua do Bosque, nas proximidades da quadra S-1, até o seu

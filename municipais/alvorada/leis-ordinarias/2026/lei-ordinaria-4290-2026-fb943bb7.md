@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 4.290, DE 17 DE ABRIL DE 2026.
 
 LEI MUNICIPAL Nº 4.290, DE 17 DE ABRIL DE 2026.
-―ALTERA O ART. 1º DA LEI MUNICIPAL Nº
+“ALTERA O ART. 1º DA LEI MUNICIPAL Nº
 1.814, DE 22 DE JUNHO DE 2007, QUE CRIA O
 DIA
 MUNICIPAL
@@ -28,16 +28,16 @@ TUBERCULOSE
 NO
 MUNICÍPIO
 DE
-ALVORADA.‖
+ALVORADA.”
 DOUGLAS MARTELLO DE SOUZA SILVEIRA, Prefeito
 Municipal de Alvorada, no uso de suas atribuições legais, faz saber
 em cumprimento ao art. 49, inciso IV da Lei Orgânica Municipal que
 a Câmara Municipal aprovou e é sancionada a seguinte Lei:
 Art. 1°. Fica alterado o art. 1º da Lei Municipal nº 1.814, de 22 de
 junho de 2007, que passa a vigorar com a seguinte redação:
-―Art. 1º Fica instituído no Município de Alvorada o dia 22 de
+“Art. 1º Fica instituído no Município de Alvorada o dia 22 de
 setembro de cada ano como o Dia Municipal de Combate à
-Tuberculose.‖
+Tuberculose.”
 
 www.diariomunicipal.com.br/famurs
 

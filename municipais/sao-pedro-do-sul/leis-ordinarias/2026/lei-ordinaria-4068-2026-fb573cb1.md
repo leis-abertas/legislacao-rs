@@ -71,7 +71,7 @@ aprimoramento técnico dos mesmos.
 atribuições e tarefas a serem exercidas.
 
 Art. 3° A inspeção sanitária e industrial dos produtos de origem
-animal de competência do Município, nos termos da alínea ―c‖ do Art.
+animal de competência do Município, nos termos da alínea “c” do Art.
 4° da Lei Federal N° 7.889/1989, será executada pela equipe técnica
 do Serviço de Inspeção Municipal de São Pedro do Sul, vinculado à
 Secretaria Municipal de Agricultura e Meio Ambiente.

@@ -28,12 +28,12 @@ FAÇO SABER que o Poder Legislativo aprovou e eu sanciono e
 promulgo a seguinte Lei:
 Art. 1º A Lei nº 3426, de 29 de janeiro de 2009, passa a vigorar com
 as seguintes alterações:
-―Art. 6º .....................................................................................
+“Art. 6º .....................................................................................
 I - .................................................................................
 a) Os valores ficam limitados a R$ 1.080,94 (um mil e oitenta reais e
 noventa e quatro centavos) podendo a Administração Municipal
 decidir acerca de valores mínimos a serem conveniados com a
-entidade contratada.‖ (NR)
+entidade contratada.” (NR)
 Art. 2º Esta Lei entra em vigor na data de sua publicação, retroagindo
 seus efeitos a contar de 1° de janeiro de 2026.
 

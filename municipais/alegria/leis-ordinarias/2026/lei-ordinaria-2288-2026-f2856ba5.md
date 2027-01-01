@@ -26,10 +26,10 @@ DA UNIDADE GESTORA DO REGIME PRÓPRIO DE
 PREVIDÊNCIA DO MUNICÍPIO
 
 LEI MUNICIPAL Nº 2.288/2026 DE 29 DE ABRIL DE 2026.
-―DISPÕE SOBRE A ESTRUTURA DO REGIME
+“DISPÕE SOBRE A ESTRUTURA DO REGIME
 PRÓPRIO DE PREVIDËNCIA SOCIAL DOS
 SERVIDORES PÚBLICOS EFETIVOS DO
-MUNICÍPIO DE ALEGRIA.‖
+MUNICÍPIO DE ALEGRIA.”
 FÁBIO LUCIANO SCHAKOFSKI, Prefeito Municipal de Alegria,
 Estado do Rio Grande do Sul, no uso de suas atribuições legais
 conferidas pela Lei Orgânica Municipal, faz saber, que a Câmara
@@ -1002,7 +1002,7 @@ IV - no caso do Gestor dos Recursos, o disposto no § 2º do art. 57.
 Art. 65. Ficam referendadas integralmente, nos termos do inciso II do
 art. 36 da Emenda Constitucional nº 103, publicada em 13 de
 novembro de 2019, a alteração promovida pelo seu art. 1º no art. 149
-da Constituição Federal e a revogação prevista na alínea ―a‖ do inciso
+da Constituição Federal e a revogação prevista na alínea “a” do inciso
 I do seu art. 35.
 Art. 66. As despesas decorrentes da execução desta Lei correrão à
 conta das dotações próprias consignadas no orçamento.

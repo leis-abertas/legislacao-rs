@@ -18,10 +18,10 @@ baixado_em: 2026-10-15
 
 LEI COMPLEMENTAR Nº 174 DE 06 DE MAÇO DE 2026
 Acresce dispositivos no artigo 89 da Lei nº 377, de 22
-de dezembro de 2000, que ―INSTITUI O CÓDIGO
+de dezembro de 2000, que “INSTITUI O CÓDIGO
 DE MEIO AMBIENTE E DE POSTURAS DO
 MUNICÍPIO DE XANGRI-LÁ, E DÁ OUTRAS
-PROVIDÊNCIAS‖.
+PROVIDÊNCIAS”.
 
 www.diariomunicipal.com.br/famurs
 

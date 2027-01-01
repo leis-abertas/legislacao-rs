@@ -27,7 +27,7 @@ Estado do Rio Grande do Sul, no uso de suas atribuições legais
 conferidas pelo Art. 85, III da Lei Orgânica do Município, nos termos
 da Lei 4250/2025, regulamentada pelo Decreto Nº 4732/2025, torna
 público a edição da seguinte legislação:
-DECRETO Nº 4880 de 13 de janeiro de 2026 que ―ABRE
+DECRETO Nº 4880 de 13 de janeiro de 2026 que “ABRE
 CRÉDITO ADICIONAL ESPECIAL AO ORÇAMENTO
 VIGENTE DE REPASSE O FUNDO DE APOIO A CULTURA.
 A íntegra do documento encontra-se disponível junto no
@@ -40,10 +40,10 @@ Estado do Rio Grande do Sul, no uso de suas atribuições legais
 conferidas pelo Art. 85, III da Lei Orgânica do Município, nos termos
 da Lei 4250/2025, regulamentada pelo Decreto Nº 4732/2025, torna
 público a edição da seguinte legislação:
-DECRETO Nº 4883 de 13 de janeiro de 2026 que ―ABRE
+DECRETO Nº 4883 de 13 de janeiro de 2026 que “ABRE
 CRÉDITO ADICIONAL ESPECIAL AO ORÇAMENTO
 VIGENTE PARA PERFURAÇÃO E INSTALAÇÃO DE POÇO
-TUBULAR PROFUNDO - FPE Nº1879/2025.‖
+TUBULAR PROFUNDO - FPE Nº1879/2025.”
 A íntegra do documento encontra-se disponível junto no
 site:www.caibate.rs.gov.br, e a título informativo no Painel de
 Publicações Oficiais da Prefeitura Municipal de Caibaté.

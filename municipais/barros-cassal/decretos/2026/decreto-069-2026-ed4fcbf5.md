@@ -19,7 +19,7 @@ baixado_em: 2026-10-15
 # DECRETO N.º 069, DE 13 DE OUTUBRO DE 2026.
 
 DECRETO N.º 069, DE 13 DE OUTUBRO DE 2026.
-―DISPÕE
+“DISPÕE
 SOBRE
 A
 DISPENSA
@@ -32,7 +32,7 @@ DE
 2026,
 PARA
 PARTICIPAREM DO EVENTO, E DÁ OUTRAS
-PROVIDÊNCIAS‖
+PROVIDÊNCIAS”
 O PREFEITO MUNICIPAL DE BARROS CASSAL, Estado do
 Rio Grande do Sul, no uso das atribuições legais que lhe são
 conferidas pela Lei Orgânica do Município,

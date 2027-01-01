@@ -55,7 +55,7 @@ Art. 2º O cargo a ser contratado deverá seguir a ordem de
 classificação por meio de Processo Seletivo Simplificado.
 
 Altera dispositivos da Lei 2891, 04 de dezembro de
-2025, que ―Autoriza o Poder Executivo a realizar o
+2025, que “Autoriza o Poder Executivo a realizar o
 Processo Seletivo e a contratar servidores
 temporários para a Secretaria de Educação.
 

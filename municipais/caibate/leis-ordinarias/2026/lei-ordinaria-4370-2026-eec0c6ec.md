@@ -25,7 +25,7 @@ público a edição da seguinte legislação:
 LEI Nº 4370 de 31 de março de 2026 que “Autoriza o Poder
 Executivo a conceder subvenção social à entidade educacional AUCA
 – Associação dos Universitários de Caibaté-RS e dá outras
-providências. ‖
+providências. ”
 
 Publicado por:
 Djon Adams

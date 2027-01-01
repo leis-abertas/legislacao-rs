@@ -26,10 +26,10 @@ Estado do Rio Grande do Sul, no uso de suas atribuições legais
 conferidas pelo Art. 85, III da Lei Orgânica do Município, nos termos
 da Lei 4250/2025, regulamentada pelo Decreto Nº 4732/2025, torna
 público a edição da seguinte legislação
-LEI Nº 4323 de 13 de janeiro de 2026 que ―ABRE CRÉDITO
+LEI Nº 4323 de 13 de janeiro de 2026 que “ABRE CRÉDITO
 ADICIONAL ESPECIAL AO ORÇAMENTO VIGENTE
 REFERENTE AO CONVÊNIO FPE Nº 4780/2025 – CONSULTA
-POPULAR 24/25 – ESTR D S VICIN IS.‖
+POPULAR 24/25 – ESTR D S VICIN IS.”
 A íntegra do documento encontra-se disponível junto no
 site:www.caibate.rs.gov.br, e a título informativo no Painel de
 Publicações Oficiais da Prefeitura Municipal de Caibaté.
@@ -40,7 +40,7 @@ Estado do Rio Grande do Sul, no uso de suas atribuições legais
 conferidas pelo Art. 85, III da Lei Orgânica do Município, nos termos
 da Lei 4250/2025, regulamentada pelo Decreto Nº 4732/2025, torna
 público a edição da seguinte legislação
-LEI Nº 4326 de 13 de janeiro de 2026 que ―AUTORIZA O PODER
+LEI Nº 4326 de 13 de janeiro de 2026 que “AUTORIZA O PODER
 EXECUTIVO
 A
 CONTRATAR,
@@ -57,7 +57,7 @@ SERVENTE,
 E
 DÁ
 OUTRAS
-PROVIDÊNCI S.‖
+PROVIDÊNCI S.”
 A íntegra do documento encontra-se disponível junto no
 site:www.caibate.rs.gov.br, e a título informativo no Painel de
 Publicações Oficiais da Prefeitura Municipal de Caibaté.

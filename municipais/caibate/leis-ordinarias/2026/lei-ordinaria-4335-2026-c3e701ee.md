@@ -23,8 +23,8 @@ no uso de suas atribuições legais conferidas pelo Art. 85, III da Lei
 Orgânica do Município, nos termos da Lei 4250/2025, regulamentada
 pelo Decreto Nº 4732/2025, torna público a edição da seguinte
 legislação
-LEI Nº 4335 de 27 de janeiro de 2026 que ‖ABRE CRÉDITO
-DICION L ESPECI L O ORÇ MENTO VIGENTE‖
+LEI Nº 4335 de 27 de janeiro de 2026 que ”ABRE CRÉDITO
+DICION L ESPECI L O ORÇ MENTO VIGENTE”
 A íntegra do documento encontra-se disponível junto no
 site:www.caibate.rs.gov.br, e a título informativo no Painel de
 Publicações Oficiais da Prefeitura Municipal de Caibaté.
@@ -39,8 +39,8 @@ no uso de suas atribuições legais conferidas pelo Art. 85, III da Lei
 Orgânica do Município, nos termos da Lei 4250/2025, regulamentada
 pelo Decreto Nº 4732/2025, torna público a edição da seguinte
 legislação
-LEI Nº 4338 de 27 de janeiro de 2026 que ‖ ABRE CRÉDITO
-DICION L ESPECI L O ORÇ MENTO VIGENTE‖
+LEI Nº 4338 de 27 de janeiro de 2026 que ” ABRE CRÉDITO
+DICION L ESPECI L O ORÇ MENTO VIGENTE”
 A íntegra do documento encontra-se disponível junto no
 site:www.caibate.rs.gov.br, e a título informativo no Painel de
 Publicações Oficiais da Prefeitura Municipal de Caibaté.

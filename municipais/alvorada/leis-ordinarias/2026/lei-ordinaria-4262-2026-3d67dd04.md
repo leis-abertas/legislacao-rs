@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 4.262, DE 25 DE MARÇO DE 2026.
 
 LEI MUNICIPAL Nº 4.262, DE 25 DE MARÇO DE 2026.
-―AUTORIZA
+“AUTORIZA
 O
 PODER
 EXECUTIVO
@@ -28,7 +28,7 @@ DEZESSEIS
 REAIS
 COM
 CINQUENTA
-CENTAVOS).‖
+CENTAVOS).”
 DOUGLAS MARTELLO DE SOUZA SILVEIRA, Prefeito
 Municipal de Alvorada, no uso de suas atribuições legais, faz saber
 em cumprimento ao art. 49, inciso IV da Lei Orgânica Municipal que

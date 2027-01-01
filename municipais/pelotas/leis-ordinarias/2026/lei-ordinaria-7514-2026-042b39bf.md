@@ -32,9 +32,9 @@ O Sr. Presidente da Câmara Municipal de Pelotas, Estado do Rio
 Grande do Sul.
 
 Art. 1º Acrescenta-se no Calendário Oficial do Município de Pelotas o
-evento ―Festival de Música Gospel de Pelotas‖, a ser realizado no
+evento “Festival de Música Gospel de Pelotas”, a ser realizado no
 primeiro final de semana de março.
-Art. 2º O ―Festival de Música Gospel de Pelotas‖, manifestação
+Art. 2º O “Festival de Música Gospel de Pelotas”, manifestação
 religiosa, será organizado e coordenado pela Associação de Pastores
 Evangélicos de Pelotas, entidade sem fins lucrativos.
 

@@ -154,7 +154,7 @@ KOCK, matrícula nº 26370, CPF nº 498.638.430-91, Lotados na
 Secretaria Municipal da Fazenda, a fim de participar na Reunião com
 o Secretário da Receita de Caxias do Sul, a ser realizado em Caxias do
 Sul/RS, no dia 13 de março de 2026, fazendo jus ao pagamento de 25
-(vinte e cinco) UPM‟s, para cada servidor, conforme dispõe a Lei
+(vinte e cinco) UPM’s, para cada servidor, conforme dispõe a Lei
 Municipal n° 6.055, de 14 de setembro de 2006.
 Prefeitura Municipal de São Leopoldo, 18 de março de 2026.
 

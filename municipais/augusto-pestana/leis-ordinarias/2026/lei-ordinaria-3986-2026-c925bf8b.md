@@ -18,7 +18,7 @@ baixado_em: 2026-10-15
 
 LEI MUNICIPAL Nº 3986/2026
 LEI MUNICIPAL Nº 3986/2026
-Altera os valores constantes nas alíneas ―a‖, ―b‖ e ―c‖
+Altera os valores constantes nas alíneas “a”, “b” e “c”
 do inciso I do art. 9º da Lei Municipal nº 1.247, de 17
 de fevereiro de 2009, que fixa os valores da bolsaauxílio por hora de estágio dos estagiários.
 SERGIO LUÍS NEUBERGER, PREFEITO MUNICIPAL DE
@@ -26,8 +26,8 @@ AUGUSTO PESTANA/RS, usando das atribuições que me são
 conferidas por lei, faço saber que a Câmara Municipal de Vereadores
 aprovou e eu sanciono e promulgo a seguinte:
 LEI:
-Art. 1º Ficam alteradas as redações constantes nas alíneas ―a‖, ―b‖ e
-―c‖ do inciso I do art. 9º da Lei Municipal nº 1.247, de 17 de fevereiro
+Art. 1º Ficam alteradas as redações constantes nas alíneas “a”, “b” e
+“c” do inciso I do art. 9º da Lei Municipal nº 1.247, de 17 de fevereiro
 de 2009, especificamente com relação aos valores da bolsa-auxílio por
 hora de estágio paga aos estagiários, que passam a vigorar a partir do
 dia 1º de janeiro de 2026, com as seguintes redações:

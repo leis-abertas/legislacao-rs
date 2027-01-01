@@ -47,13 +47,13 @@ disposto no Art. 42 da Lei Federal 4.320/1964, a abrir um Crédito
 Especial no valor de R$ 20.000,00 (vinte mil reais), com inclusão no
 PPA - Plano Plurianual 2026/2029, na LDO – Lei de Diretrizes
 Orçamentárias e na LOA – Lei Orçamentária Anual, ambas de 2025,
-nos Programas ―0007 – PROG. GESTÃO MAN. SEC.
-GR CUL UR ‖ e ―0254 – PRODESUR – PROG. DESENV.
+nos Programas “0007 – PROG. GESTÃO MAN. SEC.
+GR CUL UR ” e “0254 – PRODESUR – PROG. DESENV.
 CON.
-U . RUR L‖, nas ações ―4599 – MANUT.
+U . RUR L”, nas ações “4599 – MANUT.
 CON L O
 GUR N
-L M N R‖ e ―3691 –
+L M N R” e “3691 –
 ESTRUTURAR FEIRA DO PRODUTOR, com os elementos
 abaixo relacionados para aplicação junto à Secretaria Municipal de
 Agricultura, Pecuária e Abastecimento, como segue:

@@ -33,9 +33,9 @@ Municipal.
 
 LEI MUNICIPAL Nº 2.280/2026 DE 25 DE FEVEREIRO DE
 2026.
-―AUTORIZA A ABERTURA DE CRÉDITO
+“AUTORIZA A ABERTURA DE CRÉDITO
 ADICIONAL ESPECIAL NO ORÇAMENTO DO
-MUNICÍPIO DO ANO DE 2026.‖
+MUNICÍPIO DO ANO DE 2026.”
 Fábio Luciano Schakofski, Prefeito Municipal de Alegria, Estado do
 Rio Grande do Sul, no uso de suas atribuições legais conferidas pela
 Lei Orgânica Municipal, faz saber, que a Câmara Municipal de

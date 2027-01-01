@@ -27,7 +27,7 @@ Poder Legislativo aprova e eu sanciono a seguinte lei:
 Art. 1º Fica alterado o artigo 3º da Lei Municipal n.º 1.445/2002, e o
 Anexo I referente ao padrão de vencimento do cargo de Auxiliar de
 Escriturário, passando a viger da seguinte forma:
-―Art. 3º [...].
+“Art. 3º [...].
 DENOMINAÇÃO
 
 DA

@@ -21,7 +21,7 @@ DECRETO Nº 121/2026
 Abre Crédito Adicional Suplementar no valor de R$ 42.280,00 (QUARENTA E DOIS MIL E DUZENTOS E OITENTA REAIS),
 para reforço de dotações consignadas no orçamento vigente, e dá outras providências.
 O Prefeito Municipal de GUAÍBA, RIO GRANDE DO SUL, no uso de suas atribuições legais e de acordo com a Lei nº 4869, art. 3º, inciso III,
-alínea ―a‖, de 26 de dezembro de 2025,
+alínea “a”, de 26 de dezembro de 2025,
 DECRETA:
 Art. 1º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 3.480,00 (TRÊS MIL E
 QUATROCENTOS E OITENTA REAIS), para reforço de dotações orçamentárias, sob a seguinte classificação econômica e programática:

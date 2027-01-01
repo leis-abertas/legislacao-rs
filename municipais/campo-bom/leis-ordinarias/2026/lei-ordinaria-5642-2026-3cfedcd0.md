@@ -64,7 +64,7 @@ VII - ESPÉCIE DE INCENTIVO A SER CONCEDIDO À
 BENEFICIÁRIA:
 a) AUXÍLIO PARA O PAGAMENTO DE LOCATIVOS, até o limite
 de R$ 70.000,00 (setenta mil reais), conforme art. 4º, inciso VII,
-alínea ―a‖, da Lei Municipal nº 2499/2003;
+alínea “a”, da Lei Municipal nº 2499/2003;
 b) O valor total do auxílio para pagamento de locativos será diluído
 em 10 (dez) parcelas mensais e sucessivas de R$ 7.000,00 (sete mil
 reais), mediante reembolso, após a comprovação de pagamento pela

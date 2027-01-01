@@ -39,7 +39,7 @@ Art. 1º Fica alterado o inciso II do art. 4º da Lei Municipal nº 445, de
 04 de março de 2009, que passam a vigorar com a seguinte redação:
 “II - 02 (dois) servidores de provimento efetivo, com formação de
 nível médio ou superior e experiência comprovada na
-administração pública municipal.‖
+administração pública municipal.”
 Art. 2º Esta Lei entra em vigor na data de sua publicação.
 Gabinete do Prefeito de Santa Margarida do Sul, 24 de março de
 2026.

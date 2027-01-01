@@ -23,7 +23,7 @@ Orgânica do Município:
 FAÇO SABER que o Poder Legislativo aprovou e eu sanciono e
 promulgo a seguinte Lei:
 Art. 1º A via pública localizada no Prolongamento da Rua Donatila
-Ribeiro Arnt até a Rua ―D‖- no loteamento Eckert, no bairro São
+Ribeiro Arnt até a Rua “D”- no loteamento Eckert, no bairro São
 Francisco, entre as quadras 110, 111,114 e 115, passa a denominar-se
 Rua Edith da Silva Cunha.
 Art. 2º Esta Lei entra em vigor na data de sua publicação.

@@ -196,7 +196,7 @@ JULHO
 Evento: Dia Municipal do Corretor de Imóveis. (Lei nº 7.943/2022).
 Data: 01 a 03 de julho de 2026;
 Data: 28 a 30/08/2026;
-Evento: 2 Seminário Agenda Desenvolve Sant‟Ana, e 2º Fórum
+Evento: 2 Seminário Agenda Desenvolve Sant’Ana, e 2º Fórum
 Econômico da Fronteira Oeste.
 
 Evento: 19ª Penca da Canção Nativa - CTG Presiloha do Pago
@@ -253,7 +253,7 @@ Evento: Semana do Artesão.
 Data: 25 a 31de julho de 2026;
 
 Evento: 3º Torneio de Integração de Câmbio da Fronteira Oeste em
-Sant‟Ana do Livramento.
+Sant’Ana do Livramento.
 
 Evento: Semana binacional da ciência, tecnologia e inovação.
 
@@ -263,7 +263,7 @@ Data: 31de julho de 2026;
 
 Evento: Maior Desfile Farroupilha do Mundo.
 
-Evento: III Torneio Internacional de Cães de Polícia de Sant‟Ana do
+Evento: III Torneio Internacional de Cães de Polícia de Sant’Ana do
 Livramento.
 
 OUTUBRO

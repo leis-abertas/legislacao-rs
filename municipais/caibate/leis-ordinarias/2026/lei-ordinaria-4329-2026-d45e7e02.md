@@ -27,10 +27,10 @@ Estado do Rio Grande do Sul, no uso de suas atribuições legais
 conferidas pelo Art. 85, III da Lei Orgânica do Município, nos termos
 da Lei 4250/2025, regulamentada pelo Decreto Nº 4732/2025, torna
 público a edição da seguinte legislação
-LEI Nº 4329 de 13 de janeiro de 2026 que ‖ Altera o padrão de
+LEI Nº 4329 de 13 de janeiro de 2026 que ” Altera o padrão de
 vencimento, os requisitos e as atribuições do cargo de Assessor
 Legislativo no âmbito da Câmara Municipal de Vereadores de
-Caibaté/RS.‖
+Caibaté/RS.”
 A íntegra do documento encontra-se disponível junto no
 site:www.caibate.rs.gov.br, e a título informativo no Painel de
 Publicações Oficiais da Prefeitura Municipal de Caibaté.
@@ -42,9 +42,9 @@ no uso de suas atribuições legais conferidas pelo Art. 85, III da Lei
 Orgânica do Município, nos termos da Lei 4250/2025, regulamentada
 pelo Decreto Nº 4732/2025, torna público a edição da seguinte
 legislação
-LEI Nº 4332 de 27 de janeiro de 2026 que ‖Autoriza o Poder
+LEI Nº 4332 de 27 de janeiro de 2026 que ”Autoriza o Poder
 Executivo a contratar, em caráter temporário, 1 (um) servidor do
-cargo de Fisioterapeuta e dá outras providências.‖
+cargo de Fisioterapeuta e dá outras providências.”
 A íntegra do documento encontra-se disponível junto no
 site:www.caibate.rs.gov.br, e a título informativo no Painel de
 Publicações Oficiais da Prefeitura Municipal de Caibaté.

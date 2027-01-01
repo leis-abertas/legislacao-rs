@@ -19,7 +19,7 @@ baixado_em: 2026-10-15
 LEI MUNICIPAL N° 6.278, DE 31 DE MARÇO DE 2026.
 LEI MUNICIPAL N° 6.278, DE 31 DE MARÇO DE 2026.
 Denomina Unidade Básica de Saúde Centro Novo
-como Francisco Alexandre Morfan ―Chico Colono‖.
+como Francisco Alexandre Morfan “Chico Colono”.
 
 Art. 1º Fica alterado o §4º do art. 1º da Lei Municipal nº 4.852, de
 19 de fevereiro de 2019, para incluir a Fibromialgia, no rol de
@@ -54,8 +54,8 @@ Prefeita Municipal
 
 LEI MUNICIPAL N° 6.281, DE 22 DE ABRIL DE 2026.
 Altera dispositivos da Lei Municipal nº 6.071, de 25
-de julho de 2025, que ―Dispõe sobre a Regularização
-de Edificações‖, e dá outras providências.
+de julho de 2025, que “Dispõe sobre a Regularização
+de Edificações”, e dá outras providências.
 
 REGISTRE-SE E PUBLIQUE-SE
 DAIANA ELZA STRAPAZZON CURCI

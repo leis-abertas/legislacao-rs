@@ -19,7 +19,7 @@ baixado_em: 2026-10-15
 LEI MUNICIPAL Nº 1.875/2025, 31 DE DEZEMBRO DE 2025.
 INSTITUI PROGRAMA MAIS GENÉTICA DE
 MELHORAMENTO GENÉTICO, ATRAVÉS DA
-TÉCNICA DE FERTILIZAÇÃO ―IN VITRO‖, NO
+TÉCNICA DE FERTILIZAÇÃO “IN VITRO”, NO
 ÂMBITO DO MUNICÍPIO DE PROTÁSIO ALVES,
 DÁ OUTRAS PROVIDÊNCIAS.
 ITAMAR ANTÔNIO GIRARDI, Prefeito Municipal de Protásio
@@ -32,9 +32,9 @@ Ambiente.
 Art. 2º. O objetivo deste programa, que não substituiu ou altera as
 diretrizes fixadas em outros programas municipais, é de estimular a
 bovinocultura de leite para melhoramento do rebanho leiteiro, que se
-dará mediante o auxílio da técnica de fecundação ―in vitro‖ (FIV).
+dará mediante o auxílio da técnica de fecundação “in vitro” (FIV).
 § 1º. Caberá ao Município o pagamento dos serviços profissionais
-para coleta de embriões, da técnica de fertilização ―in vitro” incluída a
+para coleta de embriões, da técnica de fertilização “in vitro” incluída a
 implantação embrionária, limitado ao percentual de 70% (setenta por
 cento).
 

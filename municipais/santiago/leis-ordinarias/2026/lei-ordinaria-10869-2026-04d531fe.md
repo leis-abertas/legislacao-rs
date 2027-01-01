@@ -29,8 +29,8 @@ Art. 1º Concede Revisão Geral Anual de 4,10% à gratificação mensal
 dos membros do Conselho Tutelar, prevista na Lei Municipal n°
 7.442, de 25 de junho de 2015, atendendo o previsto no art. 37, inciso
 X da Constituição Federal e na Lei Municipal n.º 3.848, de 4 de
-dezembro de 2001, que ―Estabelece a data base para a revisão geral
-anual de remuneração e subsídios‖, com alterações posteriores.
+dezembro de 2001, que “Estabelece a data base para a revisão geral
+anual de remuneração e subsídios”, com alterações posteriores.
 Art. 2º As despesas decorrentes da aplicação desta Lei serão custeadas
 por dotação orçamentária própria.
 Art. 3º Esta Lei entrará em vigor na data da publicação, com efeitos

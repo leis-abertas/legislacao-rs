@@ -18,7 +18,7 @@ baixado_em: 2026-10-15
 
 LEI MUNICIPAL Nº 4363
 
-LEI Nº 4360 de 18 de março de 2026 que ―AUTORIZA O PODER
+LEI Nº 4360 de 18 de março de 2026 que “AUTORIZA O PODER
 EXECUTIVO
 A
 CONTRATAR,
@@ -41,7 +41,7 @@ Caibaté, RS, 20 de março de 2026.
 LEI Nº 4363 de 18 de março de 2026 que“ utoriza o Poder
 Executivo Municipal a receber doação, fração de imóvel rural
 localizado na zona rural do município, para instalação de poço
-tubular profundo.‖
+tubular profundo.”
 
 DANIEL SEFFRIN HERTHER
 Prefeito Municipal

@@ -37,7 +37,7 @@ II – descarte irregular de entulho ou resíduos da construção civil;
 III – deposição de resíduos em áreas verdes, praças, parques ou áreas
 de preservação;
 IV – lançamento de resíduos em bueiros, galerias pluviais ou cursos
-d‘água;
+d’água;
 
 HELIOMAR ATHAYDES FRANCO, Prefeito Municipal de São
 Leopoldo.

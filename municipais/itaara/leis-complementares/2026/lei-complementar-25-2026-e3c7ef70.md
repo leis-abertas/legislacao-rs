@@ -149,18 +149,18 @@ editada pela entidade reguladora; e
 II - ao previsto no Plano de Trabalho apresentado pela concessionária,
 aprovado pelo Poder Concedente.
 Disposições Finais
-Art. 10. Ficam revogados o art. 24, §3º, II, ―a‖, o art. 90, os arts. 300 a
+Art. 10. Ficam revogados o art. 24, §3º, II, “a”, o art. 90, os arts. 300 a
 305, o art. 480 e o Anexo XII, da Lei Complementar nº 9, de 31 de
 dezembro de 2019, que dispõem sobre a taxa de coleta e destinação de
 lixo domiciliar.
 Art. 11. O §3º do art. 12, da Lei Complementar nº 9, de 31 de
 dezembro de 2019, passa a vigorar com a seguinte redação:
-―Art. 12. [...]
+“Art. 12. [...]
 § 3º Por ato do Poder Executivo Municipal, o Município pode delegar
 a capacidade tributária através de funções de arrecadar tributos em
 geral às instituições financeiras e à concessionária de distribuição de
 energia elétrica, esse último em relação à Contribuição de Custeio da
-Iluminação Pública - COSIP.‖
+Iluminação Pública - COSIP.”
 
 Publicado por:
 Adriams Victor Hostym

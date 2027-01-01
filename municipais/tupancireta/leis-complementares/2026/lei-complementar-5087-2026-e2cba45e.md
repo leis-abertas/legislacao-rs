@@ -48,8 +48,8 @@ Prefeito de Tupanciretã
 (assinado Digitalmente Via Sistema 1DOC)
 Registre-se e Publique-se.
 
-―Art. 4º O valor do auxílio-alimentação será fixado em R$ 800,00
-(oitocentos reais) por servidor, por mês.‖
+“Art. 4º O valor do auxílio-alimentação será fixado em R$ 800,00
+(oitocentos reais) por servidor, por mês.”
 Art. 2º Esta Lei Complementar entra em vigor na data de sua
 publicação.
 GABINETE DO PREFEITO DE TUPANCIRETÃ/RS, aos 28

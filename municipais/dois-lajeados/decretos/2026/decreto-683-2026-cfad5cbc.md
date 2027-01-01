@@ -21,7 +21,7 @@ DECRETO MUNICIPAL N° 683/2026, DE 10 DE MARÇO DE
 "DECLARA SITUAÇÃO DE EMERGÊNCIA NAS
 ÁREAS DO MUNICÍPIO AFETADAS POR
 ESTIAGEM – COBRADE 1.4.1.1.0, CONFORME
-PORT.MDR N° 260/2022.‖
+PORT.MDR N° 260/2022.”
 FABIANA GIACOMIN, Prefeita Municipal de Dois Lajeados,
 Estado do Rio Grande do Sul, no uso de suas atribuições legais,
 conferidas pela Lei Orgânica Municipal e pelo Inciso VI do artigo 8º

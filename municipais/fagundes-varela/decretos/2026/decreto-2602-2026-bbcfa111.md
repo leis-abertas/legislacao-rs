@@ -101,7 +101,7 @@ R$ 50,00.
 §1º Os vale-compras instantâneos, constantes nos cupons distribuídos
 pela Prefeitura Municipal de Fagundes Varela e estabelecimentos
 apoiadores da campanha, serão obtidos mediante sistema de
-―raspadinhas‖ em que o contribuinte raspará o local indicado nas
+“raspadinhas” em que o contribuinte raspará o local indicado nas
 cartelas para averiguar possível premiação.
 §2º Os contemplados com os vale-compras instantâneos, previstos no
 inciso III deverão dirigir-se à Prefeitura Municipal, junto à Secretaria

@@ -25,13 +25,13 @@ EXTRATO DA RESCISÃO BILATERAL
 Contratada: J. L. FISCHER & CIA. LTDA. (Escolinha
 Pinguinho). Objeto: Rescisão contratual bilateral, a contar de 01 de
 janeiro de 2026. Fundamento: Art. 79, inciso II, da Lei Federal n.º
-8.666/93 e Cláusula Décima, alínea ―b.2‖, do Contrato. Contrato n.º
+8.666/93 e Cláusula Décima, alínea “b.2”, do Contrato. Contrato n.º
 269/PGM/2022. Processo Administrativo n.º 125/COMPRAS/2022.
 Data: 29/12/2025.
 Contratada: J. L. FISCHER & CIA. LTDA. (Escolinha
 Pinguinho). Objeto: Rescisão contratual bilateral, a contar de 01 de
 janeiro de 2026. Fundamento: Art. 79, inciso II, da Lei Federal n.º
-8.666/93 e Cláusula Décima, alínea ―b.2‖, do Contrato. Contrato n.º
+8.666/93 e Cláusula Décima, alínea “b.2”, do Contrato. Contrato n.º
 307/PGM/2022. Processo Administrativo n.º 156/COMPRAS/2022.
 Data: 29/12/2025.
 Publicado por:

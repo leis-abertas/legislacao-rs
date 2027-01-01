@@ -18,10 +18,10 @@ baixado_em: 2026-10-15
 
 LEI N° 10.929, DE 20 DE FEVEREIRO DE 2026
 Altera dispositivo da Lei Municipal nº 6.487, de 21
-de março de 2012, que ―Dispõe sobre os quadros de
+de março de 2012, que “Dispõe sobre os quadros de
 cargos e funções públicas do Município de Santo
 Antônio da Patrulha-RS, estabelece o Plano de
-Carreira dos Servidores e dá outras providências.‖
+Carreira dos Servidores e dá outras providências.”
 O PREFEITO MUNICIPAL de Santo Antônio da Patrulha, no uso das
 atribuições que lhe confere o art. 53, inciso IV, da Lei Orgânica do
 Município,
@@ -36,11 +36,11 @@ www.diariomunicipal.com.br/famurs
 
 Rio Grande do Sul , 23 de Fevereiro de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul •
 Provimento Efetivo, previsto no artigo 3º, a Lei Municipal n.º 6.487,
-de 21 de março de 2012, que ―Dispõe sobre os quadros de cargos e
+de 21 de março de 2012, que “Dispõe sobre os quadros de cargos e
 funções públicas do Município de Santo Antônio da Patrulha-RS,
 estabelece o Plano de Carreira dos Servidores e dá outras
 providências, como segue:
-―Denominação da Categoria Funcional
+“Denominação da Categoria Funcional
 Atendente de Farmácia
 
 N.º de Cargos

@@ -25,26 +25,26 @@ Orgânica do Município, sanciono a seguinte,
 LEI:
 Art. 1º Fica alterado o art. 1º da Lei nº 2.046/1997, que passa a
 vigorar com a seguinte redação:
-―Art. 1º Fica instituído o Conselho Municipal de Turismo COMTUR, que tem como objetivo orientar e promover o turismo no
-Município.‖.
+“Art. 1º Fica instituído o Conselho Municipal de Turismo COMTUR, que tem como objetivo orientar e promover o turismo no
+Município.”.
 Art. 2º Ficam alterados o caput e o § 2º do art. 2º da Lei nº
 2.046/1997, que passam a vigorar com a seguinte redação:
-―Art. 2º O Conselho Municipal de Turismo - COMTUR será
+“Art. 2º O Conselho Municipal de Turismo - COMTUR será
 constituído por 12 (doze) membros titulares e seus respectivos
 suplentes, observada a composição paritária entre o Poder Público
 Municipal e a Sociedade Civil Organizada, com 6 (seis)
 representantes de cada segmento.
 § 2º Os representantes das Secretarias Municipais de Esporte e Lazer;
 Cultura e Turismo; Educação; e Desenvolvimento Econômico e
-Inovação serão membros natos do Conselho Municipal de Turismo.‖.
+Inovação serão membros natos do Conselho Municipal de Turismo.”.
 
 www.diariomunicipal.com.br/famurs
 
 186
 
 Rio Grande do Sul , 27 de Abril de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul • ANO XVIII | Nº 4316
-Art. 3º Na Lei nº 2.046/1997, onde constar o termo ―CMT‖, leia-se
-―COMTUR‖.
+Art. 3º Na Lei nº 2.046/1997, onde constar o termo “CMT”, leia-se
+“COMTUR”.
 Art. 4º Esta Lei entra em vigor na data da sua publicação.
 Sapucaia do Sul, 23 de abril de 2026.
 JOSÉ NESTOR DE OLIVEIRA BERNARDES

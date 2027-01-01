@@ -30,10 +30,10 @@ Art. 4º A regulamentação do Prêmio, incluindo critérios de avaliação,
 prazos e forma de premiação, será estabelecida pela Comissão
 expressa no artigo 3º.
 Art. 5º Fica revogada a Lei nº 9.403, de 30 de agosto de 2021, que
-―Institui a Comenda de reconhecimento social Charles Roberto Pranke
+“Institui a Comenda de reconhecimento social Charles Roberto Pranke
 como homenagem oficial do Município às personalidades e entidades
 que se destacaram nas práticas sociais, e que tenham contribuído para
-a projeção do Município e dá outras providências‖.
+a projeção do Município e dá outras providências”.
 
 HELIOMAR ATHAYDES FRANCO, Prefeito Municipal de São
 Leopoldo.

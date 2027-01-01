@@ -24,9 +24,9 @@ www.diariomunicipal.com.br/famurs
 42
 
 Rio Grande do Sul , 19 de Março de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul •
-―AUTORIZA O PODER EXECUTIVO MUNICIPAL A ABRIR
+“AUTORIZA O PODER EXECUTIVO MUNICIPAL A ABRIR
 CRÉDITO ESPECIAL NO VALOR DE R$ 100.000,00 (CEM MIL
-REAIS).‖
+REAIS).”
 DOUGLAS MARTELLO DE SOUZA SILVEIRA, Prefeito
 Municipal de Alvorada, no uso de suas atribuições legais, faz saber
 em cumprimento ao art. 49, inciso IV da Lei Orgânica Municipal que

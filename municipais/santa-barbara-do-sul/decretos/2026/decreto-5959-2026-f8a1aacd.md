@@ -25,7 +25,7 @@ conforme especifica.
 Torno Público, que foi realizado o processo de dispensa de licitação nº
 16/2026, com fulcro no art. 75, inc XV da Lei Federal nº 14.133/21,
 Contratação do SESC – Unidade Operacional Sesc Cruz Alta para
-realização do serviço cultural ―Caravana Encantada‖.
+realização do serviço cultural “Caravana Encantada”.
 CONTRATADO: SESC – ADMINISTRAÇÃO REGIONAL NO
 ESTADO DO RIO GRANDE DO SUL – CNPJ: 03.575.238/000133, com valor total de R$ 4.950,00 (quatro mil novecentos e
 cinquenta reais), para que produza seus jurídicos e legais efeitos.

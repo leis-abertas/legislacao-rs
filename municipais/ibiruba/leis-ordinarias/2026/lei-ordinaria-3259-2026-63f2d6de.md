@@ -31,7 +31,7 @@ estabelecida pela Lei Federal nº 13.019/2014, de 31 de julho, e de
 acordo com o Plano de Trabalho, a firmar Termo de Fomento com a
 Associação Ibirubá de Futsal (ASIF), inscrita no CNPJ nº
 89.707.095/0001-91, objetivando o repasse no valor de R$ 60.000,00
-(sessenta mil reais), para a execução do Projeto ―Escolinha da ASIF‖.
+(sessenta mil reais), para a execução do Projeto “Escolinha da ASIF”.
 Parágrafo único. O projeto tem por finalidade promover o
 desenvolvimento integral de crianças e adolescentes, por meio da
 prática do futsal, incentivando a formação cidadã, a inclusão social, a

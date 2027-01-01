@@ -74,7 +74,7 @@ Agricultura e Comercio.
 II – Fica atualizado o valor da proposta, nas referidas Leis, tendo em
 vista a inclusão da atividade constante no inciso I deste artigo.
 III – Fica incluída a seguinte redação no objetivo do programa:
-―Aquisição de Máquinas e Equipamentos‖.
+“Aquisição de Máquinas e Equipamentos”.
 
 VALOR: R$ 254.300,00 (DUZENTOS E CINQUENTA E QUATRO
 MIL E TREZENTOS REAIS)

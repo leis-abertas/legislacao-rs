@@ -22,7 +22,7 @@ Salários e dá outras providências.
 O PREFEITO MUNICIPAL DE DOM FELICIANO, no uso de suas atribuições legais e de conformidade com a Lei Orgânica do Município.
 FAZ SABER, que a Câmara Municipal de Vereadores aprovou e eu nos termos da Lei Orgânica Municipal, sanciono a seguinte Lei:
 Art. 1º - Fica alterada a tabela de pagamento dos cargos de provimento efetivo de que trata o art. 22, I, da Lei Municipal nº 4.350, de 27 de janeiro de 2022, unicamente nos Padrões 4.1 e 5, nos seguintes termos:
-―Art. 22 (...)
+“Art. 22 (...)
 I – (...)
 
 www.diariomunicipal.com.br/famurs
@@ -147,7 +147,7 @@ N3
 (...)
 (...)
 (...)
-(...)‖
+(...)”
 
 Art. 2º - Fica alterado o inciso I do §3º do art. 23 da Lei Municipal nº 4.350, de 27 de janeiro de 2022, que passa a vigorar com a seguinte redação:
 Art. 23 – (...)

@@ -30,12 +30,12 @@ disposto no Art. 42 da Lei Federal 4.320/1964, a abrir um Crédito
 Especial no valor de R$ 30.000,00 (trinta mil reais), com inclusão no
 PPA- Plano Plurianual 2026/2029, na LDO – Lei de Diretrizes
 Orçamentárias e na LOA – Lei Orçamentária Anual, ambas de 2026,
-no Programa ―0223 – G
+no Programa “0223 – G
 O
 COL R
-MOCRÁ C ‖,
-na ação ―3932 – REESTRUTURAR A EDUCAÇÃO – EP
-202336660001‖, com os elementos abaixo relacionados para
+MOCRÁ C ”,
+na ação “3932 – REESTRUTURAR A EDUCAÇÃO – EP
+202336660001”, com os elementos abaixo relacionados para
 aplicação na Secretaria Municipal de Educação, como segue:
 Crédito Especial:
 RUBRICA

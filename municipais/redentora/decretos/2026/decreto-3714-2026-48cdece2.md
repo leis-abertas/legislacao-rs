@@ -26,14 +26,14 @@ lhe são conferidas pela Legislação vigente e,
 
 GABINETE
 LEI MUNICIPAL Nº 3.011/2026
-―CONCEDE ANISTIA DE MULTA E DISPENSA
+“CONCEDE ANISTIA DE MULTA E DISPENSA
 JUROS
 DE
 DÉBITOS
 MUNICIPAIS
 TRIBUTÁRIOS E NÃO TRIBUTÁRIOS EM
 DÍVIDA; INSTITUI O REFIS MUNICIPAL 2025, E
-DÁ OUTRAS PROVIDÊNCIAS‖.
+DÁ OUTRAS PROVIDÊNCIAS”.
 MALBERK ANTOINE KUNST DULLIUS, Prefeito Municipal de
 Redentora, Estado do Rio Grande do Sul, no uso das atribuições que
 lhe são conferidas pela Legislação vigente,

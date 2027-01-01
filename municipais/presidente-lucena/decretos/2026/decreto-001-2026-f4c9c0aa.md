@@ -24,19 +24,19 @@ O PREFEITO MUNICIPAL DE PRESIDENTE LUCENA- RS
 em exercício, no uso de suas atribuições legais,
 
 CONSIDERANDO o disposto na Lei Municipal nº 1.341, DE 23 DE
-SETEMBRO DE 2021, que ―ALTERA O ART. 107 DA LEI
+SETEMBRO DE 2021, que “ALTERA O ART. 107 DA LEI
 MUNICIPAL Nº 807, DE 02 DE JANEIRO DE 2012, QUE DISPÕE
 SOBRE O REGIME JURÍDICO DOS SERVIDORES PÚBLICOS DO
 MUNICÍPIO DE PRESIDENTE LUCENA E DÁ OUTRAS
-PROVIDÊNCIAS‖, que prevê que a remuneração dos servidores
+PROVIDÊNCIAS”, que prevê que a remuneração dos servidores
 durante o seu período de férias dar-se-á nos termos do que dispõe a
 Lei Municipal nº 011, de 28 de janeiro de 1993 e o acréscimo de 1/3
 (um terço) será pago proporcionalmente ao número de dias de férias
 concedidos em até 02 (dois) dias úteis antes do início de seu gozo.
 
 CONSIDERANDO o disposto na Lei Municipal nº313, de 18 de
-janeiro de 2001, que ―Institui a Unidade de Referencia Municipal
-(URM) e dá outras providências‖;
+janeiro de 2001, que “Institui a Unidade de Referencia Municipal
+(URM) e dá outras providências”;
 
 RESOLVE:
 

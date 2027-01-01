@@ -92,7 +92,7 @@ art. 12 e os §§1º e 2º do art. 18 da Lei Municipal nº 2.059, de 09 de
 novembro de 2006, com a redação estabelecida pela Lei Municipal nº
 4.637, de 14 de julho de 2025, passando a vigorar com a seguinte
 redação:
-―Art. 12 – (...)
+“Art. 12 – (...)
 §1º (...)
 I – (...)
 a) na classe B: R$ 394,82 (trezentos e noventa e quatro reais e oitenta
@@ -160,7 +160,7 @@ www.diariomunicipal.com.br/famurs
 §3º O valor mensal da bolsa-auxílio será reajustado anualmente no
 mês de janeiro, por meio de ato do Poder Executivo, mediante
 aplicação do índice de revisão geral anual concedido aos servidores
-públicos municipais.‖
+públicos municipais.”
 Art. 10 - Após a aplicação dos percentuais dispostos nos artigos 1º e
 2º desta Lei, o vencimento básico da função pública de Visitador do
 Programa Primeira Infância Melhor (PIM), de que trata o art. 2º da Lei

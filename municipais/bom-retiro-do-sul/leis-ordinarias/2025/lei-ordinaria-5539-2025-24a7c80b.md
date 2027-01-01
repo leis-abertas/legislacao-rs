@@ -30,12 +30,12 @@ Vargas no município de Bom Retiro do Sul/RS, com as seguintes
 dimensões e confrontações: seguindo o sentido anti-horário e
 começando pelo lado do sul, a área confronta-se com a Rua Max
 Lengler, onde forma esquina, numa extensão de 6,75m, quando forma
-ângulo de 152°57‘; confrontando-se ao sudeste, com a Rua Onívia
+ângulo de 152°57’; confrontando-se ao sudeste, com a Rua Onívia
 Martins Menezes, numa extensão de de 20,53m, quando forma ângulo
-de 52º27‘, confrontando-se ao nordeste, com as terras de Heitor Tag,
-numa extensão de 23,78m quando forma ângulo de 74º41‘,
+de 52º27’, confrontando-se ao nordeste, com as terras de Heitor Tag,
+numa extensão de 23,78m quando forma ângulo de 74º41’,
 confrontando-se ao oeste, com área C, numa extensão de 19,70m,
-quando forma ângulo de 79º55‘ e encontra o ponto de origem ,
+quando forma ângulo de 79º55’ e encontra o ponto de origem ,
 fechando assim o perímetro, matriculada sob o nº 11.128, do Registro
 de imóveis de Bom Retiro do Sul – RS, cadastramento
 administrativamente no setor 04, quadra 10, sem número de lote,

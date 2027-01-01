@@ -69,7 +69,7 @@ Comercio.
 II – Fica atualizado o valor da proposta, nas referidas Leis, tendo em
 vista a inclusão da atividade constante no inciso I deste artigo.
 III – Fica incluída a seguinte redação no objetivo do programa:
-―Escavação de Microaçudes‖, para agricultores familiares que
+“Escavação de Microaçudes”, para agricultores familiares que
 necessitam de açudes para irrigação e plantações e dessedentação
 animal.
 

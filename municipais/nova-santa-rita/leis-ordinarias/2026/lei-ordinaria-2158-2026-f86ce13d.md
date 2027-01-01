@@ -46,7 +46,7 @@ Data do certame: 20 de abril de 2026
 Abertura da Sessão: às 14h00min.
 Recebimento das Propostas: de 06 de abril às 14h00min, até 20 de
 abril de 2026 às 13h59min.
-O edital e seus anexos poderão ser obtidos por meio de ―download”
+O edital e seus anexos poderão ser obtidos por meio de “download”
 no site do Município: www.novobarreiro.rs.gov.br, no Portal de
 Compras Públicas www.portaldecompraspublicas.com.br ou no
 PNCP.

@@ -18,9 +18,9 @@ baixado_em: 2026-10-15
 
 LEI Nº 2928 DE 16 DE MARÇO DE 2026
 Altera dispositivos da Lei 2876 de 24 de novembro
-de 2025 que ―Autoriza o Poder Executivo a realizar o
+de 2025 que “Autoriza o Poder Executivo a realizar o
 Processo Seletivo e a contratar servidores
-temporários para a Secretaria de Saúde‖.
+temporários para a Secretaria de Saúde”.
 O PREFEITO MUNICIPAL DE XANGRI-LÁ, faz saber que a
 Câmara de Vereadores aprovou e eu, em cumprimento ao art. 61, IV
 da Lei Orgânica do Município, sanciono a seguinte Lei:

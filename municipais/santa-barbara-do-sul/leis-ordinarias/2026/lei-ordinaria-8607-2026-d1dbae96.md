@@ -32,10 +32,10 @@ disposto no Art. 42 da Lei Federal 4.320/1964, a abrir um Crédito
 Especial no valor de R$ 384.205,00 (trezentos e oitenta e quatro mil e
 duzentos e cinco reais), com inclusão no PPA - Plano Plurianual
 2026/2029, na LDO – Lei de Diretrizes Orçamentárias e na LOA –
-Lei Orçamentária Anual, ambas de 2026, no Programa ―0253 –
-RECUPERAÇÃO E MELHORIA DA INFRAESTRUTURA‖, na
-ação ―3026 – AMPL./MELHORAM/ CONSERVAÇÃO VIAS
-PÚBLICAS‖, com os elementos abaixo relacionados para aplicação
+Lei Orçamentária Anual, ambas de 2026, no Programa “0253 –
+RECUPERAÇÃO E MELHORIA DA INFRAESTRUTURA”, na
+ação “3026 – AMPL./MELHORAM/ CONSERVAÇÃO VIAS
+PÚBLICAS”, com os elementos abaixo relacionados para aplicação
 junto à Secretaria Municipal de Obras, como segue:
 Crédito Especial:
 

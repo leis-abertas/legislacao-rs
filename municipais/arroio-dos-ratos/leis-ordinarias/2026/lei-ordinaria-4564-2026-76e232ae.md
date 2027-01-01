@@ -33,15 +33,15 @@ do III CURSO DE CAPACITAÇÃO E EQUIDADE DE
 GÊNERO E I CURSO INTERMUNICIPAL na cidade de ButiáRS, no período de 24 a 27 de março de 2026.
 
 DISPÕE SOBRE OS JOGOS ESTUDANTIS DO
-MUNICÍPIO DE ARROIO DOS RATOS- JEAR‘S E
-MINI JEAR‘S E OS JEAR‘S INCLUSIVOS DÁ
+MUNICÍPIO DE ARROIO DOS RATOS- JEAR’S E
+MINI JEAR’S E OS JEAR’S INCLUSIVOS DÁ
 OUTRAS PROVIDÊNCIAS.
 DARCI RENATO FEITEN, Prefeito Municipal de Arroio dos Ratos
 - RS, no uso de suas atribuições legais,
 FAZ SABER, que a Câmara Municipal aprovou e eu sanciono e
 promulgo a seguinte LEI:
 Art. 1º.- São instituídos, em caráter permanente, os Jogos Estudantis
-de Arroio dos Ratos-JEAR‘S e os MINI JEAR‘S, e os JEAR‘S
+de Arroio dos Ratos-JEAR’S e os MINI JEAR’S, e os JEAR’S
 Inclusivos com o objetivo de promover intercâmbio sócio desportivo
 da juventude, integrar, promover e formar jovens atletas através do
 esporte escolar em nosso município.
@@ -53,7 +53,7 @@ com a Coordenação do Desporto.
 Art. 2º.- A participação a que se refere o art. 1º é destinada aos alunos
 do 9º ano do Ensino Fundamental.
 
-Art. 3º.- Tem direito à inscrição e participação nos Jogos EstudantisJEARS e Mini JEARS e JEAR‖S Inclusivos, estudantes de todas as
+Art. 3º.- Tem direito à inscrição e participação nos Jogos EstudantisJEARS e Mini JEARS e JEAR”S Inclusivos, estudantes de todas as
 escolas municipais, estaduais, particulares e as conveniadas sediadas
 no Município de Arroio dos Ratos que preencham os requisitos
 exigidos no regulamento a ser publicado pela Secretaria de Educação.

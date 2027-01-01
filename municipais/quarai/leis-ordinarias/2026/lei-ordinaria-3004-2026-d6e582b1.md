@@ -32,11 +32,11 @@ representantes do Poder Público e da sociedade civil.
 § 3º A participação no Comitê será considerada serviço público
 relevante, não remunerado.
 
-―REVOGA O DECRETO Nº 2133, DE 22 DE
+“REVOGA O DECRETO Nº 2133, DE 22 DE
 AGOSTO DE 2023, INSTITUI O COMITÊ
 MUNICIPAL INTERSETORIAL DE POLÍTICAS
 PÚBLICAS PARA A PRIMEIRA INFÂNCIA E DÁ
-OUTRAS PROVIDÊNCIAS‖.
+OUTRAS PROVIDÊNCIAS”.
 PAULO SERGIO GONZATTO, Prefeito Municipal em Exercício
 de Redentora, Estado do Rio Grande do Sul, no uso das atribuições
 que lhe são conferidas pela Legislação vigente,

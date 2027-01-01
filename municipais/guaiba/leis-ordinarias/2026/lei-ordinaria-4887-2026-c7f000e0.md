@@ -29,7 +29,7 @@ quadrados), área destinada ao prolongamento e melhoria do sistema
 viário municipal com área de 4.758,48m² (quatro mil setecentos e
 cinquenta e oito metros e quarenta e oito decímetros quadrados) bem
 
-Altera a alínea ―a‖ do inciso I do art. 2º e o art. 3º da
+Altera a alínea “a” do inciso I do art. 2º e o art. 3º da
 Lei Municipal nº 1.990/2005 e dá outras
 providências.
 MARCELO MARANATA SOARES REINALDO,
@@ -53,22 +53,22 @@ LEI:
 VII – Secretaria Municipal de Políticas para Mulheres, Direitos
 Humanos e Cidadania;
 
-Art. 1º Fica alterada a redação da alínea ―a‖ do inciso I do art. 2º da
+Art. 1º Fica alterada a redação da alínea “a” do inciso I do art. 2º da
 Lei Municipal nº 1.990/2005, que passa a vigorar com a seguinte
 redação:
 
-[...]‖
+[...]”
 
 [...]
 
 Art. 3º Esta Lei entra em vigor na data da sua publicação.
-―Art. 2º [...]
+“Art. 2º [...]
 Gabinete do Prefeito Municipal de Guaíba, em 09 de março de 2026.
 I – [...]
 a)os recursos de que trata esta alínea advirão do próprio orçamento
 municipal, a critério do Poder Executivo Municipal devendo constar
 na LDO, LOA e serão alocados na Secretaria Municipal de Governo.
-[...]‖
+[...]”
 
 MARCELO MARANATA SOARES REINALDO,
 Prefeito Municipal

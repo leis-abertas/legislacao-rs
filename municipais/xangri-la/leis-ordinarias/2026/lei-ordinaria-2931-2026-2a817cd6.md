@@ -35,12 +35,12 @@ fortalecimento das tradições locais.
 Art. 2º Fica incluído o inciso CXXXV, no art. 1º da Lei nº 698/2005,
 que institui o calendário de eventos, que passa a vigorar com a
 seguinte redação:
-―CXXXV – Carnaval de Rua.‖
+“CXXXV – Carnaval de Rua.”
 
 CONCEDE APOSENTADORIA VOLUNTÁRIA POR IDADE E
 TEMPO DE CONTRIBUIÇÃO À SERVIDORA SILVANA MARIA
 GIRARDI DE MEDEIROS, no cargo de Professora, padrão 09, classe
-―F‖, matrícula nº 2787, Regime Jurídico Estatutário, carga horária de 20
+“F”, matrícula nº 2787, Regime Jurídico Estatutário, carga horária de 20
 horas semanais, com proventos mensais integrais em conformidade com a
 legislação vigente, a ser custeada pelo Instituto de Previdência Social dos
 Servidores do Município de Xangri-Lá - PREV-XANGRI-LÁ, a contar de

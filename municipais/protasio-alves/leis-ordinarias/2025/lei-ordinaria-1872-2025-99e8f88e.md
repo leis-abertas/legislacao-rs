@@ -41,7 +41,7 @@ do BANRISUL para servir à população do Município.
 Art. 3º- A presente cessão não onerosa vigorará pelo prazo de 06
 (seis) meses a contar de 1º de janeiro de 2026 encerrando em 30 de
 junho de 2026.
-Parágrafo único. O prazo previsto no ―caput‖ do presente artigo
+Parágrafo único. O prazo previsto no “caput” do presente artigo
 poderá ser prorrogado por iguais e sucessivos períodos, em havendo
 interesse das partes.
 Art. 4º- A cessão do bem imóvel autorizada por esta Lei será extinta:

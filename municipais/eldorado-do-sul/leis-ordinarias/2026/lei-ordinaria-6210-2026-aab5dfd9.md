@@ -18,9 +18,9 @@ baixado_em: 2026-10-15
 
 LEI MUNICIPAL N° 6.210, DE 13 DE JANEIRO DE 2026.
 REGISTRE-SE E PUBLIQUE-SE
-―Altera o inciso IV do parágrafo único do art. 27 da
+“Altera o inciso IV do parágrafo único do art. 27 da
 Lei Municipal nº 2.792, de 12 de dezembro de
-2007.‖
+2007.”
 
 ADELAR DE SENA RODRIGUES
 Secretário da Administração

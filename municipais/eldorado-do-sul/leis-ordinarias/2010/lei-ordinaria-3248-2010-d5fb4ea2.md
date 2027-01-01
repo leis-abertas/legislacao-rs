@@ -20,10 +20,10 @@ LEI MUNICIPAL Nº 3.248 DE 24 DE MARÇO DE 2010, QUE
 DISPÕE SOBRE A CONCESSÃO DE VALE-ALIMENTAÇÃO
 AOS SERVIDORES MUNICIPAIS.”
 LEI MUNICIPAL N° 6.209, DE 13 DE JANEIRO DE 2026.
-―Altera o caput e os incisos I, II e III do art. 1º. da Lei
+“Altera o caput e os incisos I, II e III do art. 1º. da Lei
 Municipal nº 3.248 de 24 de março de 2010, que
 Dispõe sobre a Concessão de Vale-Alimentação aos
-Servidores Municipais.‖
+Servidores Municipais.”
 A PREFEITA MUNICIPAL DE ELDORADO DO SUL, Estado do
 Rio Grande do Sul, JULIANA DIAS FAGUNDES CARVALHO,
 faz saber, que a Câmara Municipal aprovou e que, no uso das
@@ -39,7 +39,7 @@ LEI
 Art. 1º Fica alterado o inciso IV do parágrafo único do art. 27 da Lei
 Municipal nº 2.792, de 12 de dezembro de 2007, que passa a vigorar
 com a seguinte redação:
-―IV – O valor do vale-alimentação concedido aos Conselheiros
+“IV – O valor do vale-alimentação concedido aos Conselheiros
 Tutelares será de R$ 665,68 (seiscentos e sessenta e cinco reais e
 sessenta e oito centavos) mensais, reajustado anualmente pelo Índice
 Oficial do Município, no mês de janeiro.”
@@ -52,7 +52,7 @@ LEI
 Art. 1º Fica alterado o caput e os incisos I, II e III do art. 1º. da Lei
 Municipal nº 3.248, de 24 de março de 2010, que passa a ter a
 seguinte redação:
-―Art. 1º Fica o Poder Executivo Municipal autorizado a adquirir e
+“Art. 1º Fica o Poder Executivo Municipal autorizado a adquirir e
 conceder vales-alimentação aos servidores do Poder Executivo
 municipal ativos, na seguinte forma:
 I – Os servidores que trabalham em jornada mínima de 08 (oito)

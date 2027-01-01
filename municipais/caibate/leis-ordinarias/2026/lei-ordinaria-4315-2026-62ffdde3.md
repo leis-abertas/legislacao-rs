@@ -22,10 +22,10 @@ Estado do Rio Grande do Sul, no uso de suas atribuições legais
 conferidas pelo Art. 85, III da Lei Orgânica do Município, nos termos
 da Lei 4250/2025, regulamentada pelo Decreto Nº 4732/2025, torna
 público a edição da seguinte legislação:
-LEI Nº 4315 de 13 de janeiro de 2026 que ―ABRE CRÉDITO
+LEI Nº 4315 de 13 de janeiro de 2026 que “ABRE CRÉDITO
 ADICIONAL ESPECIAL AO ORÇAMENTO VIGENTE PARA
 AQUISIÇÃO DE DISTRIBUIDOR DE CHORUME, RECURSO
-DA CONSULTA POPULAR 24/25.‖
+DA CONSULTA POPULAR 24/25.”
 A íntegra do documento encontra-se disponível junto no
 site:www.caibate.rs.gov.br, e a título informativo no Painel de
 Publicações Oficiais da Prefeitura Municipal de Caibaté.

@@ -18,8 +18,8 @@ baixado_em: 2026-10-15
 
 LEI N° 10.936, DE 3 DE MARÇO DE 2026
 Altera dispositivo da Lei Municipal n.º 5.663, de 12
-de janeiro de 2009, que ―Dispõe sobre a Estrutura
-Organizacional do Poder Executivo Municipal‖, com
+de janeiro de 2009, que “Dispõe sobre a Estrutura
+Organizacional do Poder Executivo Municipal”, com
 alterações posteriores e dá outras providências.
 O PREFEITO MUNICIPAL de Santo Antônio da Patrulha, no uso das
 atribuições que lhe confere o art. 53, inciso IV, da Lei Orgânica do
@@ -33,8 +33,8 @@ www.diariomunicipal.com.br/famurs
 
 Rio Grande do Sul , 04 de Março de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul •
 Art. 1º O art. 31, da Lei Municipal n.º 5.663, de 12 de janeiro de 2009,
-que ―Dispõe sobre a Estrutura Organizacional do Poder Executivo
-Municipal‖, com alterações posteriores, passa a vigorar com a
+que “Dispõe sobre a Estrutura Organizacional do Poder Executivo
+Municipal”, com alterações posteriores, passa a vigorar com a
 seguinte redação:
 "Art. 31.A Secretaria Municipal da Saúde (SEMSA) tem a seguinte
 estrutura básica:
@@ -63,7 +63,7 @@ RODRIGO GOMES MASSULO
 Prefeito Municipal
 Registre-se e publique-se
 
-―Denominação da Categoria Funcional
+“Denominação da Categoria Funcional
 Oficial Administrativo
 Tecnólogo em Agrimensura
 

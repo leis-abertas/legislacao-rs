@@ -18,8 +18,8 @@ baixado_em: 2026-10-15
 
 LEI N° 10.941, DE 3 DE MARÇO DE 2026
 Altera dispositivos da Lei Municipal nº 10.737, de 14
-de outubro de 2025, que ―Dispõe sobre a Lei de
-Diretrizes Orçamentárias para o exercício de 2026.‖
+de outubro de 2025, que “Dispõe sobre a Lei de
+Diretrizes Orçamentárias para o exercício de 2026.”
 
 f) criação e nomeação de Cargos em Comissão / Funções de
 Confiança: Coordenador do Setor de Segurança no Trabalho 1 vaga.
@@ -43,10 +43,10 @@ RODRIGO GOMES MASSULO
 Prefeito Municipal
 
 Art. 1° Fica alterado o inciso I , do artigo 26, da Lei n.º 10.737, de 14
-de outubro de 2025, que ―Dispõe sobre a Lei de Diretrizes
+de outubro de 2025, que “Dispõe sobre a Lei de Diretrizes
 Orçamentárias para o exercício de 2026", que passa (ou passam) a
 vigorar com a seguinte redação:
-―I – no Poder Executivo:
+“I – no Poder Executivo:
 a) nomeação de servidores para os cargos de Agente Sanitário 2
 vagas; Assistente Social 1 vaga; Atendente de Farmácia 1 vaga;
 Auxiliar de Serviços Técnicos 1 vaga, Cirurgião Dentista 20hs 4

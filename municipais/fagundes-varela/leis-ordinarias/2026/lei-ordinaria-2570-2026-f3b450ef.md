@@ -62,11 +62,11 @@ divisa com terras do Cemitério Municipal; deste ponto deflete para
 oeste 40,50 metros daí para o sul 17,10 metros, fazendo divisa com
 terras de Guilherme Testa, deste ponto deflete para oeste 3530 metros
 fazendo divisa com terras de Nelson Lazzari.” Matrícula n.º 10.507,
-do Ofício de Registro de Imóveis de Veranópolis/RS.‖
+do Ofício de Registro de Imóveis de Veranópolis/RS.”
 Art. 2º Ainda, resta determinada ao Poder Executivo transformar o
 imóvel urbano, onde está localizada a Praça 8 de Dezembro, a seguir
 descriminado em área verde:
-―Um imóvel urbano na cidade de Fagundes Varela, RS, CEP 95333000, destinada como ÁREA DE USO INSTITUCIONAL, com a
+“Um imóvel urbano na cidade de Fagundes Varela, RS, CEP 95333000, destinada como ÁREA DE USO INSTITUCIONAL, com a
 denominação administrativa de lote nº 42 da quadra 42, zona 04,
 distrito 01, com a área de 5.115,00m² (cinco mil e cento e quinze
 metros quadrados) de terras sem benfeitorias, localizado no lado par
@@ -76,7 +76,7 @@ ao norte, por 62,00 metros, com a Rua Carlos Testa; ao sul, por
 62,00 metros, com a Rua Attilio Bassani; ao leste, por 82,50 metros,
 com a Rua Oito de Dezembro, e ao oeste, por 82,50 metros, com a
 Rua Irmã Pastorinha.” Matrícula n.º 33.719, do Ofício de Registro de
-Imóveis de Veranópolis/RS.‖
+Imóveis de Veranópolis/RS.”
 Art. 3º A desafetação dos imóveis descritos no art. 1º e 2º, faz-se
 necessário para a construção de um Centro de Convivência.
 Art. 4º As despesas eventuais decorrentes da aplicação desta Lei

@@ -36,8 +36,8 @@ Complementar n° 101, de 4 de maio de 2000.
 Art. 2º Para pagamento do principal, juros, tarifas bancárias e outros
 encargos da operação de crédito de que trata esta Lei, fica o Poder
 Executivo autorizado a ceder ou vincular em garantia, em caráter
-irrevogável e irretratável, a modo ―pro solvendo‖, as receitas a que se
-referem os artigos 158 e 159, inciso I, alíneas ―b‖, ―d‖, ―e‖ e ―f‖ e
+irrevogável e irretratável, a modo “pro solvendo”, as receitas a que se
+referem os artigos 158 e 159, inciso I, alíneas “b”, “d”, “e” e “f” e
 parágrafo 3º, nos termos do art. 167, IV, todos da Constituição
 Federal, ou outros recursos que, com idêntica finalidade, venham a
 substituí-los, bem como outras garantias admitidas em direito.

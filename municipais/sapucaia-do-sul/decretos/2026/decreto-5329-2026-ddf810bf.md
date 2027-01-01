@@ -28,9 +28,9 @@ Município,
 DECRETA:
 Art. 1º Fica incluído o inciso XLV ao art. 1º do Decreto nº
 4.920/2023, que passa a vigorar com a seguinte redação:
-―Art. 1º ...
+“Art. 1º ...
 ...
-XLV- Projeto Atendimento em Turno Inverso - ATI.‖.
+XLV- Projeto Atendimento em Turno Inverso - ATI.”.
 Art. 2º Este Decreto entra em vigor na data de sua publicação.
 Sapucaia do Sul, 13 de março de 2026.
 VOLMIR RODRIGUES

@@ -29,9 +29,9 @@ Estado do Rio Grande do Sul, no uso de suas atribuições legais
 conferidas pelo Art. 85, III da Lei Orgânica do Município, nos termos
 da Lei 4250/2025, regulamentada pelo Decreto Nº 4732/2025, torna
 público a edição da seguinte legislação:
-LEI Nº 4367 de 31 de março de 2026 que ―Autoriza o Poder
+LEI Nº 4367 de 31 de março de 2026 que “Autoriza o Poder
 Executivo a conceder auxílio à entidade do município – CTG
-Sentinelas do Caaró - e dá outras providências‖
+Sentinelas do Caaró - e dá outras providências”
 
 www.diariomunicipal.com.br/famurs
 

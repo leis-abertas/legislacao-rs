@@ -48,17 +48,17 @@ Prefeita Municipal
 Destinadas ao Vencimento dos Agentes Comunitários de Saúde e dos
 Agentes de Combate ás Endemias..
 
-Sant‘Ana do Livramento, 16 de janeiro de 2026.
+Sant’Ana do Livramento, 16 de janeiro de 2026.
 
-Sant‘Ana do Livramento, 22 de janeiro de 2026.
+Sant’Ana do Livramento, 22 de janeiro de 2026.
 
 Art. 1º Altera o Anexo VIII na Lei Nº 8.482 de 31 de outubro de
-2025, que ―Dispões sobre as Diretrizes para elaboração e execução da
-Lei Orçamentária para 2025‖, viabilizando o aumento de vagas para
+2025, que “Dispões sobre as Diretrizes para elaboração e execução da
+Lei Orçamentária para 2025”, viabilizando o aumento de vagas para
 contratação temporária de Técnico Eletricista e Agente Operacional
 para o Departamento de Água e Esgotos – DAE.
 Art. 2º Esta lei entra em vigor na data de sua publicação.
-Sant‘Ana do Livramento, 21 de janeiro de 2026.
+Sant’Ana do Livramento, 21 de janeiro de 2026.
 ANA LUIZA MOURA TAROUCO
 Prefeita Municipal
 

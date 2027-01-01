@@ -32,7 +32,7 @@ e Comercio.
 II – Fica atualizado o valor da proposta, nas referidas Leis, tendo em
 vista a inclusão da atividade constante no inciso I deste artigo.
 III – Fica incluída a seguinte redação no objetivo do programa:
-―Aquisição de Maquinas e Equipamentos‖.
+“Aquisição de Maquinas e Equipamentos”.
 Art. 4º - Esta Lei entra em vigor na data da sua publicação.
 Barros Cassal-RS, 27 de janeiro de 2026.
 JOVIANO ZAGO

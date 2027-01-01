@@ -26,7 +26,7 @@ do Meio-RS, e dá outras providências.
 GILMAR LUIZ SOUTHIER, PREFEITO MUNICIPAL DE
 TRAVESSEIRO, RS, no uso de suas atribuições conferidas pela Lei
 Orgânica do Município e com fundamento nos artigos 2° e 5º, alínea
-―i‖, do Decreto-Lei n.º 3.365, de 21 de junho de 1941,
+“i”, do Decreto-Lei n.º 3.365, de 21 de junho de 1941,
 D E C R E T A:
 Art. 1° - Fica declarada de utilidade pública, para fins de
 desapropriação, a seguinte área de terras, conforme Memorial

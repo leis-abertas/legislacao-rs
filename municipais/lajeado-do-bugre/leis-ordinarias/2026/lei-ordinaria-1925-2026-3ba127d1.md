@@ -41,7 +41,7 @@ atribuições que lhe são conferidas pelo Art. 82, Inciso IV da Lei
 Orgânica Municipal, FAZ SABER que a Câmara Municipal de
 Vereadores aprovou e eu SANCIONO E PROMULGO a seguinte:
 LEI MUNICIPAL Nº 1.925/2026.
-―Art. 1º- Altera o Artigo 1º e 6° da Lei Municipal nº 1.873/2025
+“Art. 1º- Altera o Artigo 1º e 6° da Lei Municipal nº 1.873/2025
 passa a vigorar com a seguinte redação:
 “Art. 1º A Gratificação Especial (GE) será concedida aos servidores
 ocupantes do cargo de Motorista, lotados nas Secretarias Municipais

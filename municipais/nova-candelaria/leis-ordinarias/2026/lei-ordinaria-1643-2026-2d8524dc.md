@@ -96,7 +96,7 @@ o cargo de AGENTE COMUNITÁRIO DE SAÚDE fará jus ao
 adicional de insalubridade de 20% (vinte por cento), ambos sobre o
 padrão de referência municipal, conforme disposto na Lei Municipal
 n°1.176/2018.
-§2º. Os valores estabelecidos no ―caput‖ deste artigo serão reajustados
+§2º. Os valores estabelecidos no “caput” deste artigo serão reajustados
 na mesma data e índice que o dos vencimentos e vantagens dos
 servidores públicos municipais, quando houver.
 Art. 3º A contratação, que viabiliza a realização de projeto temporário

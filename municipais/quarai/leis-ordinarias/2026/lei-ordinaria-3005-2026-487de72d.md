@@ -51,9 +51,9 @@ Outras previstas em lei.
 
 GABINETE
 LEI MUNICIPAL Nº 3.006/2026
-―ABRE CRÉDITO ADICIONAL ESPECIAL NO
+“ABRE CRÉDITO ADICIONAL ESPECIAL NO
 ORÇAMENTO VIGENTE E DÁ OUTRAS
-PROVIDÊNCIAS‖.
+PROVIDÊNCIAS”.
 PAULO SERGIO GONZATTO, Prefeito Municipal em Exercício
 de Redentora, Estado do Rio Grande do Sul, no uso das atribuições
 que lhe são conferidas pela Legislação vigente,

@@ -53,13 +53,13 @@ Mattos;
 
 Retificar a Portaria nº 139.656, de 22 de janeiro de 2026, que passa a
 viger com a seguinte redação:
-―DESIGNA, com vig ncia a partir de 1º de janeiro de 2026,
+“DESIGNA, com vig ncia a partir de 1º de janeiro de 2026,
 MARCOS PÉRICLES GOMES DE OLIVEIRA, matrícula nº
 87696, para a Função Gratificada de Chefe do Departamento de
 Políticas de Prevenção à Violência Escolar, Símbolo FG-3, da
 Secretaria Municipal de Segurança Pública, na forma do que dispõe a
 Lei nº 10.432, de 12 de dezembro de 2025, Decreto nº 11.246, de 24
-de dezembro de 2025 e Lei nº 10.269, de 22 de abril de 2025.―
+de dezembro de 2025 e Lei nº 10.269, de 22 de abril de 2025.“
 Prefeitura Municipal de São Leopoldo, 27 de março de 2026.
 HELIOMAR ATHAYDES FRANCO
 Prefeito Municipal

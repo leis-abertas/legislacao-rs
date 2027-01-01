@@ -18,10 +18,10 @@ baixado_em: 2026-10-15
 
 LEI Nº 5.586 DE 19 DE DEZEMBRO DE 2025
 LEI Nº 5.586 DE 19 DE DEZEMBRO DE 2025
-―Dispõe sobre a revisão geral anual do subsídio do
+“Dispõe sobre a revisão geral anual do subsídio do
 Prefeito, do Vice-Prefeito, dos Vereadores e dos
 Secretários Municipais, nos termos do art. 37, X, da
-Constituição Federal, e dá outras providências.‖
+Constituição Federal, e dá outras providências.”
 CELSO PAZUCH, Prefeito Municipal de Bom Retiro do Sul, Estado
 do Rio Grande do Sul, em cumprimento ao disposto no art. 58 da Lei
 Orgânica do Município.

@@ -18,22 +18,22 @@ baixado_em: 2026-10-15
 
 LEI N° 10.963, DE 17 DE MARÇO DE 2026
 Altera dispositivo da Lei nº 10.666, de 28 de agosto
-de 2025, que ―Autoriza o Município de Santo
+de 2025, que “Autoriza o Município de Santo
 Antônio da Patrulha receber em doação, com
-encargo, bem imóvel e dá outras providências.‖
+encargo, bem imóvel e dá outras providências.”
 O PREFEITO MUNICIPAL de Santo Antônio da Patrulha, no uso das
 atribuições que lhe confere o art. 53, inciso IV, da Lei Orgânica do
 Município,
 FAÇO SABER que a Câmara Municipal aprovou e eu sanciono e
 promulgo a seguinte Lei:
 Art. 1º O art. 1º, da Lei nº 10.666, de 28 de agosto de 2025, que
-―Autoriza o Município de Santo Antônio da Patrulha receber em
-doação, com encargo, bem imóvel e dá outras providências‖, passa a
+“Autoriza o Município de Santo Antônio da Patrulha receber em
+doação, com encargo, bem imóvel e dá outras providências”, passa a
 vigorar com a seguinte redação:
 "Art. 1º Fica autorizado o Poder Executivo Municipal a receber em
 doação, com encargo para o Município, o seguinte imóvel de
 propriedade de Jucela Teresinha Lisboa de Oliveira Vidal, inscrita no
-CPF sob n.º 547.672.610-15, conforme descrição: ―UM TERRENO
+CPF sob n.º 547.672.610-15, conforme descrição: “UM TERRENO
 URBANO, sem benfeitorias, situado nesta cidade, na Rua João
 Manoel Fernandes, Bairro Pitangueiras, distante 30,04 metros da
 esquina com a Rua Antônio Laureano da Cunha Filho, com área
@@ -43,7 +43,7 @@ Registro de Imóveis, da Comarca de Santo Antônio da Patrulha,
 conforme Livro nº 2 - Registro Geral, folha 01, 01v e 02.
 Parágrafo único. O imóvel a ser recebido em doação pelo Município
 dentona-se a regularização de rua já consolidada, com destinação da
-área ao uso público como via de circulação.‖
+área ao uso público como via de circulação.”
 Art. 2º As despesas decorrentes da presente lei correrão por conta das
 dotações orçamentárias próprias.
 

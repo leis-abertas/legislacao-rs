@@ -24,7 +24,7 @@ Municipal de Saúde, com natureza administrativa,
 conforme Lei Municipal nº 7.316 de 22 de março de
 2018.
 
-Sant‘Ana do Livramento, 05 de março de 2026.
+Sant’Ana do Livramento, 05 de março de 2026.
 EVANDRO GUTEBIER MACHADO, PREFEITO MUNICIPAL
 DE SANT’ANA DO LIVRAMENTO, EM EXERCÍCIO.
 

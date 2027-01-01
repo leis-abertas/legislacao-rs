@@ -38,7 +38,7 @@ Santo Ângelo, Estado do Rio Grande do Sul.
 
 Art. 1º. Denomina de RUA CARLOS ASSIS WEINANN DA
 ROCHA a
-atual „Rua A‟, no Bairro Mário Pilau, neste Município.
+atual ‘Rua A’, no Bairro Mário Pilau, neste Município.
 
 Art. 2º. A AGIR – Agência de Desenvolvimento de Santo Ângelo tem
 por finalidade promover o desenvolvimento econômico, social e

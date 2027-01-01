@@ -29,7 +29,7 @@ Assistência Social e Habitação, NAIR SIBILA HENTGES
 MARANGON, nomeada através da Portaria n.º 17.527/2026, para
 assinar recibos, empenhos, ordens de pagamento e outros documentos
 da Secretaria, a contar de 09 de fevereiro de 2026, conforme
-determina o art. 91, letra ―j‖, da Lei Orgânica Municipal.
+determina o art. 91, letra “j”, da Lei Orgânica Municipal.
 Art. 2º - Este Decreto entra em vigor na data de sua publicação, com
 efeitos a contar de 09 de fevereiro de 2026, ficando revogado o
 Decreto n.º 4.913/2025.

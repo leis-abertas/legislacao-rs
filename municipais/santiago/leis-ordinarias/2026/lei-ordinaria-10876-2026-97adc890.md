@@ -61,8 +61,8 @@ quadros do Poder Legislativo de Santo Antônio da Patrulha, previstos
 na Lei Municipal nº 6.477/2012 num percentual de 4,1 % de revisão
 geral, atendendo o previsto no art. 37, inciso X da Constituição
 Federal e na Lei Municipal nº 3.848, de 4 de dezembro de 2001, que
-―Estabelece a data base para revisão geral anual de remuneração e
-subsídios‖ com alterações posteriores.
+“Estabelece a data base para revisão geral anual de remuneração e
+subsídios” com alterações posteriores.
 Art. 2° O valor do Padrão de Referência - PR, constante no artigo 37
 da Lei Municipal nº6.477/2012, para atender o disposto no art. 1º, da
 presente Lei, fica fixado em R$ 270,99(duzentos e setenta reais e

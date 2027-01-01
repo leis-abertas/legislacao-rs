@@ -158,7 +158,7 @@ hora poderá ser fracionada em dois períodos de meia hora, se a
 jornada for de dois turnos. Se a saúde do filho o exigir, o período de
 um ano poderá ser prorrogado, por prescrição médica, em até três
 meses.
-Art. 9º Fica revogado a alínea ―c‖ do inciso IV do art. 114 da Lei nº
+Art. 9º Fica revogado a alínea “c” do inciso IV do art. 114 da Lei nº
 901/2010.
 O parágrafo único do art. 153 da Lei nº 901/2010 passará a ter a
 seguinte redação:

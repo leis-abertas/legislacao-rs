@@ -18,10 +18,10 @@ baixado_em: 2026-10-15
 
 LEI Nº 5.587 DE 19 DE DEZEMBRO DE 2025
 LEI Nº 5.587 DE 19 DE DEZEMBRO DE 2025
-―Altera disposições das Leis 3.726/2012, de 13 de
+“Altera disposições das Leis 3.726/2012, de 13 de
 fevereiro de 2012 e Lei 5.286/2023, que instituiu o
 Vale Feira aos Servidores da Câmara Municipal de
-Vereadores e dá outras providências.‖
+Vereadores e dá outras providências.”
 CELSO PAZUCH, Prefeito Municipal de Bom Retiro do Sul, Estado
 do Rio Grande do Sul, em cumprimento ao disposto no art. 58 da Lei
 Orgânica do Município.
@@ -49,7 +49,7 @@ qualquer fim;
 agroindústrias rurais de pequeno porte, associação de mulheres e
 associação dos artesãos.
 Art. 2º - Não terão direito ao benefício do vale-feira, os funcionários
-referidos no ―caput‖ do Artigo 1° desta Lei:
+referidos no “caput” do Artigo 1° desta Lei:
 a- em gozo de licença não remunerada para tratar de interesse pessoal;
 b- cedido para outro órgão, sem ônus para o Poder Público Municipal;
 c- cedido ao poder público municipal e que já receba algum auxílio

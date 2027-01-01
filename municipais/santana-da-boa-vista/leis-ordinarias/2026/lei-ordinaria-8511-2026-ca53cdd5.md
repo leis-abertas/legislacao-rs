@@ -52,7 +52,7 @@ incluindo glicemia de jejum e hemoglobina glicada (HbA1c);
 V – ser insulinodependente e demonstrar engajamento no tratamento,
 atestado pela equipe de saúde responsável.
 
-Sant‘Ana do Livramento, 21 de janeiro de 2026.
+Sant’Ana do Livramento, 21 de janeiro de 2026.
 ANA LUIZA MOURA TAROUCO
 Prefeita Municipal
 Registre-se e Publique-se:

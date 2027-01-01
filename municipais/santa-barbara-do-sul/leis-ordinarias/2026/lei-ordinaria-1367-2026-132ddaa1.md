@@ -31,14 +31,14 @@ Art. 1º Fica o MUNICÍPIO DE SANTA MARGARIDA DO SUL
 autorizado a conceder repasse financeiro à Associação de Produtores
 Rurais de Santa Margarida do Sul, inscrita no CNPJ nº
 30.817.769/0001-68, no valor de R$ 35.000,00 (trinta e cinco mil
-reais), visando à realização dos eventos ―7ª Festa da Cordeira‖ e ―4º
+reais), visando à realização dos eventos “7ª Festa da Cordeira” e “4º
 
 www.diariomunicipal.com.br/famurs
 
 182
 
 Rio Grande do Sul , 17 de Abril de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul • ANO XVIII | Nº 4311
-Corderaço na Brasa‖, a serem realizados nos dias 8, 9 e 10 de maio de
+Corderaço na Brasa”, a serem realizados nos dias 8, 9 e 10 de maio de
 2026, no município de Santa Margarida do Sul.
 Art. 2º O repasse de que trata o artigo anterior destina-se
 exclusivamente à cobertura das despesas inerentes aos eventos

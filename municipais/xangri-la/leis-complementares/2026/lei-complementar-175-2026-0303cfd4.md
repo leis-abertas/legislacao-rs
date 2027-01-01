@@ -33,7 +33,7 @@ inciso II deste artigo, conforme o caso.
 b) O cálculo dos proventos das aposentadorias concedidas com base
 no artigo 49-D deverá seguir as regras previstas no inciso II deste
 artigo.
-Art. 2º Fica acrescida a alínea ―a‖ e dá nova redação ao inciso III do
+Art. 2º Fica acrescida a alínea “a” e dá nova redação ao inciso III do
 artigo 106 da Lei Complementar n° 68, de 28 de fevereiro de 2014,
 que passa a viger com a seguinte redação:
 III - 80% (oitenta por cento) da média aritmética, quando não
@@ -59,7 +59,7 @@ inciso II deste artigo, conforme o caso.
 b) O cálculo dos proventos das aposentadorias concedidas com
 base no artigo 49-D deverá seguir as regras previstas no inciso II
 deste artigo.
-Art. 2º Fica acrescida a alínea ―a‖ e dá nova redação ao inciso III do
+Art. 2º Fica acrescida a alínea “a” e dá nova redação ao inciso III do
 artigo 106
 da Lei Complementar n° 68, de 28 de fevereiro de 2014, que passa a
 viger com a

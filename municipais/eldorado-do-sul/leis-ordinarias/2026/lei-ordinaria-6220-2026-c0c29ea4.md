@@ -17,14 +17,14 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL N° 6.220, DE 26 DE JANEIRO DE 2026.
 
 LEI MUNICIPAL N° 6.220, DE 26 DE JANEIRO DE 2026.
-―Altera a Lei Municipal nº 6.170, de 02 de dezembro
+“Altera a Lei Municipal nº 6.170, de 02 de dezembro
 de 2025, que Estima a Receita e Fixa a Despesa do
 Município para o exercício financeiro de 2026 – Lei
 Orçamentária Anual 2026, referente a inclusão de
 crédito adicional especial na Secretaria da Fazenda e
 Desenvolvimento
 Econômico, e dá outras
-providências.‖
+providências.”
 O PREFEITO MUNICIPAL EM EXERCÍCIO DE ELDORADO
 DO SUL, Estado do Rio Grande do Sul, GIOVANI DE AVILA
 MARTIM, faz saber, que a Câmara Municipal aprovou e que, no uso
@@ -55,12 +55,12 @@ Transferências de Convênios ou Instrumentos Congêneres da União
 Art. 3º Esta lei entra em vigor na data de sua publicação.
 
 LEI MUNICIPAL N° 6.221, DE 26 DE JANEIRO DE 2026.
-―Altera a Lei Municipal nº 6.170, de 02 de dezembro
+“Altera a Lei Municipal nº 6.170, de 02 de dezembro
 de 2025, que Estima a Receita e Fixa a Despesa do
 Município para o exercício financeiro de 2026 – Lei
 Orçamentária Anual 2026, referente a inclusão de
 crédito adicional especial na Secretaria Municipal de
-Educação, e dá outras providências.‖
+Educação, e dá outras providências.”
 O PREFEITO MUNICIPAL EM EXERCÍCIO DE ELDORADO
 DO SUL, Estado do Rio Grande do Sul, GIOVANI DE AVILA
 MARTIM, faz saber, que a Câmara Municipal aprovou e que, no uso

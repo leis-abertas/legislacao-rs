@@ -25,7 +25,7 @@ Rio Grande do Sul, no uso de suas atribuições legais, faz saber que o
 Poder Legislativo aprova e eu sanciono a seguinte lei:
 Art. 1º Fica alterado o artigo 24, incisos II e III da Lei Municipal n.º
 1.445/2002, passando a ter a seguinte redação:
-―Art. 24 [...].
+“Art. 24 [...].
 II – Cargos de provimento em comissão:
 COEFICIENTES
 2,43

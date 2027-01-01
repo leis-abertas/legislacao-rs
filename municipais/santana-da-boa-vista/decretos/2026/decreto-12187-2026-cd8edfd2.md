@@ -19,10 +19,10 @@ baixado_em: 2026-10-15
 DECRETO Nº. 12.187, DE 26 DE MARÇO DE 2026.
 Abre um Crédito Especial no valor de R$ 385.723,00
 - SMS.
-O PREFEITO MUNICIPAL DE SANT‘ANA DO LIVRAMENTO,
+O PREFEITO MUNICIPAL DE SANT’ANA DO LIVRAMENTO,
 no uso das atribuições que lhe confere a Lei Orgânica do Município.
 
-O PREFEITO MUNICIPAL DE SANT‘ANA DO LIVRAMENTO,
+O PREFEITO MUNICIPAL DE SANT’ANA DO LIVRAMENTO,
 no uso das atribuições que lhe confere a Lei Orgânica do Município.
 D E C R E T A:
 Art. 1º - Fica o Executivo Municipal autorizado, a abrir um crédito
@@ -142,11 +142,11 @@ anterior, o superávit financeiro do exercício anterior do recurso 601,
 no valor de R$ 385.723,00 (trezentos e oitenta e cinco mil e setecentos
 e vinte e três reais).
 Art. 3º - Este Decreto entrará em vigor na data de sua publicação.
-Sant‘Ana do Livramento, 26 de março de 2026.
+Sant’Ana do Livramento, 26 de março de 2026.
 
 Art. 3º - Revogadas as disposições em contrário, este Decreto entrará
 em vigor na data de sua publicação.
-Sant‘Ana do Livramento, 27 de março de 2026.
+Sant’Ana do Livramento, 27 de março de 2026.
 EVANDRO GUTEBIER MACHADO
 Prefeito Municipal
 Registre-se e Publique-se:

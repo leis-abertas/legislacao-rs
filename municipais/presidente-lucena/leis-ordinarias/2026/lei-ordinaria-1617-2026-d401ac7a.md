@@ -32,18 +32,18 @@ Comarca de Ivoti, cujo perímetro é o descrito conforme segue: uma
 medidas, ângulos internos e confrontações: pela frente ao OESTE,
 partindo do vértice sitiado na divisa com Jorge Eugenio Becker e
 outros, com alinhamento da Rua Alvino Roberto Hanauer, no sentido
-norte-sul, forma um ângulo de 89º25‘32‖, na extensão de 43,55
-metros, forma um ângulo de 177º09‘12‖, na extensão de 20,03 metros,
-forma um ângulo de 177º16‘24‖, na extensão de 41,97 metros,
+norte-sul, forma um ângulo de 89º25’32”, na extensão de 43,55
+metros, forma um ângulo de 177º09’12”, na extensão de 20,03 metros,
+forma um ângulo de 177º16’24”, na extensão de 41,97 metros,
 confronta nestes trechos, com a Rua Alvino Roberto Hanauer; ao
-SUL, no sentido oeste-leste, forma um ângulo de 99º57‘26‖, na
-extensão de 11,94 metros, forma um ângulo de 185º19‘25‖, na
-extensão de 21,75 metros, forma um ângulo de 182º27‘24‖, na
-extensão de 20,71 metros, forma um ângulo de 174º05‘58‖, na
-extensão de 10,40 metros, forma um ângulo de 171º29‘37‖, na
-extensão de 7,91 metros, forma um ângulo de 173º44‘57‖, na extensão
-de 9,58 metros, forma um ângulo de 174º12‘55‖, na extensão de 15,64
-metros, forma um ângulo de 177º55‘19‖, na extensão de 17,47 metros,
+SUL, no sentido oeste-leste, forma um ângulo de 99º57’26”, na
+extensão de 11,94 metros, forma um ângulo de 185º19’25”, na
+extensão de 21,75 metros, forma um ângulo de 182º27’24”, na
+extensão de 20,71 metros, forma um ângulo de 174º05’58”, na
+extensão de 10,40 metros, forma um ângulo de 171º29’37”, na
+extensão de 7,91 metros, forma um ângulo de 173º44’57”, na extensão
+de 9,58 metros, forma um ângulo de 174º12’55”, na extensão de 15,64
+metros, forma um ângulo de 177º55’19”, na extensão de 17,47 metros,
 
 LUIZ JOSÉ SPANIOL
 Prefeito Municipal

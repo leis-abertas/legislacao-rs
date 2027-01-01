@@ -30,8 +30,8 @@ Art. 1° Concede revisão geral anual num percentual de 4,10% aos
 Agentes de Combate às Endemias, cujos empregos estão previstos na
 Lei Municipal n.° 9.425, de 18 de outubro de 2022, atendendo o
 previsto no art. 37, inciso X da Constituição Federal e na Lei
-Municipal n.º 3.848, de 4 de dezembro de 2001, que ―Estabelece a
-data base para a revisão geral anual de remuneração e subsídios‖, com
+Municipal n.º 3.848, de 4 de dezembro de 2001, que “Estabelece a
+data base para a revisão geral anual de remuneração e subsídios”, com
 alterações posteriores.
 Art. 2º As despesas decorrentes da aplicação desta Lei serão custeadas
 por dotação orçamentária própria.

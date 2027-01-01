@@ -41,10 +41,10 @@ Santo Antônio da Patrulha, adotada através do Decreto Municipal n.°
 a apresentação da declaração de bens e rendas, conforme pode ser
 verificado junto ao Protocolo n° 2025/1154, de acordo com o
 estabelecido junto ao art. 4°, do Decreto Municipal n° 002/2024, o
-qual ―Estabelece procedimentos para a entrega da declaração dos bens
+qual “Estabelece procedimentos para a entrega da declaração dos bens
 e rendas que compõem o patrimônio privado dos agentes públicos
 municipais, de que trata a Lei Federal n° 8.429/1992, junto à
-Prefeitura Municipal de Santo Antônio da Patrulha‖.
+Prefeitura Municipal de Santo Antônio da Patrulha”.
 §3º A servidora mencionada no caput deste artigo foi desabilitada no
 sistema de gestão GRP pelo Serviço de Expediente desta
 Municipalidade, ficando revogados todos os seus acessos e

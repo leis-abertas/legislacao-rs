@@ -31,7 +31,7 @@ FAZ SABER, que a Câmara Municipal de Vereadores aprovou e eu
 sanciono e promulgo a seguinte Lei Complementar:
 Art. 1º Dá nova redação ao Art. 1º, da Lei Complementar Municipal
 nº 4629 de 11 de julho de 2023, que passa a ser.
-― rt. 1º Fixa o valor mínimo de vencimentos do Cargo de Enfermeiro
+“ rt. 1º Fixa o valor mínimo de vencimentos do Cargo de Enfermeiro
 no Município de Tupanciretã/RS em R$ 5.440,19 (cinco mil e
 quatrocentos e quarenta reais com dezenove centavos).
 § 1º O piso salarial dos servidores de que tratam os arts. 7º, 8º e 9º da
@@ -54,7 +54,7 @@ www.diariomunicipal.com.br/famurs
 
 Rio Grande do Sul , 04 de Fevereiro de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul • ANO XVII | Nº 4261
 complementação, com a denominação de Complementação em
-Atendimento a Lei Federal 14.434, de 04 de agosto de 2022.‖
+Atendimento a Lei Federal 14.434, de 04 de agosto de 2022.”
 
 atividades esportivas, culturais e turísticas em âmbito
 local, e dá outras providências.

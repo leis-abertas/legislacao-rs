@@ -40,9 +40,9 @@ art. 230, da Lei municipal nº 531, de 31/10/2001.
 Art. 3º O salário a ser pago é o fixado como básico para os
 professores, para o regime de 20 horas semanais.
 § 1º Se houver necessidade de contratação emergencial inferior a 20
-(vinte) horas, o salário será proporcional ao fixado no ―caput‖ do
+(vinte) horas, o salário será proporcional ao fixado no “caput” do
 presente artigo.
-§ 2º Juntamente com o salário fixado no ―caput‖ do presente artigo,
+§ 2º Juntamente com o salário fixado no “caput” do presente artigo,
 ficam assegurados os direitos previstos no Art. 44, da Lei nº 709, de
 11/12/2003, após comprovação pela Secretaria da Educação, Cultura e
 Turismo.

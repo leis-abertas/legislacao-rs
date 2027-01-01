@@ -17,11 +17,11 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL N° 6.217, DE 26 DE JANEIRO DE 2026.
 
 LEI MUNICIPAL N° 6.217, DE 26 DE JANEIRO DE 2026.
-―Altera a Lei Municipal n° 6.081, de 05 de Agosto de 2025, que dispõe sobre o Plano Plurianual para o período de 2026 a 2029 –
+“Altera a Lei Municipal n° 6.081, de 05 de Agosto de 2025, que dispõe sobre o Plano Plurianual para o período de 2026 a 2029 –
 PPA, Lei Municipal n° 6.111, de 16 de Setembro de 2025, que dispõe sobre a Lei de Diretrizes Orçamentárias para 2026 – LDO
 2026, a Lei Municipal nº 6.170, de 02 de dezembro de 2025, que Estima a Receita e Fixa a Despesa do Município para o exercício
 financeiro de 2026 – Lei Orçamentária Anual 2026, referente às ações da Secretaria Municipal de Educação, e dá outras
-providências.‖
+providências.”
 O PREFEITO MUNICIPAL EM EXERCÍCIO DE ELDORADO DO SUL, Estado do Rio Grande do Sul, GIOVANI DE AVILA MARTIM,
 faz saber, que a Câmara Municipal aprovou e que, no uso das atribuições legais que lhe confere a Lei Orgânica do Município, sanciona e promulga a
 seguinte:

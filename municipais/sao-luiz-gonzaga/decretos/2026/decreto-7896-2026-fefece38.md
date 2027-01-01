@@ -88,13 +88,13 @@ dias consecutivos e ininterruptos, contados a partir da caracterização
 do desastre, vedada a prorrogação dos contratos. Acerca de causas e
 consequências de eventos adversos, registramos interpretação do
 TCU, que firmou entendimento, por meio da Decisão Plenária
-347/1994, ―de que as dispensas de licitação com base em situação
+347/1994, “de que as dispensas de licitação com base em situação
 adversa, dada como de emergência ou de calamidade pública, somente
 são admissíveis caso não se tenham originado, total ou parcialmente,
 da falta de planejamento, da desídia administrativa ou da má gestão
 dos recursos disponíveis, ou seja, desde que não possam, em alguma
 medida, serem atribuídas à culpa ou dolo do agente público que tinha
-o dever de agir para prevenir a ocorrência de tal situação‖.
+o dever de agir para prevenir a ocorrência de tal situação”.
 Art. 6º De acordo com a Lei nº 10.878, de 08.06.2004, regulamentada
 pelo Decreto Federal no 5.113, 22 de junho de 2004, que beneficia as
 pessoas em municípios atingidos por desastres e, cumpridos os
@@ -134,7 +134,7 @@ www.diariomunicipal.com.br/famurs
 170
 
 Rio Grande do Sul , 11 de Março de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul • ANO XVIII | Nº 4285
-Art. 11 De acordo com art. 61, inciso II, alínea ―j‖ do Decreto Lei nº
+Art. 11 De acordo com art. 61, inciso II, alínea “j” do Decreto Lei nº
 2.848, de 07 de dezembro de 1940, ou seja, são circunstâncias
 agravantes de pena, o cometimento de crime em ocasião de incêndio,
 ou qualquer calamidade pública.

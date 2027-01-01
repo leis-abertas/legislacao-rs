@@ -26,10 +26,10 @@ Orgânica do Município, sanciono a seguinte,
 LEI:
 Art. 1º Fica alterada a ementa da Lei nº 3.294/2011, que passa a
 vigorar com a seguinte redação:
-―Cria o Conselho Municipal de Política Cultural de Sapucaia do Sul‖
+“Cria o Conselho Municipal de Política Cultural de Sapucaia do Sul”
 Art. 2º Fica alterado o art. 2º da Lei nº 3.294/2011, que passa a
 vigorar com a seguinte redação:
-―Art. 2º O Conselho Municipal de Política Cultural terá composição
+“Art. 2º O Conselho Municipal de Política Cultural terá composição
 paritária, incluindo representantes do Poder Público e dos segmentos
 culturais:
 I- os representantes do Poder Público Municipal terão representações
@@ -52,10 +52,10 @@ f) artes visuais (plástica e fotografia);
 g) diversidade religiosa;
 h) entidades sociais;
 i) artesanato (economia solidária);
-j) patrimônio.‖.
+j) patrimônio.”.
 Art. 3º No restante da Lei nº 3.294/2011, onde constar o termo
-―Conselho Municipal de Cultura‖, leia-se ―Conselho Municipal de
-Política Cultural‖.
+“Conselho Municipal de Cultura”, leia-se “Conselho Municipal de
+Política Cultural”.
 Art. 4º Esta Lei entra em vigor na data da sua publicação.
 Sapucaia do Sul, 26 de março de 2026.
 VOLMIR RODRIGUES

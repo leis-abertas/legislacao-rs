@@ -29,12 +29,12 @@ Art. 1º. Fica renovada a permissão de uso, a título gratuito e precário,
 ao GRUPO DE TERCEIRA IDADE PARTICIPAR É VIVER, de
 uma área de terras localizada em zona urbana do Município de
 Alvorada, a seguir descrita e caracterizada:
-―Um terreno, na primeira fase do Loteamento Algarve, medindo
+“Um terreno, na primeira fase do Loteamento Algarve, medindo
 25,25m, de frente, ao sul, com a Avenida D, tendo nos fundos,
 25,50m; ao norte; dividindo-se por um lado, ao leste, numa extensão
 de 16,48m; e, por outro lado, ao oeste numa extensão de 26,53m,
 divisas com o remanescente da área de uso institucional e verde,
-distante 105,48m, da esquina da rua 31, com Avenida D.‖
+distante 105,48m, da esquina da rua 31, com Avenida D.”
 Art. 2º. A área objeto do presente decreto servirá para a manutenção
 da edificação existente sobre o imóvel e para as atividades sociais da
 permissionária.

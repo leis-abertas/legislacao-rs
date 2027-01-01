@@ -33,10 +33,10 @@ LEI N° 10.880, DE 22 DE JANEIRO DE 2026
 Altera dispositivos da Lei nº 8.111/18, com alterações
 posteriores, e dá outras providências.
 
-―Art. 3º O valor do auxílio-alimentação será de R$ 23,04 (vinte e três
+“Art. 3º O valor do auxílio-alimentação será de R$ 23,04 (vinte e três
 reais e quatro centavos), e será atualizado, anualmente, na mesma
 época e mesmo índice do reajuste concedido aos servidores públicos
-municipais.‖
+municipais.”
 Art. 2º Revogadas as disposições em contrário.
 Art. 3º Esta Lei entra em vigor na data de sua publicação, com seus
 efeitos retroativos a 1º de janeiro de 2026.

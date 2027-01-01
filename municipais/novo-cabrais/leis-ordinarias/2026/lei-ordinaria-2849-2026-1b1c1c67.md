@@ -208,8 +208,8 @@ Faxinal,
 passará
 a
 denominar-se
-―QUADRA
-POLIESPORTIVA LORENO HILDOR BESKOW‖.
+“QUADRA
+POLIESPORTIVA LORENO HILDOR BESKOW”.
 Art. 2º - Esta Lei entrará em vigor na data de sua publicação.
 Novo Cabrais, 22 de janeiro de 2026.
 MAIQUEL A. S. BUTZKE

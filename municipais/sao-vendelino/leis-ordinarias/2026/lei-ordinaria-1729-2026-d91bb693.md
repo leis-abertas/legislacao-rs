@@ -41,8 +41,8 @@ culturais a serem realizados na cidade coirmã de Sankt Wendel, na
 Alemanha.
 Art. 2º O custeio de que trata esta Lei destina-se à participação das
 soberanas no Projeto Cultural de Interesse Público denominado
-―Programa de Intercâmbio Cultural entre as Cidades Coirmãs São
-Vendelino e Sankt Wendel‖, a ser realizado na Alemanha, no qual
+“Programa de Intercâmbio Cultural entre as Cidades Coirmãs São
+Vendelino e Sankt Wendel”, a ser realizado na Alemanha, no qual
 atuarão como representantes oficiais do Município, juntamente com o
 Vice-Prefeito Municipal.
 Art. 3º As soberanas beneficiárias deverão participar dos eventos

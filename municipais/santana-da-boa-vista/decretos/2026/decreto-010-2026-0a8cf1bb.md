@@ -20,7 +20,7 @@ DECRETO Nº 010, DE 14 DE JANEIRO DE 2026.
 Torna sem efeito o Decreto nº 005/2026 que exonera
 a pedido, do quadro de cargos de provimento efetivo.
 
-A PREFEITA MUNICIPAL DE SANT‘ANA DO LIVRAMENTO,
+A PREFEITA MUNICIPAL DE SANT’ANA DO LIVRAMENTO,
 no uso das atribuições que lhe confere a Lei Orgânica do Município,
 
 A PREFEITA MUNICIPAL DE SANT'ANA DO LIVRAMENTO, no

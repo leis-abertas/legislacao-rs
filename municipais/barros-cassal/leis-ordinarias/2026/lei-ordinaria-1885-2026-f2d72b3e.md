@@ -46,7 +46,7 @@ responsabilidade da Secretaria Municipal de Obras e Viação.
 II – Fica atualizado o valor do Recurso, nas referidas Leis, tendo em
 vista a inclusão da atividade constante no inciso I deste artigo.
 III – Fica incluída a seguinte redação no objetivo do programa:
-―Defesa Civil – Reconstrução de Ponte‖.
+“Defesa Civil – Reconstrução de Ponte”.
 Art. 4º - Esta Lei entra em vigor na data da sua publicação.
 Barros Cassal-RS, 27 de janeiro de 2026.
 JOVIANO ZAGO

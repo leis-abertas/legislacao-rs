@@ -34,7 +34,7 @@ inscrita no CNPJ sob nº 89.708.010/0001-90, nos termos da Lei
 Federal nº 13.019, de 31 de julho de 2014, conforme Plano de
 Trabalho apresentado, visando ao repasse financeiro no valor de R$
 96.000,00 (noventa e seis mil reais), destinado à execução do projeto
-―Escolinha de Futebol de Campo Juventude Ibirubá‖.
+“Escolinha de Futebol de Campo Juventude Ibirubá”.
 Parágrafo único. O projeto tem por finalidade a promoção de
 atividades esportivas na modalidade futebol de campo, destinadas a
 crianças e adolescentes com idade entre 07 (sete) e 16 (dezesseis)

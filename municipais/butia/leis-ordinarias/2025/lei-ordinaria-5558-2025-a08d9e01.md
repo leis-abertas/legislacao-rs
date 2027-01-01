@@ -19,7 +19,7 @@ baixado_em: 2026-10-15
 LEI Nº 5.558 DE 15 DE OUTUBRO DE 2025
 GABINETE DO PREFEITO
 LEI Nº 5.558 DE 15 DE OUTUBRO DE 2025
-―Majora as taxas de coleta de lixo previstas no item
+“Majora as taxas de coleta de lixo previstas no item
 4.1 e seus subitens na Tabela 7 da Lei Municipal
 
 R E S O L V E:
