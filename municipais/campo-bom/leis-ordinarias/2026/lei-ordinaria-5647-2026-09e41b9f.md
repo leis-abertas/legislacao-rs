@@ -38,7 +38,7 @@ LEI:
 Art. 1º. O art. 2º da Lei Municipal nº 5.467, de 19 de dezembro de
 2023, passa a vigorar com a seguinte redação:
 “Art. 2º. Os critérios de seleção e habilitação dos beneficiários
-moradores da ocupação popularmente conhecida como „Bicho de Pé‟
+moradores da ocupação popularmente conhecida como ‘Bicho de Pé’
 serão definidos por Resoluções do Conselho Municipal de Habitação
 – COMHAB, observados os critérios previstos no convênio firmado
 com o Estado do Rio Grande do Sul no PROGRAMA A CASA É SUA
