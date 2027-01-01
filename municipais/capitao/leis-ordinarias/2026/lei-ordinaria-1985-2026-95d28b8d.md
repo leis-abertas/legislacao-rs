@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # LEI Nº 1.985/2026 DE 23 DE ABRIL DE 2.026.
 
 LEI Nº 1.985/2026 DE 23 DE ABRIL DE 2.026.
-INSTITUI o Programa ―AVANÇA CAPITÃO‖ no
+INSTITUI o Programa “AVANÇA CAPITÃO” no
 âmbito do Município de Capitão/RS e dá outras
 providências.
 MÁRCIO ANDRÉ DA COSTA, PREFEITO MUNICIPAL, DO
@@ -31,7 +31,7 @@ implantação de novos empreendimentos, institui o Programa
 financeiro para pagamento de aluguel de imóvel de terceiros destinado
 às empresas instaladas, ou a se instalar no Município de Capitão/RS,
 nos termos do art. 93, inciso II, da Lei Orgânica Municipal.
-§ 1º O Programa ―AVANÇA CAPITÃO‖ não beneficiará empresas
+§ 1º O Programa “AVANÇA CAPITÃO” não beneficiará empresas
 que possuam imóvel próprio no Município, incluindo-se seus sócios
 que detenham imóvel com finalidade comercial e/ou industrial apto ao
 desenvolvimento das atividades da empresa.
@@ -76,7 +76,7 @@ vigente.
 
 V – cópia do contrato de aluguel do imóvel, com firmas reconhecidas.
 
-Art. 9º O benefício do Programa ―AVANÇA CAPITÃO‖ será
+Art. 9º O benefício do Programa “AVANÇA CAPITÃO” será
 concedido pelo prazo inicial de até 12 (doze) meses, podendo ser
 prorrogado, até o limite previsto nesta Lei, desde que comprovado o
 cumprimento das exigências legais, a manutenção das atividades da
@@ -122,9 +122,9 @@ dias.
 Art. 10 O não atendimento de qualquer notificação ou solicitação
 emitida pela Secretaria Municipal de Administração e Finanças
 implicará no desligamento da empresa beneficiária do Programa
-―AVANÇA CAPITÃO‖.
-Art. 11 Cessará imediatamente a concessão do benefício ―AVANÇA
-CAPITÃO‖ quando se verificar que:
+“AVANÇA CAPITÃO”.
+Art. 11 Cessará imediatamente a concessão do benefício “AVANÇA
+CAPITÃO” quando se verificar que:
 I – a empresa beneficiária deixou de atender, a qualquer tempo, aos
 critérios e exigências estabelecidos nesta Lei, especialmente os
 constantes no parágrafo único do art. 8º;
@@ -150,15 +150,15 @@ que temporariamente, salvo em casos de força maior devidamente
 justificados por escrito;
 V – a empresa beneficiária ou seus sócios adquirirem imóvel apto ao
 desenvolvimento da atividade comercial ou industrial exercida.
-Art. 12 O valor do benefício do Programa ―AVANÇA CAPITÃO‖
+Art. 12 O valor do benefício do Programa “AVANÇA CAPITÃO”
 observará os limites estabelecidos nesta Lei, vedada sua alteração por
 decreto, admitindo-se apenas atualização monetária anual da URM, na
 forma da legislação municipal específica, e sempre observada a
 disponibilidade orçamentária e financeira do Município.
 Art. 13 Para cumprimento das disposições desta Lei, a empresa
-beneficiária deverá firmar ―Termo de Compromisso‖ com o
+beneficiária deverá firmar “Termo de Compromisso” com o
 Município.
-§ 1º Para a assinatura do ―Termo de Compromisso‖, a empresa deverá
+§ 1º Para a assinatura do “Termo de Compromisso”, a empresa deverá
 apresentar, perante a Secretaria Municipal de Administração e
 Finanças:
 I – Certidão Negativa de Débitos junto ao Município de Capitão/RS,
@@ -173,7 +173,7 @@ trabalho ou outros documentos comprobatórios;
 VI – dados bancários de conta em nome da empresa para recebimento
 do benefício;
 VII – dos sócios da empresa:
-§ 2º A vigência do ―Termo de Compromisso‖ não poderá ultrapassar o
+§ 2º A vigência do “Termo de Compromisso” não poderá ultrapassar o
 prazo do contrato de locação, devendo ser observado, em qualquer
 caso, o limite de 12 (doze) meses previsto no art. 9º desta Lei,
 admitidas as prorrogações legais.

@@ -28,14 +28,14 @@ FAÇO SABER, que a Câmara Municipal aprovou, e eu sanciono e
 promulgo a seguinte Lei:
 Art. 1º O §1º do art. 32 da Lei Complementar nº 02, de 07 de
 dezembro de 2021, passa a vigorar com a seguinte redação:
-―Art. 32. (...)
+“Art. 32. (...)
 §1º Quando pago em cota única, até a data do primeiro vencimento,
 será concedido desconto de 30% (trinta por cento) sobre o valor do
 imposto lançado, podendo o Poder Executivo regulamentar os
-procedimentos para sua concessão.‖
+procedimentos para sua concessão.”
 Art. 2º O art. 33 da Lei Complementar nº 02, de 07 de dezembro de
 2021, passa a vigorar com a seguinte redação:
-―Art. 33. Fica instituído benefício fiscal ao contribuinte do IPTU,
+“Art. 33. Fica instituído benefício fiscal ao contribuinte do IPTU,
 caracterizado como Programa Bom Pagador, mediante desconto de
 5% (cinco por cento) sobre o valor do imposto.
 §1º O desconto será concedido aos imóveis que não possuam débitos
@@ -47,7 +47,7 @@ com os tributos municipais até o último dia útil do mês de dezembro
 do exercício anterior ao do lançamento.
 §3º O desconto previsto neste artigo é cumulativo com o desconto
 concedido para pagamento em cota única, incidindo ambos sobre o
-valor do imposto lançado.‖
+valor do imposto lançado.”
 Art. 3º Esta Lei Complementar entra em vigor na data de sua
 publicação.
 Gabinete do Prefeito, 22 de abril de 2026.

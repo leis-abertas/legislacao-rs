@@ -31,8 +31,8 @@ da Defesa Civil, devendo perceber DAS03.-.......................................
 1.1- Retifica-se edital, referente ao resultado preliminar e abertura de
 recursos, para a função de Farmacêutico-Bioquímico, publicado em
 23 de março de 2026;
-Onde se lê: ―Edital n° 198‖
-Leia-se: ―Edital n° 219‖
+Onde se lê: “Edital n° 198”
+Leia-se: “Edital n° 219”
 1.2- Fica igualmente retificado o Anexo I – resultado preliminar, do
 referido edital. O anexo I, com as devidas alterações, será
 disponibilizada no site www.pelotas.com.br/concursos-publicos no dia

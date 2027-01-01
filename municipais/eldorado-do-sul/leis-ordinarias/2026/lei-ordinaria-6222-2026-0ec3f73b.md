@@ -17,8 +17,8 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL N° 6.222, DE 26 DE JANEIRO DE 2026.
 
 LEI MUNICIPAL N° 6.222, DE 26 DE JANEIRO DE 2026.
-―Altera o art. 9º da Lei Municipal nº 2.595, de 16 de
-fevereiro de 2007, e dá outras providências.‖
+“Altera o art. 9º da Lei Municipal nº 2.595, de 16 de
+fevereiro de 2007, e dá outras providências.”
 O PREFEITO MUNICIPAL EM EXERCÍCIO DE ELDORADO
 DO SUL, Estado do Rio Grande do Sul, GIOVANI DE AVILA
 MARTIM, faz saber, que a Câmara Municipal aprovou e que, no uso

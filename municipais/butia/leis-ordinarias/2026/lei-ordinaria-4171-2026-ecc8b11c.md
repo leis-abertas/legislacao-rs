@@ -29,7 +29,7 @@ seguinte redação:
 "Art. 79. O valor do vale-alimentação será de R$ 600,00 (seiscentos
 reais), correspondente a 22 dias trabalhados e a participação dos
 servidores. Mediante desconto em folha devidamente autorizado, no
-percentual de 5% (cinco por cento) do valor total dos vales.‘‘
+percentual de 5% (cinco por cento) do valor total dos vales.’’
 Art. 2ºEsta Lei entra em vigor na data de publicação com efeitos
 retroativos a 01 de janeiro de 2026.
 GABINETE DO PREFEITO MUNICIPAL

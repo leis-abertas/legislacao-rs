@@ -18,7 +18,7 @@ baixado_em: 2026-10-15
 
 LEI Nº 4.471, DE 11 MARÇO DE 2026 – LEGISLATIVO
 Autoriza a criação, no âmbito do Município de Encruzilhada do Sul,
-do Programa Municipal ―Oliva é Mais Saúde - Encruzilhada do Sul‖ em formato de Campanha Educativa - voltado à promoção do uso do
+do Programa Municipal “Oliva é Mais Saúde - Encruzilhada do Sul” em formato de Campanha Educativa - voltado à promoção do uso do
 azeite de oliva extravirgem na Rede de Atenção Básica à Saúde, e dá
 outras providências.
 

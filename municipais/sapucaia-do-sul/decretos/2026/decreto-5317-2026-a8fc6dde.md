@@ -28,11 +28,11 @@ Município,
 DECRETA:
 Art. 1º Ficam alterados os incisos I e III do art. 1º do Decreto nº
 5.153/2025, que passam a vigorar com a seguinte redação:
-―Art. 1º ...
+“Art. 1º ...
 I- Coordenadora Municipal: Vanessa Gonçalves Heiden;
 ...
 III- Técnicas do PAR: Diane Elizabeth Christ Dutra e Nicole Osório
-de Castro.‖.
+de Castro.”.
 Art. 2º Este Decreto entra em vigor na data de sua publicação.
 Sapucaia do Sul, 23 de fevereiro de 2026.
 

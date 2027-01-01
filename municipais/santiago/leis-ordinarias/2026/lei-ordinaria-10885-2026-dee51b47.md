@@ -18,8 +18,8 @@ baixado_em: 2026-10-15
 
 LEI N° 10.885, DE 23 DE JANEIRO DE 2026
 Altera dispositivos da Lei Municipal nº 10.737, de 14
-de outubro de 2025, que ―Dispõe sobre a Lei de
-Diretrizes Orçamentárias para o exercício de 2026.‖
+de outubro de 2025, que “Dispõe sobre a Lei de
+Diretrizes Orçamentárias para o exercício de 2026.”
 O PREFEITO MUNICIPAL de Santo Antônio da Patrulha, no uso das
 atribuições que lhe confere o art. 53, inciso IV, da Lei Orgânica do
 Município,

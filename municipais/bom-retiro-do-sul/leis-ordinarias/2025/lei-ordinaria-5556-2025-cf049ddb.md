@@ -26,7 +26,7 @@ www.diariomunicipal.com.br/famurs
 
 Rio Grande do Sul , 05 de Maio de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul • ANO XVIII | Nº 4321
 
-―Autoriza o Poder Executivo Municipal a abrir Crédito Adicional Suplementar no Orçamento Municipal e dá outras providências.‖
+“Autoriza o Poder Executivo Municipal a abrir Crédito Adicional Suplementar no Orçamento Municipal e dá outras providências.”
 CELSO PAZUCH, Prefeito Municipal de Bom Retiro do Sul, Estado do Rio Grande do Sul, em cumprimento ao disposto no art. 58 da Lei
 Orgânica do Município.
 FAÇO SABER que o Poder Legislativo aprovou e eu sanciono e promulgo a seguinte Lei:

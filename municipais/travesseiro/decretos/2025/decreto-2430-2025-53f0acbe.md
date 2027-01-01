@@ -35,7 +35,7 @@ Art. 1º Os valores das multas previstas no art. 142 da Lei Municipal
 nº 722/2006, de 04 de abril de 2006, ficam reajustados, passando a
 vigorar a partir de 1º de janeiro de 2026, conforme a variação da
 Unidade de Referência do Município – URM, nos seguintes termos:
-―I - Nas infrações do GRUPO I (leves): de R$ 1.050,14 (mil e
+“I - Nas infrações do GRUPO I (leves): de R$ 1.050,14 (mil e
 cinquenta reais e quatorze centavos) a R$ 6.305,26 (seis mil e
 trezentos e cinco reais e vinte e seis centavos);
 
@@ -59,7 +59,7 @@ trezentos e cinco reais e vinte e sete centavos) a R$ 10.508,03 (dez
 mil e quinhentos e oito reais e três centavos);
 III - Nas infrações do GRUPO III (gravíssimas): de R$ 10.508,04
 (dez mil e quinhentos e oito reais e quatro centavos) a R$ 21.016,07
-(vinte e um mil e dezesseis reais e sete centavos).‖
+(vinte e um mil e dezesseis reais e sete centavos).”
 Art. 2º - Revogam-se as disposições em contrário.
 Art. 3º - Este Decreto entra em vigor em 1º de janeiro de 2026.
 GABINETE DO PREFEITO MUNICIPAL DE TRAVESSEIRO,

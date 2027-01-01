@@ -49,10 +49,10 @@ FAÇO SABER, em cumprimento ao disposto no inciso V, do artigo
 eu sanciono e promulgo a seguinte Lei:
 Art. 1° Fica alterada a Ementa da Lei nº 10.262, de 10 de fevereiro de
 2026, que passa a viger com a seguinte redação:
-―Autoriza o Poder Executivo a abrir crédito especial no montante de
+“Autoriza o Poder Executivo a abrir crédito especial no montante de
 R$ 11.378.157,78 (Onze milhões, trezentos e setenta e oito mil, cento
 e cinquenta e sete reais e setenta e oito centavos), e dá outras
-providências.‖
+providências.”
 Art. 2° Esta Lei entrará em vigor na data de sua publicação.
 
 Art. 2° O recrutamento para as contratações previstas nesta Lei

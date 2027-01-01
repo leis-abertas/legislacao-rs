@@ -17,8 +17,8 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 4.265, DE 25 DE MARÇO DE 2026.
 
 LEI MUNICIPAL Nº 4.265, DE 25 DE MARÇO DE 2026.
-―ALTERA O ANEXO III DA LEI MUNICIPAL Nº
-3.671/2022, CONFORME ESPECIFICA‖.
+“ALTERA O ANEXO III DA LEI MUNICIPAL Nº
+3.671/2022, CONFORME ESPECIFICA”.
 
 www.diariomunicipal.com.br/famurs
 
@@ -37,7 +37,7 @@ valor do vencimento básico dos referido cargo em R$ 2.932,56 (dois
 mil, novecentos e trinta e dois reais e cinquenta e seis centavos) em
 2026 e R$ 3.230,51 (três mil, duzentos e trinta reais e cinquenta e um
 centavos) em 2027, mantendo a vigência na publicação da presente
-Lei a referência ―H‖, na Tabela de Referência – Cargos e
+Lei a referência “H”, na Tabela de Referência – Cargos e
 Vencimentos, Anexo III, Nível Operacional, do Quadro Geral de
 Servidores Efetivos do Município, a partir de 01 de março de 2026.
 Art. 2º. Concede reajuste aos cargos de motorista, no percentual de
@@ -48,7 +48,7 @@ referido cargo em R$ 2.192,80 (dois mil, centro e noventa e dois e
 oitenta centavos) em 2026, R$ 2.341,69 (dois mil, trezentos e quarenta
 e um reais e sessenta e nove centavos) em 2027 e R$ 2.500,69 (dois
 mil e quinhentos Reais e sessenta e nove centavos) para 2028,
-mantendo a vigência na publicação da presente Lei a referência ―G‖,
+mantendo a vigência na publicação da presente Lei a referência “G”,
 na Tabela de Referência – Cargos e Vencimentos, Anexo III, Nível
 Operacional, do Quadro Geral de Servidores Efetivos do Município, a
 partir de 01 de março de 2026.

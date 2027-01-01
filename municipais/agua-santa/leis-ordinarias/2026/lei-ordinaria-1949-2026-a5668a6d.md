@@ -85,7 +85,7 @@ dos Servidores Públicos Municipais
 
 § 1º As contratações de que trata o Art. 2º, obedecerão à ordem de
 classificação dos respectivos Processos Seletivos atinentes.
-§ 2º As atribuições dos cargos contratados nos termos do ―caput‖
+§ 2º As atribuições dos cargos contratados nos termos do “caput”
 deste artigo serão de acordo com as disposições do respectivo Plano
 de Cargo e Funções.
 Art. 3º As contratações de que trata o Art. 2º terão vigência pelo

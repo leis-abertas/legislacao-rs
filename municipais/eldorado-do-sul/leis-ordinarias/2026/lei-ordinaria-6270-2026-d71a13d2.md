@@ -38,10 +38,10 @@ escolas públicas do Município, crianças e adolescentes em idade
 escolar com Deficiências, Transtornos Globais do desenvolvimento e
 aos portadores de Transtorno de Espectro Autista (TEA).
 §1º....................................... " (NR)
-Art. 2º Todas as referências ao ―Centro Municipal de Atendimento
-Educacional Integrado – CEMAI‖ constantes na legislação municipal
-vigente ficam substituídas pela denominação ―Centro Multidisciplinar
-Eldorado do Sul‖.
+Art. 2º Todas as referências ao “Centro Municipal de Atendimento
+Educacional Integrado – CEMAI” constantes na legislação municipal
+vigente ficam substituídas pela denominação “Centro Multidisciplinar
+Eldorado do Sul”.
 Art. 3º Fica revogado o inciso VIII do § 3º do art. 4º da Lei nº 5.454,
 de 04 de agosto de 2022.
 Art. 4º Esta Lei entra em vigor na data de sua publicação, revogandose as disposições em contrário.

@@ -27,7 +27,7 @@ Poder Legislativo aprova e eu sanciono a seguinte lei:
 Art. 1º Fica alterado o artigo 3º da Lei Municipal n.º 1.445/2002, e o
 Anexo I referente ao padrão de vencimento do cargo de Técnico de
 Enfermagem, passando a viger da seguinte forma:
-―Art. 3º [...].
+“Art. 3º [...].
 CATEGORIA
 
 PADRÃO DE VENCIMENTO:10
@@ -70,7 +70,7 @@ externo e a prestação de serviços aos domingos, feriados e à noite.
 REQUISITOS PARA PROVIMENTO:
 a)Idade: Mínima de 18 anos;
 b)Instrução: Escolaridade 2º grau com habilitação de técnico de
-enfermagem e inscrição no COREN‖.
+enfermagem e inscrição no COREN”.
 Art. 2º A presente lei entra em vigor na data de sua publicação.
 GABINETE
 DO

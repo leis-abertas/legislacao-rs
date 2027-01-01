@@ -17,9 +17,9 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL N.° 1195 DE 30 DE DEZEMBRO DE 2025.
 
 LEI MUNICIPAL N.° 1195 DE 30 DE DEZEMBRO DE 2025.
-DISPÕE SOBRE O PROGRAMA ―PATRULHA
+DISPÕE SOBRE O PROGRAMA “PATRULHA
 AGRÍCOLA MECANIZADA DO MUNICÍPIO DE
-MARIANA PIMENTEL‖ E DÁ OUTRAS
+MARIANA PIMENTEL” E DÁ OUTRAS
 PROVIDÊNCIAS.
 REVOGANDO
 A
@@ -33,8 +33,8 @@ promulgo a seguinte Lei:
 CAPÍTULO I
 DA PATRULHA AGRÍCOLA MECANIZADA E SEU
 GERENCIAMENTO
-Art. 1º Esta Lei dispõe sobre o Programa ―Patrulha Agrícola
-Mecanizada do Município de Mariana Pimentel‖, estabelece regras e
+Art. 1º Esta Lei dispõe sobre o Programa “Patrulha Agrícola
+Mecanizada do Município de Mariana Pimentel”, estabelece regras e
 definições gerais, com a finalidade de desenvolvimento econômico e
 social da agropecuária do Município.
 Art. 2° Todos os equipamentos, implementos, veículos e maquinários
@@ -377,9 +377,9 @@ EXPOSIÇÃO DE MOTIVOS
 Excelentíssimo Senhor Vereador Presidente,
 Demais Vereadores do Legislativo Municipal:
 Submetemos à elevada apreciação desta Casa Legislativa o Projeto de
-Lei que ―Dispõe sobre o Programa Patrulha Agrícola Mecanizada do
+Lei que “Dispõe sobre o Programa Patrulha Agrícola Mecanizada do
 Município de Mariana Pimentel, institui o Programa Porteira para
-Dentro e dá outras providências‖, com o objetivo de modernizar,
+Dentro e dá outras providências”, com o objetivo de modernizar,
 organizar e aprimorar a prestação dos serviços públicos destinados ao
 fortalecimento da agropecuária local.
 A proposta atualiza e substitui integralmente a legislação anterior,

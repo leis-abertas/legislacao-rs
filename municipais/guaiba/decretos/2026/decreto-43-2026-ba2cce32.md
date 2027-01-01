@@ -22,7 +22,7 @@ Abre Crédito Adicional Suplementar no valor de R$ 427.854,55 (QUATROCENTOS E VI
 CINQUENTA E QUATRO REAIS E CINQUENTA E CINCO CENTAVOS), para reforço de dotações consignadas no orçamento
 vigente, e dá outras providências.
 O Prefeito Municipal de GUAÍBA, RIO GRANDE DO SUL, no uso de suas atribuições legais e de acordo com a Lei nº 4869, art. 3º, inciso III,
-alínea ―a‖, de 26 de dezembro de 2025,
+alínea “a”, de 26 de dezembro de 2025,
 DECRETA:
 Art. 1º - Fica aberto no orçamento vigente o crédito adicional de caráter suplementar no valor global de R$ 427.854,55 (QUATROCENTOS E
 VINTE E SETE MIL, OITOCENTOS E CINQUENTA E

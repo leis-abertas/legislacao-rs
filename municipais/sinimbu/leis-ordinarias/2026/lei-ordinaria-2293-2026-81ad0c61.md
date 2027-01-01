@@ -113,7 +113,7 @@ conforme prevê o art. 50, II, da Lei Complementar nº 101/2000;
 VI - fazer frente, financeiramente, aos riscos fiscais previstos no
 Anexo de Riscos Fiscais de que trata o art. 4º, § 3º, da Lei
 Complementar nº 101/2000 e previstos no orçamento na Reserva de
-Contingência, conforme art. 5º, III, ―b‖ da mesma Lei;
+Contingência, conforme art. 5º, III, “b” da mesma Lei;
 VII - permitir a correta utilização dos recursos financeiros legalmente
 vinculados ao objeto de sua vinculação, ainda que em exercício
 diverso daquele em que ocorreu o ingresso;
@@ -175,7 +175,7 @@ IV - nos casos em que forem decretadas Situação de Emergência e
 Estado de Calamidade Pública no Município;
 V - no pagamento de sentenças judiciais.
 Art. 7º A elaboração dos contratos e atos convocatórios de licitação,
-no que se refere à forma prevista no art. 40, XIV, ―b‖ e Art. 55, III, da
+no que se refere à forma prevista no art. 40, XIV, “b” e Art. 55, III, da
 Lei 8.666/93 e no que couber, à Lei 14.133/2021, deverão obedecer ao
 fluxo de caixa.
 Seção II

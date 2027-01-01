@@ -22,7 +22,7 @@ Estado do Rio Grande do Sul, no uso de suas atribuições legais
 conferidas pelo Art. 85, III da Lei Orgânica do Município, nos termos
 da Lei 4250/2025, regulamentada pelo Decreto Nº 4732/2025, torna
 público a edição da seguinte lei:
-LEI Nº 4358 de 18 de março de 2026 que ―ABRE CRÉDITO
+LEI Nº 4358 de 18 de março de 2026 que “ABRE CRÉDITO
 ADICIONAL ESPECI L O ORÇ MENTO VIGENTE.”
 A íntegra do documento encontra-se disponível junto no
 site:www.caibate.rs.gov.br, e a título informativo no Painel de

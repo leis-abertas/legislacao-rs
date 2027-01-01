@@ -23,8 +23,8 @@ no uso de suas atribuições legais conferidas pelo Art. 85, III da Lei
 Orgânica do Município, nos termos da Lei 4250/2025, regulamentada
 pelo Decreto Nº 4732/2025, torna público a edição da seguinte
 legislação
-LEI Nº 4334 de 27 de janeiro de 2026 que ‖ ABRE CRÉDITO
-ESPECIAL SUPLEMENTAR AO ORÇAMENTO VIGENTE‖
+LEI Nº 4334 de 27 de janeiro de 2026 que ” ABRE CRÉDITO
+ESPECIAL SUPLEMENTAR AO ORÇAMENTO VIGENTE”
 
 www.diariomunicipal.com.br/famurs
 

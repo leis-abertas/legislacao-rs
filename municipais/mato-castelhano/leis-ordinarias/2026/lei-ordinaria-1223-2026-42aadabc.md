@@ -27,7 +27,7 @@ Padrão Salarial
 Art. 3ºNo anexo I da Lei nº 226, de 27 de abril de 2001, são
 introduzidos os seguintes deveres, atribuições, condições de trabalho e
 forma de recrutamento do cargo de Agente de Defesa Agropecuária:
-―CATEGORIA FUNCIONAL: Agente de Defesa Agropecuária
+“CATEGORIA FUNCIONAL: Agente de Defesa Agropecuária
 SÍNTESE DOS DEVERES: Executar atividades de natureza técnica e
 administrativa voltadas à defesa agropecuária, compreendendo o
 atendimento e orientação a produtores rurais, o cadastramento e
@@ -65,7 +65,7 @@ SEAPI.
 .
 REQUISITOS PARA PROVIMENTO:
 a) Escolaridade: Ensino Médio Completo
-RECRUTAMENTO: Concurso Público.‖
+RECRUTAMENTO: Concurso Público.”
 Art. 4ºAs despesas decorrentes da aplicação desta Lei correrão a conta
 de dotações orçamentárias próprias do orçamento vigente.
 Art. 5ºAs disposições da presente Lei ficam inclusas nas Leis do PPA

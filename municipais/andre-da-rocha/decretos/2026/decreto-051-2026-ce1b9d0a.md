@@ -38,14 +38,14 @@ geral, para abrigar o evento do 12º Levante da Canção Gaúcha e 3º
 Levantinho no município que acontece nos dias 01, 02 e 03 de maio.
 Art. 2º O local para a instalação das bancas com fins lucrativos,
 devidamente registrados no setor de alvará, será no espaço
-denominado ―Praça de Alimentação‖. Os espaços para os
+denominado “Praça de Alimentação”. Os espaços para os
 churrasquinhos, e demais ambulantes serão fora da cobertura,
 respectivamente devido a fumaça, e a disposição dos espaços
 (conforme croqui em anexo). No entorno desta estrutura, haverá
 ponto(s) de energia elétrica.
 Parágrafo único: Será obrigação do(s) responsável(is) pela(s)
 banca(s), churrasquinhos, ambulantes em geral, fornecer a sua própria
-estrutura. Esta poderá ser em ―trailer‖ sobre rodas, não podendo
+estrutura. Esta poderá ser em “trailer” sobre rodas, não podendo
 exceder a metragem de 12 metros quadrados; e estrutura de madeira
 ou gazebo, para cada banca localizada na praça de
 alimentação/pirâmide, não podendo exceder ao espaço de 3x3 m.
@@ -63,7 +63,7 @@ realizado pela Secretaria Municipal de Desenvolvimento Rural e
 Econômico; e o credenciamento será realizado junto à Sala do
 Empreendedor, localizada na Av. Narciso Silva, nº 1796, 3º andar
 Centro, neste município.
-Art. 4° Os denominados ―ambulantes‖, os quais não tem espaço fixo,
+Art. 4° Os denominados “ambulantes”, os quais não tem espaço fixo,
 também estão sujeitos a exigências e custo(s), conforme segue:
 § 1º Para fins de circulação no evento, determina-se a área
 compreendida da Avenida Narciso Silva, entre o nº 1790, até o nº

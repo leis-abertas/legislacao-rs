@@ -27,23 +27,23 @@ Estado do Rio Grande do Sul, no uso de suas atribuições legais
 conferidas pelo Art. 85, III da Lei Orgânica do Município, nos termos
 da Lei 4250/2025, regulamentada pelo Decreto Nº 4732/2025, torna
 público a edição da seguinte legislação
-LEI Nº 4325 de 13 de janeiro de 2026 que ―REAJUSTA O
+LEI Nº 4325 de 13 de janeiro de 2026 que “REAJUSTA O
 PADRÃO DE REFERÊNCIA SALARIAL DOS SERVIDORES
 PÚBLICOS
 MUNICIPAIS
 ATIVOS,
 INATIVOS
 E
-PENSIONIST S‖.
+PENSIONIST S”.
 
 DANIEL SEFFRIN HERTHER, Prefeito Municipal de Caibaté,
 Estado do Rio Grande do Sul, no uso de suas atribuições legais
 conferidas pelo Art. 85, III da Lei Orgânica do Município, nos termos
 da Lei 4250/2025, regulamentada pelo Decreto Nº 4732/2025, torna
 público a edição da seguinte legislação
-LEI Nº 4328 de 13 de janeiro de 2026 que ‖Concede Aumento Aos
+LEI Nº 4328 de 13 de janeiro de 2026 que ”Concede Aumento Aos
 Vencimentos Dos Servidores Efetivos Do Poder Legislativo E Dá
-Outras Providências.‖
+Outras Providências.”
 
 www.diariomunicipal.com.br/famurs
 

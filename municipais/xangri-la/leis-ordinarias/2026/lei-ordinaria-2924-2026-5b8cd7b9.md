@@ -17,11 +17,11 @@ baixado_em: 2026-10-15
 # LEI Nº 2924, DE 26 DE FEVEREIRO DE 2026
 
 LEI Nº 2924, DE 26 DE FEVEREIRO DE 2026
-―Altera dispositivos da Lei Municipal nº 2.242, de 11
-de maio de 2021, que ‗Dispõe sobre a concessão, o
+“Altera dispositivos da Lei Municipal nº 2.242, de 11
+de maio de 2021, que ‘Dispõe sobre a concessão, o
 pagamento e a prestação de contas de diárias e
 indenizações de transporte a vereadores e servidores
-da Câmara Municipal de Xangri-Lá.‘‖
+da Câmara Municipal de Xangri-Lá.’”
 Art. 1º. Altera os §1°, §3°, e §4° do art. 2º da Lei 2.242, de 11 de maio
 de 2021, que passa a ter a seguinte redação:
 

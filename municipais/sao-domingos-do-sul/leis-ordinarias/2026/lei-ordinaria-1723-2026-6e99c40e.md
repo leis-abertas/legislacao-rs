@@ -62,16 +62,16 @@ LEI:
 Art. 1º Fica o Poder Executivo Municipal autorizado a celebrar
 Termo de Parceria com a Associação da Orquestra Municipal de São
 Vendelino para a execução do projeto cultural de interesse público
-―Programa de Intercâmbio Cultural entre as Cidades Coirmãs São
-Vendelino e Sankt Wendel‖.
+“Programa de Intercâmbio Cultural entre as Cidades Coirmãs São
+Vendelino e Sankt Wendel”.
 Art. 2º A transferência de recursos financeiros será de até
 R$110.000,00 (cento e dez mil reais).
 Art. 3º O Termo de Parceria é firmado pelo prazo de seis meses,
 podendo ser prorrogado uma vez por igual período.
 Art. 4º O Termo de Parceria será firmado de acordo com a Lei
 Federal n.º 13.019/2014, com a finalidade específica de executar o
-projeto cultural de interesse público ―Programa de Intercâmbio
-Cultural entre as Cidades Coirmãs São Vendelino e Sankt Wendel‖.
+projeto cultural de interesse público “Programa de Intercâmbio
+Cultural entre as Cidades Coirmãs São Vendelino e Sankt Wendel”.
 Parágrafo único. Será considerado inexigível o chamamento público
 para a realização do Termo de Fomento autorizado por esta Lei, em
 razão da manifesta inviabilidade de competição das organizações da

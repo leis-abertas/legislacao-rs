@@ -20,7 +20,7 @@ DECRETO Nº 35/2026, DE 19 DE FEVEREIRO DE 2026.
 Altera a composição da Comissão Interinstitucional
 de Políticas para Primeira Infância e Construção do
 Plano Municipal da Primeira Infância no âmbito do
-Município de Sant‘Ana do Livramento e dá outras
+Município de Sant’Ana do Livramento e dá outras
 providências.
 A
 PREFEITA

@@ -30,33 +30,33 @@ de 2018, passa a vigorar com a seguinte redação:
 remuneração, uma gratificação mensal no valor de R$ 2.900,00 (dois
 mil e novecentos reais), reajustável na mesma data e nos mesmos
 índices que o forem os vencimentos do quadro geral dos servidores
-municipais.‖
+municipais.”
 Art. 2º As despesas decorrentes da presente Lei correrão por conta
 das dotações orçamentárias vigentes.
 
 Art. 2º O caput do art. 4º da Lei Municipal nº 1.260/2025, passa a
 vigorar com a seguinte redação:
-―Art. 4º A Procuradoria Jurídica do Município será composta da
+“Art. 4º A Procuradoria Jurídica do Município será composta da
 seguinte subunidade:
-(...)‖
+(...)”
 Art. 3º O caput do art. 14 da Lei Municipal nº 1.260/2025, passa a
 vigorar com a seguinte redação:
-―Art. 14. O Gabinete do Prefeito é o órgão político da Assistência do
+“Art. 14. O Gabinete do Prefeito é o órgão político da Assistência do
 Prefeito Municipal, composto por vários segmentos de atividades fins
 da Prefeitura, atuando em estreita colaboração com os demais órgãos
 da estrutura administrativa, embasando suas atividades e metas através
 da Procuradoria Jurídica, do Gabinete do Vice-Prefeito, do Controle
 Interno e das Secretarias Municipais, tendo as seguintes atribuições
 básicas:
-(...)‖
+(...)”
 Art. 4º O caput do art. 16 da Lei Municipal nº 1.260/2025, passa a
 vigorar com a seguinte redação:
-―Art. 16. A Procuradoria Jurídica é a unidade de consultoria nos
+“Art. 16. A Procuradoria Jurídica é a unidade de consultoria nos
 assuntos jurídicos da Prefeitura, competindo-lhe pronunciar-se em
 toda a matéria legal que lhe for submetida pelo Prefeito e pelos
 Órgãos da Administração Municipal, bem como efetuar a cobrança
 judicial da dívida ativa e defender o Município em juízo, compete-lhe:
-(...)‖
+(...)”
 Art. 5º Altera-se a denominação do cargo “Procurador Geral”
 para “Assessor Jurídico” na tabela constante do art. 33 da Lei
 Municipal nº 1.260/2025, permanecendo inalterados o número de

@@ -58,7 +58,7 @@ I - Matrícula 169.640 do Registro de Imóveis de Canoas;
 II - Matrícula 119.298 do Registro de Imóveis de Canoas;
 III - Matrícula 127.686 do Registro de Imóveis de Canos.
 Parágrafo único. A Concessão de Direito Real de Uso se dará com
-fundamento no art. 76, inciso I, alínea ―f‖ da Lei Federal
+fundamento no art. 76, inciso I, alínea “f” da Lei Federal
 nº14.133/2021.
 Art. 2º A Concessão do Direito Real de Uso das áreas objeto de que
 trata esta lei, destina-se, exclusivamente, à execução de projeto de

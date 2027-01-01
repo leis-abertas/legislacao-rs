@@ -37,10 +37,10 @@ antiga fração do lote 10), da quadra número 141 (antiga quadra 04),
 setor 01, de centro, de forma irregular, com área superficial de 168, 11
 metros quadrados, situado no setor 36, quadra 04, no lado par da Rua
 Antunes Ribas, distante 47,30 metros de alinhamento da Rua Gaspar
-Martins, denominado P01; ai com um ângulo interno de 88°26’41‖ e
+Martins, denominado P01; ai com um ângulo interno de 88°26’41” e
 uma distância de 9,50 metros no sentido NORTE/SUL, confrontando
 ao LESTE com a Rua Antunes Ribas, atingindo o P02; ai com um
-ângulo interno de 90°0‖0‖ e uma distância de 18,20 metros no sentido
+ângulo interno de 90°0”0” e uma distância de 18,20 metros no sentido
 LESTE/OESTE, confrontando ao SUL com o lote 10 de propriedade
 
 www.diariomunicipal.com.br/famurs
@@ -52,14 +52,14 @@ www.diariomunicipal.com.br/famurs
 ANO XVIII | Nº 4322
 
 de Juarez da Costa, atingindo o P03; ai com um ângulo interno de
-90°0’0‖ e uma distância de 8,90 metros no sentido SUL/NORTE,
+90°0’0” e uma distância de 8,90 metros no sentido SUL/NORTE,
 confrontando ao OESTE com o lote 16 de propriedade de Nilmar de
 Ávila Thorna e com o lote 17 de propriedade de Hermina Martina
-Schneider, atingindo o P04; ai com um ângulo interno de 92°39’21‖ e
+Schneider, atingindo o P04; ai com um ângulo interno de 92°39’21” e
 uma distância de 5,51 metros no sentido OESTE/LESTE,
 confrontando ao NORTE com o lote 29 de propriedade de Clotário
 Ribeiro da Silva, atingindo o P05; ai com um ângulo interno de
-178°53’58‖ e uma distância de 12,70 metros no sentido
+178°53’58” e uma distância de 12,70 metros no sentido
 OESTE/LESTE, confrontando ao NORTE com o lote 29 de
 propriedade de Clotário Ribeiro da Silva atingindo o P01 ponto inicial
 desta descrição.

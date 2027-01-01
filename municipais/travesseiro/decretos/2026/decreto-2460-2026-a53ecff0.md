@@ -32,7 +32,7 @@ gestão e fiscalização contratual;
 DECRETA:
 Art. 1º. Dá nova redação ao artigo 1º do Decreto Municipal nº 2.412,
 de 12 de novembro de 2025, passando a vigorar com o seguinte teor:
-― rt. 1º. Indica os servidores, abaixo relacionados, para atuarem
+“ rt. 1º. Indica os servidores, abaixo relacionados, para atuarem
 como FISCAIS:
 NOME
 Carla Cristine Weizenmann
@@ -172,7 +172,7 @@ Urbanos
 Obras, Viação e Serviços
 Urbanos
 Obras, Viação e Serviços
-Urbanos‖
+Urbanos”
 
 Art. 2º. Fica revogado o Decreto nº 2.453/2026, de 16 de março de
 2026.

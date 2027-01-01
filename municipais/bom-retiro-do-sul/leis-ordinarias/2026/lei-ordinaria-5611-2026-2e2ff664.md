@@ -25,14 +25,14 @@ FAÇO SABER que o Poder Legislativo aprovou e eu sanciono e
 promulgo a seguinte Lei:
 Art. 1º O art. 2º da Lei Municipal nº 5.446, de 12 de fevereiro de
 2025, passa a vigorar com a seguinte redação:
-―Art. 2º O estudante que preencher os requisitos receberá o Auxílio
+“Art. 2º O estudante que preencher os requisitos receberá o Auxílio
 Transporte por turno de curso no valor de R$ 35,00 (trinta e cinco
 reais), tendo como limite máximo mensal o valor de R$ 175,00 (cento
 e setenta e cinco reais), durante os meses de fevereiro a novembro,
 sempre mediante inscrição anual a ser divulgada no site do Município.
 Parágrafo único. O valor do Auxílio Transporte poderá ser reajustado
 anualmente, por Decreto, conforme disponibilidade orçamentária e
-financeira do Município.‖ (NR)
+financeira do Município.” (NR)
 Art. 2º Esta Lei entra em vigor na data de sua publicação.
 Gabinete do Prefeito de Bom Retiro do Sul, 05 de março de 2026.
 ASTOR JOSÉ ELY

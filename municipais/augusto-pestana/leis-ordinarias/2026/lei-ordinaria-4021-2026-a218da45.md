@@ -23,7 +23,7 @@ Augusto Pestana, o cargo de Coordenador da Atenção Básica na
 Secretaria Municipal de Saúde.
 Art. 2º O quadro do art. 19, da Lei Municipal nº 776 de 09 de
 dezembro de 2003 passa a vigorar com a seguinte alteração:
-―Art. 19 ........................................
+“Art. 19 ........................................
 Nº de Cargos e
 Denominação
 Código de Provimento
@@ -58,7 +58,7 @@ aprovou e eu sanciono e promulgo a seguinte:
 LEI:
 
 Art. 3º As especificações das atribuições decorrentes desta contratação
-constam no ―Anexo LVIII‖, que faz parte da presente Lei e passará a
+constam no “Anexo LVIII”, que faz parte da presente Lei e passará a
 integrar a Lei Municipal nº 776/2003.
 Parágrafo Único: Fica assegurado o direito ao recebimento do valor
 correspondente a revisão geral anual e aumento real que ocorrer.

@@ -41,7 +41,7 @@ Agência do Banco do Brasil – 3693-5.
 Art. 4º Esta Lei tem por objetivo incentivar a ampliação e o
 desenvolvimento das atividades industriais e comerciais no Município
 da empresa “VISALES INDUSTRIA E COMERCIO DE
-CONFECCOES LTDA.‖, CNPJ nº 08.267.474/0001-06.
+CONFECCOES LTDA.”, CNPJ nº 08.267.474/0001-06.
 Art. 5º Em contrapartida ao incentivo concedido pelo Município, a
 empresa beneficiária deverá comprovar a manutenção contínua do
 número de funcionários ativos na média dos últimos 3 (três) anos de

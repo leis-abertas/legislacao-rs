@@ -17,11 +17,11 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 4.286, DE 17 DE ABRIL DE 2026.
 
 LEI MUNICIPAL Nº 4.286, DE 17 DE ABRIL DE 2026.
-―DISPÕE SOBRE A IMPLANTAÇÃO DO
+“DISPÕE SOBRE A IMPLANTAÇÃO DO
 PROGRAMA DE CONSCIENTIZAÇÃO SOBRE O
 CÂNCER DE MAMA NAS REDES DE ENSINO
 PÚBLICAS E PRIVADAS DO MUNICÍPIO DE
-ALVORADA, E DÁ OUTRAS PROVIDÊNCIAS.‖
+ALVORADA, E DÁ OUTRAS PROVIDÊNCIAS.”
 DOUGLAS MARTELLO DE SOUZA SILVEIRA, Prefeito
 Municipal de Alvorada, no uso de suas atribuições legais, faz saber
 em cumprimento ao art. 49, inciso IV da Lei Orgânica Municipal que
@@ -46,7 +46,7 @@ VI – promover ações, atividades, projetos, campanhas e eventos
 educativos;
 VII – integrar o programa ao calendário do município e ao
 calendário escolar;
-VIII – realizar o ―Dia D de Prevenção ao Câncer de Mama‖,
+VIII – realizar o “Dia D de Prevenção ao Câncer de Mama”,
 especialmente no mês de outubro, como parte das ações alusivas ao
 movimento Outubro Rosa.
 

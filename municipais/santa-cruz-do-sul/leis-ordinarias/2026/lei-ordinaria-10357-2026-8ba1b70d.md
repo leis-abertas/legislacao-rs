@@ -49,8 +49,8 @@ artigo, a tendência de arrecadação no Recurso Vinculado
 reais), conforme Portaria GM/MS nº10.439, de 25 de março de 2026.
 
 Art. 1º Fica o Poder Executivo Municipal autorizado a instituir a
-―Política Municipal de Acolhimento à Mulher em Situação de Perda
-Gestacional‖ com objetivo de garantir privacidade, respeito e
+“Política Municipal de Acolhimento à Mulher em Situação de Perda
+Gestacional” com objetivo de garantir privacidade, respeito e
 dignidade durante o atendimento hospitalar.
 
 Art. 2º Fica o Poder Executivo autorizado a abrir crédito especial no

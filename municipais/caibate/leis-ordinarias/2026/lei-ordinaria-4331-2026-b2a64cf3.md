@@ -23,9 +23,9 @@ no uso de suas atribuições legais conferidas pelo Art. 85, III da Lei
 Orgânica do Município, nos termos da Lei 4250/2025, regulamentada
 pelo Decreto Nº 4732/2025, torna público a edição da seguinte
 legislação
-LEI Nº 4331 de 27 de janeiro de 2026 que ‖Altera o art. 1º da Lei
+LEI Nº 4331 de 27 de janeiro de 2026 que ”Altera o art. 1º da Lei
 Municipal nº 2.697, de 11 de abril de 2017, para modificar o valor
-da Gratificação Especial, e dá outras providências.‖
+da Gratificação Especial, e dá outras providências.”
 
 JOSÉ ARLINDO RABER
 Prefeito Municipal em Exercício

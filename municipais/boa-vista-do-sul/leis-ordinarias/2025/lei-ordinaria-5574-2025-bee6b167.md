@@ -18,11 +18,11 @@ baixado_em: 2026-10-15
 
 LEI Nº 5.574 DE 03 DE DEZEMBRO DE 2025
 LEI Nº 5.574 DE 03 DE DEZEMBRO DE 2025
-―Autoriza o Poder Executivo doar para beneficiários
+“Autoriza o Poder Executivo doar para beneficiários
 do programa Minha Casa Minha Vida Entidade MCMVE, terrenos urbanos de propriedade do
 Município, localizados no loteamento Construindo
 um Futuro, para fins de implantação de habitações de
-interesse social, e dá outras providências.‖
+interesse social, e dá outras providências.”
 CELSO PAZUCH, Prefeito Municipal de Bom Retiro do Sul, Estado
 do Rio Grande do Sul, em cumprimento ao disposto no art. 58 da Lei
 Orgânica do Município.

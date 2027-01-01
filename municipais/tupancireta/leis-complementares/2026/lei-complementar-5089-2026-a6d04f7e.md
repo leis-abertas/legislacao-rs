@@ -30,8 +30,8 @@ sanciono e promulgo a seguinte Lei Complementar:
 Art. 1º Fica altera a redação do Art. 3º, da Lei Complementar
 Municipal nº 4630 de 11 de julho de 2023, que passa a vigorar com a
 seguinte redação:
-―Art. 3º O valor do vale alimentação será fixado em R$ 350,00
-(trezentos e cinquenta reais) por estagiário, por mês.‖
+“Art. 3º O valor do vale alimentação será fixado em R$ 350,00
+(trezentos e cinquenta reais) por estagiário, por mês.”
 
 O Prefeito de Tupanciretã, Estado do Rio Grande do Sul, no uso de
 suas atribuições legais vigentes, e de acordo com a Lei Orgânica

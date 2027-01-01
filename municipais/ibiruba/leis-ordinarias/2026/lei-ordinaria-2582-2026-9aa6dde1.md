@@ -24,12 +24,12 @@ municipais, ou em quaisquer outras contas de sua titularidade,
 ressalvadas aquelas vinculadas a destinação específica, mantidas
 junto à instituição financeira, dos montantes necessários à
 amortização e à quitação final da dívida.
-…‖
+…”
 Art. 2º Esta Lei entra em vigor na data de sua publicação.
 
-―ALTERA A LEI MUNICIPAL Nº 2.478, DE 31 DE
+“ALTERA A LEI MUNICIPAL Nº 2.478, DE 31 DE
 DEZEMBRO DE 2024, NO DISPOSITIVO QUE
-MENCIONA E DÁ OUTRAS PROVIDÊNCIAS.‖
+MENCIONA E DÁ OUTRAS PROVIDÊNCIAS.”
 
 GABINETE DO SENHOR PREFEITO MUNICIPAL DE IMBÉ,
 em 21 de janeiro de 2026.

@@ -17,12 +17,12 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 4.282, DE 17 DE ABRIL DE 2026.
 
 LEI MUNICIPAL Nº 4.282, DE 17 DE ABRIL DE 2026.
-―AUTORIZA
+“AUTORIZA
 O
 PODER
 EXECUTIVO
 MUNICIPAL A ABRIR CRÉDITO ESPECIAL NO
-VALOR DE R$ 100.000,00 (CEM MIL REAIS).‖
+VALOR DE R$ 100.000,00 (CEM MIL REAIS).”
 DOUGLAS MARTELLO DE SOUZA SILVEIRA, Prefeito
 Municipal de Alvorada, no uso de suas atribuições legais, faz saber
 em cumprimento ao art. 49, inciso IV da Lei Orgânica Municipal que

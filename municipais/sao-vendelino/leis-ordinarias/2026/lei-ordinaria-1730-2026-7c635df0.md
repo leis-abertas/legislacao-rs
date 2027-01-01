@@ -147,7 +147,7 @@ lhe são conferidas pela Lei Orgânica do Município:
 DECRETA
 Art. 1º Fica alterado o art. 1º do Decreto n.º 07/2026, que passará a
 vigorar com a seguinte redação:
-―Art. 1º O preço das taxas e tarifas dos serviços de abastecimento de
+“Art. 1º O preço das taxas e tarifas dos serviços de abastecimento de
 água da Prefeitura Municipal de São Vendelino são os seguintes:
 1
 2
@@ -226,7 +226,7 @@ R$50,00
 Transferência do local do hidrômetro com uso de maquinário
 R$100,00
 
-‖
+”
 Art. 2º Permanecem vigentes e inalteradas as demais disposições
 constantes do Decreto n.º 07/2026.
 Art. 3º Este Decreto entrará em vigor na data de sua publicação,

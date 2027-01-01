@@ -19,7 +19,7 @@ baixado_em: 2026-10-15
 EMENDA À LEI ORGÂNICA Nº 01, DE 06 DE JANEIRO DE
 2026
 ATO DE PROMULGAÇÃO Nº 01/2026
-―Promulga o Projeto de Emenda à Lei Orgânica nº
+“Promulga o Projeto de Emenda à Lei Orgânica nº
 03/2025, na forma do art. 49 da Lei Orgânica
 Municipal”.
 A MESA DIRETORA DA CÂMARA MUNICIPAL DE

@@ -37,12 +37,12 @@ Municipal e demais fontes do Estado Democrático de Direito,
 DECRETA:
 Art. 1º Fica incluído no Art. 2º do Decreto Municipal nº 7707 de 11
 de março de 2026, com a seguinte redação:
-―§ 1º As unidades escolares da Rede Pública Municipal de Ensino
+“§ 1º As unidades escolares da Rede Pública Municipal de Ensino
 observarão os horários de funcionamento previstos no calendário
 escolar e nas diretrizes estabelecidas pela Secretaria Municipal de
 Educação, respeitando a jornada de 8 (oito) horas diárias, não se
 aplicando, quando incompatível, o horário de expediente previsto no
-art. 1º deste Decreto.‖
+art. 1º deste Decreto.”
 Art. 2º Este Decreto entra em vigor na data de 16 de março de 2026.
 GABINETE DO PREFEITO DE TUPANCIRETÃ/RS, aos 12
 (doze) dias do mês de março de 2026.

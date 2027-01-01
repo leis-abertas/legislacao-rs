@@ -43,7 +43,7 @@ www.diariomunicipal.com.br/famurs
 36
 
 Rio Grande do Sul , 06 de Fevereiro de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul • ANO XVII | Nº 4263
-Artigo 1° E criado o cargo de ―Profissional de Apoio Escolar‖, de
+Artigo 1° E criado o cargo de “Profissional de Apoio Escolar”, de
 provimento efetivo, com atribuições descrita no Anexo I desta lei.
 Art. 2º É acrescentado na tabela do art. 4º da Lei Municipal nº3.427
 de 18 de novembro de 2011 o seguinte cargo criado nesta Lei, com o
@@ -97,7 +97,7 @@ Art. 5º.- Esta Lei entrara em vigor na data de sua publicação,
 REVOGADAS as disposições em contrário.
 GABINETE DO PREFEITO MUNICIPAL, Arroio dos Ratos RS, 04 DE FEVEREIRO DE 2026
 
-Art. 4º.- Para fins de atendimento ao previsto no Art. 1° ―caput‖, o
+Art. 4º.- Para fins de atendimento ao previsto no Art. 1° “caput”, o
 município de Arroio dos Ratos, poderá fazer uso dos ônibus escolares
 da frota municipal, bem como dos transportes contratados pela
 Secretaria Municipal de Educação, caso necessário, destinado ao

@@ -25,8 +25,8 @@ www.diariomunicipal.com.br/famurs
 237
 
 Rio Grande do Sul , 05 de Maio de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul • ANO XVIII | Nº 4321
-―Altera o anexo II da Lei nº 3.787, de 22 de maio de 2012, para incluir atribuições à categoria funcional Diretor Geral do Poder
-Legislativo de Bom Retiro do Sul e dá outras providências.‖
+“Altera o anexo II da Lei nº 3.787, de 22 de maio de 2012, para incluir atribuições à categoria funcional Diretor Geral do Poder
+Legislativo de Bom Retiro do Sul e dá outras providências.”
 CELSO PAZUCH, Prefeito Municipal de Bom Retiro do Sul, Estado do Rio Grande do Sul, em cumprimento ao disposto no art. 58 da Lei
 Orgânica do Município:
 FAÇO SABER que o Poder Legislativo aprovou e eu sanciono e promulgo a seguinte Lei:
@@ -73,37 +73,37 @@ PADRÃO
 02
 03
 
-CLASSE ―’A‖
+CLASSE “’A”
 1.532,00
 3.801,42
 4.752,35
 
-CLASSE ―B‖
+CLASSE “B”
 1.662,11
 4.181,55
 5.227,58
 
-CLASSE ―C‖
+CLASSE “C”
 1.813,19
 4.561,69
 5.702,85
 
-CLASSE ―D‖
+CLASSE “D”
 1.964,57
 4.941,84
 6.178,06
 
-CLASSE ―E‖
+CLASSE “E”
 2.116,66
 5.322,00
 6.653,29
 
-CLASSE ―F‖
+CLASSE “F”
 2.266,51
 5.702,15
 7.128,56
 
-CLASSE ―G‖
+CLASSE “G”
 2.417,59
 6.082,29
 7.603,90

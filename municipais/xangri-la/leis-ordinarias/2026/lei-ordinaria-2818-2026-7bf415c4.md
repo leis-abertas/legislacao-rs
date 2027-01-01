@@ -19,12 +19,12 @@ baixado_em: 2026-10-15
 LEI Nº 2.818, DE 01 DE ABRIL DE 2026
 ATO DE PROMULGAÇÃO Nº 04/2026, DE 01 DE ABRIL DE
 2026.
-―Promulga o Projeto de Lei nº 12/2024 na Lei nº
+“Promulga o Projeto de Lei nº 12/2024 na Lei nº
 2.818, de 01 de abril de 2026.”
 A VICE-PRESIDENTE DA CÂMARA MUNICIPAL DE
 VEREADORES DE XANGRI-LÁ, Estado do Rio Grande do Sul, em
 cumprimento às atribuições legais definidas pelos arts. 44, III, alínea
-―G‖; e 188-A, do Regimento Interno (Resolução nº 04/1995) desta
+“G”; e 188-A, do Regimento Interno (Resolução nº 04/1995) desta
 Casa de Leis,
 CONSIDERANDO esta Câmara de Vereadores aprovou, na Sessão
 Ordinária do dia 15/01/2024, o Projeto de Lei 012/2024, de autoria do

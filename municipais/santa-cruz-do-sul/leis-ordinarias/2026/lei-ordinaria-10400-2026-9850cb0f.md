@@ -33,7 +33,7 @@ de 2023, com a Sociedade Recreativa e Esportiva Monterey, com sede
 em Linha Antão, 3º distrito de Santas Cruz do Sul, com fundamento
 no Processo Administrativo de Parcerias nº 011/2023, tendo por
 objetivo o repasse do valor de R$ 120.000,00 (cento e vinte mil reais)
-para a execução do Projeto ―Vestiário Campo Monterey‖, conforme
+para a execução do Projeto “Vestiário Campo Monterey”, conforme
 Edital de Chamamento Público nº 006/SEHASE/2022.
 
 Santa Cruz do Sul, 05 de maio de 2026.

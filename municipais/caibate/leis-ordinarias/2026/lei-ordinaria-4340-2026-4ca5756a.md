@@ -27,9 +27,9 @@ no uso de suas atribuições legais conferidas pelo Art. 85, III da Lei
 Orgânica do Município, nos termos da Lei 4250/2025, regulamentada
 pelo Decreto Nº 4732/2025, torna público a edição da seguinte
 legislação
-LEI Nº 4337 de 27 de janeiro de 2026 que ‖Autoriza o Poder
+LEI Nº 4337 de 27 de janeiro de 2026 que ”Autoriza o Poder
 Executivo a repassar recurso a Associação Hospitalar Roque Gonzales
-e a Abrir Crédito suplementar ao orçamento vigente.‖
+e a Abrir Crédito suplementar ao orçamento vigente.”
 A íntegra do documento encontra-se disponível junto no
 site:www.caibate.rs.gov.br, e a título informativo no Painel de
 Publicações Oficiais da Prefeitura Municipal de Caibaté.
@@ -40,10 +40,10 @@ no uso de suas atribuições legais conferidas pelo Art. 85, III da Lei
 Orgânica do Município, nos termos da Lei 4250/2025, regulamentada
 pelo Decreto Nº 4732/2025, torna público a edição da seguinte
 legislação
-LEI Nº 4340 de 27 de janeiro de 2026 que ‖AUTORIZA O PODER
+LEI Nº 4340 de 27 de janeiro de 2026 que ”AUTORIZA O PODER
 EXECUTIVO A CONTRATAR, EM CARÁTER TEMPORÁRIO
 SERVIDOR DO CARGO DE SERVENTE, E DÁ OUTRAS
-PROVIDÊNCI S.‖
+PROVIDÊNCI S.”
 A íntegra do documento encontra-se disponível junto no
 site:www.caibate.rs.gov.br, e a título informativo no Painel de
 Publicações Oficiais da Prefeitura Municipal de Caibaté.

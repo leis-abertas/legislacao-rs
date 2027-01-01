@@ -50,7 +50,7 @@ com o que estabelece o artigo n° 14, parágrafo 1°, da Lei Municipal n°
 candidata nomeada no Concurso Público n° 001/2024, conforme
 portaria n° 241/2026, MARIA ALICE FREITAS DA SILVEIRA,
 para tomar posse no cargo de Assistente Social, Padrão 08, Classe
-―A‖ conforme o conteúdo do processo administrativo n°
+“A” conforme o conteúdo do processo administrativo n°
 PRO06071/2026 a contar de 14 de Maio de 2026.
 REFEITURA MUNICIPAL DE MAQUINÉ, EM 04 DE MAIO
 DE 2026.
@@ -75,7 +75,7 @@ ESF:
 
 REGISTRE-SE E PUBLIQUE-SE.
 
-―ANEXO I
+“ANEXO I
 
 Assinado Digitalmente
 

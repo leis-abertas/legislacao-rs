@@ -18,11 +18,11 @@ baixado_em: 2026-10-15
 
 LEI MUNICIPAL Nº 4.250, DE DEZOITO DE MARÇO DE
 2026.
-―ALTERA DISPOSITIVO DA LEI MUNICIPAL Nº
+“ALTERA DISPOSITIVO DA LEI MUNICIPAL Nº
 2.660/2013, ALTERADA PELA LEI MUNICIPAL
 Nº 2.903, DE 01 DE JULHO DE 2015, QUE
 INSTITUI O AUXÍLIO-CRECHE NO ÂMBITO DO
-MUNICÍPIO DE ALVORADA.‖
+MUNICÍPIO DE ALVORADA.”
 
 Alvorada, 19 de março de 2026.
 DOUGLAS MARTELLO DE SOUZA SILVEIRA
@@ -41,7 +41,7 @@ www.diariomunicipal.com.br/famurs
 Art. 1°. Fica alterado o artigo 1º da Lei Municipal nº 2.660/2013,
 alterado pela Lei Municipal nº 2.903, de 01 de julho de 2015, que
 passa a vigorar com a seguinte redação:
-―Art. 1º É concedido, a título de auxílio-creche, mensalmente, aos
+“Art. 1º É concedido, a título de auxílio-creche, mensalmente, aos
 servidores estatutários e celetistas, o valor equivalente a R$ 150,00
 (cento e cinquenta reais), por dependente até o final do ano em que o
 mesmo complete sete anos, aos servidores(as) municipais ativos
@@ -51,7 +51,7 @@ servidor(a) junto à Secretaria Municipal de Administração, Inovação e
 Transparência.
 § 2º O auxílio-creche passará a contar da data de solicitação, mediante
 protocolo do(a) servidor(a), caso preenchidos os requisitos para a
-concessão.‖
+concessão.”
 Art. 2º. As despesas decorrentes da execução desta Lei correrão por
 conta das dotações orçamentárias próprias.
 Art. 3º. Esta Lei entra em vigor na data de sua publicação.

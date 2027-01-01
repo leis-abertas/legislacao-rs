@@ -52,7 +52,7 @@ Art. 1º PROMOVER por Antiguidade o servidor EMERSON LUIS
 MONTANARI FETZER, Matrícula 13250-1, Professor, lotado na
 Secretaria Municipal de Educação, integrante do Plano de Carreira do
 Magistério Público Municipal, seguindo as informações constantes na
-Declaração nº 022/2026, expedida pela SME, da Classe "A‖ para a
+Declaração nº 022/2026, expedida pela SME, da Classe "A” para a
 Classe "B", considerando que o referido professor completou o
 período aquisitivo de efetivo exercício no Magistério.
 Art. 2º A promoção referida diz respeito ao período aquisitivo de

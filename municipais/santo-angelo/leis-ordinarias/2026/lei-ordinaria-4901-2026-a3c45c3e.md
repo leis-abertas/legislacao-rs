@@ -74,7 +74,7 @@ Recurso
 (*) Recurso 1500 – Recursos não Vinculados de Impostos
 Art. 3º - Revogadas as disposições em contrário, este Decreto entrará
 em vigor na data de sua publicação.
-Sant‘Ana do Livramento, 03 de fevereiro de 2026.
+Sant’Ana do Livramento, 03 de fevereiro de 2026.
 
 Art. 2º O vencimento do tributo de que trata o artigo 1º desta Lei,
 originalmente previsto para o dia 10 de fevereiro de 2026, conforme o

@@ -31,7 +31,7 @@ Administração Direta e Fundacional, ativos, inativos, pensionistas,
 Cargos em Comissão (CCs e CCEs), Função Gratificada (FGs e
 FGEs), Bonificação (BONs e BONEs) e Fundacional, revisão geral
 salarial de 3,90% (Três virgula noventa por cento).
-§ 1º - A revisão salarial prevista no ―caput‖ deste artigo será
+§ 1º - A revisão salarial prevista no “caput” deste artigo será
 concedida a contar de 01 de janeiro de 2026.
 § 2º - O salário base não será inferior a R$ 1.621,00 (Hum mil,
 seiscentos e vinte e um reais).

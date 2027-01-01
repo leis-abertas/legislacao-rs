@@ -31,12 +31,12 @@ Total da suplementação do Crédito Especial ..................................
 100.788,86
 Art. 2º. Servirá de cobertura para o crédito especial, o que segue:
 
-―AUTORIZA
+“AUTORIZA
 O
 PODER
 EXECUTIVO
 MUNICIPAL A ABRIR CRÉDITO ESPECIAL NO
-VALOR DE R$ 1.000,00 (HUM MIL REAIS).‖
+VALOR DE R$ 1.000,00 (HUM MIL REAIS).”
 
 I – O Superávit Financeiro apurado no Balanço Patrimonial em
 31/12/2025 vínculo (27010002) no valor de ................................... R$

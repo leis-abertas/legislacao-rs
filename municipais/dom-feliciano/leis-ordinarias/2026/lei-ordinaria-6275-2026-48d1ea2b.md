@@ -44,7 +44,7 @@ LEI
 Art. 1º Fica o Poder Executivo Municipal autorizado a firmar Termo
 de Parceria com a Associação de Canoagem, Ecologia e Cultura de
 Eldorado do Sul – ACECEL, visando o desenvolvimento do projeto
-social ―Projeto Rema Eldorado! – Ano IX‖, no ano de 2026.
+social “Projeto Rema Eldorado! – Ano IX”, no ano de 2026.
 § 1º O termo de que trata esta lei tem por objetivo possibilitar o acesso
 à prática da canoagem com orientação qualificada para até 160 (cento
 e sessenta) beneficiários, entre crianças e adolescentes de 08 (oito) a
@@ -80,8 +80,8 @@ Especial acima, a redução da seguinte dotação orçamentária no valor
 de R$ 11.000,00 (onze mil reais), como segue:
 
 Art. 4º Os recursos recebidos pela ACECEL, descritos no artigo 3º,
-devem ser utilizados exclusivamente no Projeto ―Projeto Rema
-Eldorado! – Ano IX‖.
+devem ser utilizados exclusivamente no Projeto “Projeto Rema
+Eldorado! – Ano IX”.
 
 Órgão: 02 – Gabinete do Prefeito
 
@@ -104,7 +104,7 @@ ou RG dos responsáveis;
 b) Indicação dos locais, com os dias e horários das atividades do
 Projeto.
 Art. 7º Todas as atividades e eventos realizados no âmbito do
-―Projeto Rema Eldorado! – Ano IX‖ deverão ser registrados por meio
+“Projeto Rema Eldorado! – Ano IX” deverão ser registrados por meio
 de fotografias, e devem acompanhar a prestação de contas dos
 recursos financeiros recebidos do Município, a cada 60 (sessenta)
 dias, após o recebimento de cada parcela mensal, e de acordo com as

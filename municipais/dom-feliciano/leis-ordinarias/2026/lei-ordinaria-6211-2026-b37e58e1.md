@@ -17,13 +17,13 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL N° 6.211, DE 13 DE JANEIRO DE 2026.
 
 LEI MUNICIPAL N° 6.211, DE 13 DE JANEIRO DE 2026.
-―Altera dispositivos de Leis Municipais que instituem
+“Altera dispositivos de Leis Municipais que instituem
 Funções Gratificadas, adicionais e verbas de
 representação fixados em percentuais sobre o
 vencimento básico, convertendo-os em valores
 nominais, em decorrência da reclassificação de
 cargos e padrões remuneratórios promovida pela Lei
-Municipal nº 6.173/2025.‖
+Municipal nº 6.173/2025.”
 
 – LIDIA JUSSARA LOCATELLI BOER – CNPJ nº
 22.407.846/0001-83 - Contrato Administrativo nº 022/2026– Pregão

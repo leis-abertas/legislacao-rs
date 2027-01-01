@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 2.594, DE 28 DE ABRIL DE 2026.
 
 LEI MUNICIPAL Nº 2.594, DE 28 DE ABRIL DE 2026.
-―AUTORIZA
+“AUTORIZA
 O
 PODER
 EXECUTIVO
@@ -28,7 +28,7 @@ ATENDER
 NECESSIDADE DE EXCEPCIONAL INTERESSE
 PÚBLICO E ALTERA A LEI MUNICIPAL Nº
 2.037, DE 2 DE MAIO DE 2019 NO DISPOSITIVO
-QUE MENCIONA.‖
+QUE MENCIONA.”
 O POVO DO MUNICÍPIO DE IMBÉ, ESTADO DO RIO
 GRANDE DO SUL, POR SEUS REPRESENTANTES NA
 CÂMARA MUNICIPAL APROVOU, E EU, PREFEITO
@@ -61,12 +61,12 @@ dotação orçamentária específica, contudo, não afetará as metas de
 resultados fiscais previstas pela Lei de Diretrizes Orçamentárias.
 Art. 7º Fica alterado o caput do Art. 13 da Lei Municipal nº 2.037, de
 2 de maio de 2019, que passa a vigorar com a seguinte redação:
-―Art. 13. O COMDICA compor-se-á, guardada a paridade entre Poder
+“Art. 13. O COMDICA compor-se-á, guardada a paridade entre Poder
 Executivo e a Sociedade Civil Organizada, de forma paritária: número
 de 10 (dez) membros titulares e 10 (dez) suplentes, com mandato de
 02 (dois) anos, permitida a recondução, observando a seguinte
 composição:
-...‖
+...”
 Art. 8º Esta Lei entra em vigor na data de sua publicação.
 GABINETE DO SENHOR PREFEITO MUNICIPAL DE IMBÉ,
 em 28 de abril de 2026.

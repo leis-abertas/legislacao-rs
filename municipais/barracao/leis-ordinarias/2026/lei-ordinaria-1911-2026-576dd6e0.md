@@ -921,7 +921,7 @@ SEÇÃO VIII
 DA FISCALIZAÇÃO
 Art. 74. Cada candidato poderá credenciar 01 (um) fiscal para atuar
 junto à mesa receptora de votos, antes do início da votação.
-§1º O fiscal receberá, neste momento, ―crachá de identificação‖ que
+§1º O fiscal receberá, neste momento, “crachá de identificação” que
 obrigatoriamente deverá ser usado durante todo o dia da eleição.
 §2º Não será permitida a acumulação da função de fiscal com a de
 membro da Mesa Eleitoral, ou de qualquer função a ser exercida em

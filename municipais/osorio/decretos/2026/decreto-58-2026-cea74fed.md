@@ -36,14 +36,14 @@ atribuições legais e de acordo com o processo nº 12645/2026,
 D E C R E T A:
 Art. 1º Fica convocada a 12ª Conferência Municipal de Saúde - Etapa
 Municipal da 18ª Conferência Municipal de Saúde, com o tema
-―SAÚDE, DEMOCRACIA, SOBERANIA E SUS: CUIDAR DO
-POVO É CUIDAR DO BRASIL‖, a ser realizada no dia 19 de junho
+“SAÚDE, DEMOCRACIA, SOBERANIA E SUS: CUIDAR DO
+POVO É CUIDAR DO BRASIL”, a ser realizada no dia 19 de junho
 de 2026, na cidade de Osório/RS, sob coordenação da Secretaria
 Municipal de Saúde e do Conselho Municipal de Saúde.
 Art. 2º A Conferência Municipal de Osório tem como objetivos:
-I - mobilizar a sociedade para o debate sobre ―SAÚDE,
+I - mobilizar a sociedade para o debate sobre “SAÚDE,
 DEMOCRACIA, SOBERANIA E SUS: CUIDAR DO POVO É
-CUIDAR DO BRASIL‖;
+CUIDAR DO BRASIL”;
 II - avaliar a situação local e elaborar propostas para o Plano
 Estadual/Nacional;
 III - eleger delegados(as) para a Etapa Estadual.

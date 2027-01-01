@@ -27,9 +27,9 @@ Art. 1° Fica alterado o Plano de Contratações Anual para 2026,
 aprovado pelo Decreto n° 05, de 13 de janeiro de 2026, que passa a
 vigorar conforme o anexo único deste Decreto, de acordo com o
 previsto no art. 6° do Decreto Municipal n° 333, de 21 de setembro de
-2022, que ―Dispõe sobre a regulamentação dos procedimentos para
+2022, que “Dispõe sobre a regulamentação dos procedimentos para
 contratações públicas na forma da Lei Federal n° 14.133, de 1° de
-abril de 2021 e dá outras provid ncias‖.
+abril de 2021 e dá outras provid ncias”.
 Art. 2° Este Decreto entra em vigor na data de sua publicação.
 Santo Antônio da Patrulha, 07 de maio de 2026.
 RODRIGO GOMES MASSULO

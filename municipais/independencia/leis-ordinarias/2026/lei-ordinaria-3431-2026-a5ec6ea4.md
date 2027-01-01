@@ -27,13 +27,13 @@ Poder Legislativo aprova e eu sanciono a seguinte lei:
 Art. 1º Fica alterado o artigo 1º, caput, da Lei Municipal n.º 3.422, de
 17 de dezembro de 2025, passando a vigorar com a seguinte redação:
 ...
-―Art. 1º Fica o Poder Executivo Municipal de Independência
+“Art. 1º Fica o Poder Executivo Municipal de Independência
 autorizado a conceder reposição salarial de 4,49%, conforme correção
 observada no período de janeiro a outubro de 2025, medida pelo INPC
 divulgado pelo IBGE, alterando o padrão referencial de vencimentos
 dos integrantes dos quadros dos Poderes Executivo e Legislativo do
 Município e fundações, inclusive sobre os subsídios dos cargos de
-Secretário Municipal, Prefeito, Vice-Prefeito e Vereadores‖.
+Secretário Municipal, Prefeito, Vice-Prefeito e Vereadores”.
 Art. 2º Ficam revogadas as Leis Municipais n.ºs 3.412 e 3.414, ambas
 de 17 de dezembro de 2025.
 Art. 3º Esta Lei entra em vigor na data de sua publicação.

@@ -57,7 +57,7 @@ Dentista de Programas de Saúde Pública, constante no quadro do art.
 3º da Lei Municipal nº 226, de 27 de abril de 2001, passando a ter a
 seguinte redação:
 
-―ANEXO I
+“ANEXO I
 
 Denominação da Categoria Funcional
 Dentista de Programas de Saúde Pública

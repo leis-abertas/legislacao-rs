@@ -30,13 +30,13 @@ letras A, B, C, D, E, F e G sendo esta última a final de carreira.
 dezembro de 1990, que passará a ter a seguinte redação:
 Art. 15. O tempo de exercício na classe imediatamente anterior para
 fins de promoção para a seguinte será de:
-I – 05 anos para a classe ―B‖;
-II – 05 anos para a classe ―C‖;
-III – 05 anos para a classe ―D‖ e,
+I – 05 anos para a classe “B”;
+II – 05 anos para a classe “C”;
+III – 05 anos para a classe “D” e,
 
-IV – 05 anos para a classe ―E‖.
-V – 05 anos para a classe ―F‖
-VI – 05 anos para a classe ―G‖
+IV – 05 anos para a classe “E”.
+V – 05 anos para a classe “F”
+VI – 05 anos para a classe “G”
 Artigo 3º Acrescenta as alíneas F e G, no inciso I, do Art. 24, da Lei
 Municipal nº 265, de 21 de dezembro de 1990, que passará a ter a
 seguinte redação:
@@ -48,13 +48,13 @@ do Regime Jurídico Único, observados a seguinte norma:
 I – Enquadramento em uma das classes da categoria funcional,
 segundo o termo de serviço prestado ao Município até a data da
 vigência desta Lei, conforme segue:
-na Classe ―A‖, os que contêm até 05 anos;
-na classe ―B‖, os que contêm mais de 05 anos até 10 anos;
-na classe ―C‖, os que contêm mais de 10 anos até 15 anos;
-na classe ―D‖, os que contêm mais de 15 anos até 20 anos;
-na classe ―E‖, os que contêm mais de 20 anos até 25 anos;
-na classe ―F‖, os que contêm mais de 25 anos até 30 anos;
-na classe ―G‖, os que contêm mais de 30 anos.
+na Classe “A”, os que contêm até 05 anos;
+na classe “B”, os que contêm mais de 05 anos até 10 anos;
+na classe “C”, os que contêm mais de 10 anos até 15 anos;
+na classe “D”, os que contêm mais de 15 anos até 20 anos;
+na classe “E”, os que contêm mais de 20 anos até 25 anos;
+na classe “F”, os que contêm mais de 25 anos até 30 anos;
+na classe “G”, os que contêm mais de 30 anos.
 Artigo 4º Esta Lei entra em vigor na data de sua publicação.
 RONALDO OLÍMPIO PEREIRA DE MORAES
 Prefeito Municipal

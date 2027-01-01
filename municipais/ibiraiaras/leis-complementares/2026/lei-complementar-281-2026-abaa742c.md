@@ -59,7 +59,7 @@ Total
 Emenda parlamentar do ano de 2025 para execução no ano de 2026,
 destinada à Associação Ibirubá de Futsal - ASIF, CNPJ
 89.707.095/0001-91, no valor de R$ 69.000,00 (sessenta e nove mil
-reais), para execução do projeto ―Escolinha da ASIF‖.
+reais), para execução do projeto “Escolinha da ASIF”.
 
 CARGA HORÁRIA
 16h00min

@@ -18,8 +18,8 @@ baixado_em: 2026-10-15
 
 LEI Nº 5.566 DE 03 DE NOVEMBRO DE 2025
 LEI Nº 5.566 DE 03 DE NOVEMBRO DE 2025
-―Dá denominação a artéria localizada no Município
-de Bom Retiro do Sul e dá outras providências.‖
+“Dá denominação a artéria localizada no Município
+de Bom Retiro do Sul e dá outras providências.”
 CELSO PAZUCH, Prefeito Municipal de Bom Retiro do Sul, Estado
 do Rio Grande do Sul, em cumprimento ao disposto no art. 58 da Lei
 Orgânica do Município.

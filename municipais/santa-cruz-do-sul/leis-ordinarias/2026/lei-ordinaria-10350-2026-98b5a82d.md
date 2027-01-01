@@ -135,7 +135,7 @@ MARIA II FAR 63532575, no montante de R$ 432.000,00
 POLÍTICA HABITACIONAL, do Anexo de Metas Prioritárias da Lei
 de Diretrizes Orçamentárias 2026 (Lei nº 10.181, de 02/12/2025) e no
 Plano Plurianual 2026 – 2029 (Lei nº 10.055, de 19/08/2025) a
-Atividade ―AÇÕES DE TRABALHO SOCIAL‖, para a Secretaria
+Atividade “AÇÕES DE TRABALHO SOCIAL”, para a Secretaria
 Municipal de Habitação.
 Art. 3º Esta Lei entra em vigor na data de sua publicação.
 

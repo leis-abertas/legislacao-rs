@@ -18,7 +18,7 @@ baixado_em: 2026-10-15
 
 DECRETO Nº 44/2026
 Altera o Decreto nº 221, de 29 de dezembro de 2025,
-que ―Dispõe sobre a aprovação de parcelamento do
+que “Dispõe sobre a aprovação de parcelamento do
 
 SECRETARIA DE ADMINISTRAÇÃO
 EXTRATO DE DECRETO
@@ -30,8 +30,8 @@ www.diariomunicipal.com.br/famurs
 
 Rio Grande do Sul , 02 de Abril de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul • ANO XVIII | Nº 4301
 Altera o Decreto nº 222, de 29 de dezembro de 2025,
-que ―Dispõe sobre a aprovação do condomínio por
-unidades autônomas - condomínio de terrenos denominado Condomínio Grand Lake‖.
+que “Dispõe sobre a aprovação do condomínio por
+unidades autônomas - condomínio de terrenos denominado Condomínio Grand Lake”.
 O PREFEITO MUNICIPAL DE OSÓRIO, no uso de suas
 atribuições legais, considerando o Decreto nº 222, de 29 de dezembro
 de 2025, e de acordo com o processo nº 39159/2025,

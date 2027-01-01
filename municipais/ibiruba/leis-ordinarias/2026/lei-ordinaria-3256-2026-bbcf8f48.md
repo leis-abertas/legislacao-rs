@@ -24,7 +24,7 @@ que foi autorizada a formalização de parceria, com Inexigibilidade de
 Chamamento Público, mediante Termo de Fomento, a ser celebrada
 com a entidade ASSOCIAÇÃO ATLÉTICA MENINOS DA VILA,
 inscrita sob o CNPJ sob o nº 45.545.657/0001-72, para realização do
-projeto ―JOGADORES DO FUTURO‖, no valor de 35.000,00 (trinta
+projeto “JOGADORES DO FUTURO”, no valor de 35.000,00 (trinta
 e cinco mil reais) para aplicação exclusiva pela entidade, devendo ser
 observados os termos do Plano de Trabalho aprovado, de modo que
 torna pública a justificativa de inexigibilidade que está disponível na

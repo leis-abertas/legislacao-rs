@@ -32,7 +32,7 @@ Diretor de Finanças e criando o Cargo de Diretor de Regulação na
 Secretaria Municipal de Saúde e incluindo em seu Anexo Único, as
 atribuições do referido cargo criado, passando a vigorar com a
 seguinte redação:
-―Art. 2o –
+“Art. 2o –
 II - SECRETARIA MUNICIPAL DA SAÚDE - Órgão encarregado
 de planejar, gerir, organizar, coordenar, integrar, executar e avaliar as
 políticas municipais de saúde; exercer as atribuições previstas no
@@ -72,7 +72,7 @@ Almoxarifado
 - Coordenação do Sistema de Identificação Pessoal
 §1°. As atribuições do respectivo cargo criado, estarão discriminadas
 no ANEXO ÚNICO da presente lei e integrará o quadro de cargos
-instituído pela Lei n. 2584/2025.‖
+instituído pela Lei n. 2584/2025.”
 Art. 2º - Ficam revogadas as disposições em contrário.
 Art. 3º - A presente Lei entra em vigor na data de sua publicação.
 GABINETE DO PREFEITO MUNICIPAL DE PIRATINI, EM, 28

@@ -18,8 +18,8 @@ baixado_em: 2026-10-15
 
 LEI MUNICIPAL Nº 4.259, DE DEZOITO DE MARÇO DE
 2026.
-―INSTITUI O PROGRAMA ―QUEM SUJA, PAGA.
-QUEM CUIDA, GANHA‖ NO MUNICÍPIO DE
+“INSTITUI O PROGRAMA “QUEM SUJA, PAGA.
+QUEM CUIDA, GANHA” NO MUNICÍPIO DE
 ALVORADA, QUE CONCEDE INCENTIVO
 FINANCEIRO
 A
@@ -27,12 +27,12 @@ CIDADÃOS
 QUE
 DENUNCIAREM ATOS DE VANDALISMO,
 PICHAÇÃO E DESCARTE IRREGULAR DE
-LIXO, E DÁ OUTRAS PROVIDÊNCIAS.‖
+LIXO, E DÁ OUTRAS PROVIDÊNCIAS.”
 DOUGLAS MARTELLO DE SOUZA SILVEIRA, Prefeito
 Municipal de Alvorada, no uso de suas atribuições legais, faz saber
 em cumprimento ao art. 49, inciso IV da Lei Orgânica Municipal que
 a Câmara Municipal aprovou e é sancionada a seguinte Lei:
-Art. 1°. Fica instituído, no município de Alvorada, o programa ―quem
+Art. 1°. Fica instituído, no município de Alvorada, o programa “quem
 suja, paga". Quem cuida, ganha, com o objetivo de incentivar a
 participação da população na preservação do patrimônio público e na
 manutenção da limpeza urbana, por meio da denúncia de atos ilícitos

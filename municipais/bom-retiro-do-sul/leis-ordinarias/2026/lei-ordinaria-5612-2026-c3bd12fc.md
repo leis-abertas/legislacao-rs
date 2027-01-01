@@ -25,7 +25,7 @@ www.diariomunicipal.com.br/famurs
 Rio Grande do Sul , 05 de Maio de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul • ANO XVIII | Nº 4321
 GABINETE DO PREFEITO
 LEI Nº 5.612 DE 05 DE MARÇO DE 2026
-―Autoriza o Poder Executivo Municipal a abrir Crédito Adicional Especial no Orçamento Municipal e dá outras providências.‖
+“Autoriza o Poder Executivo Municipal a abrir Crédito Adicional Especial no Orçamento Municipal e dá outras providências.”
 ASTOR JOSÉ ELY, Vice-Prefeito Municipal em Exercício de Prefeito Municipal de Bom Retiro do Sul, Estado do Rio Grande do Sul, em
 cumprimento ao disposto no art. 58 da Lei Orgânica do Município. FAÇO SABER que o Poder Legislativo aprovou e eu sanciono e promulgo a
 seguinte Lei:

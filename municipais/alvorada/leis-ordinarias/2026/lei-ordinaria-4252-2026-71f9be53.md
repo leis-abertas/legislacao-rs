@@ -18,12 +18,12 @@ baixado_em: 2026-10-15
 
 LEI MUNICIPAL Nº 4.252, DE DEZOITO DE MARÇO DE
 2026.
-―AUTORIZA
+“AUTORIZA
 O
 PODER
 EXECUTIVO
 MUNICIPAL A ABRIR CRÉDITO ESPECIAL NO
-VALOR DE R$ 7.000,00 (SETE MIL REAIS).‖
+VALOR DE R$ 7.000,00 (SETE MIL REAIS).”
 DOUGLAS MARTELLO DE SOUZA SILVEIRA, Prefeito
 Municipal de Alvorada, no uso de suas atribuições legais, faz saber
 em cumprimento ao art. 49, inciso IV da Lei Orgânica Municipal que
@@ -78,13 +78,13 @@ Crédito
 Especial
 ............................……….......…………R$ 7.000,00
 
-―Art. 2º A concessão do auxílio saúde corresponderá a auxílio
+“Art. 2º A concessão do auxílio saúde corresponderá a auxílio
 pecuniário aos servidores ativos, inativos, titulares de cargo de
 provimento efetivo e em comissão do Poder Executivo do Município
 de Alvorada e agentes políticos, mediante ressarcimento do percentual
 de 50% (cinquenta por cento) do valor mensal contratado e pago, até o
 limite máximo de R$ 250,00 (duzentos e cinquenta reais) mensais,
-reajustado mediante Lei específica.‖
+reajustado mediante Lei específica.”
 
 Art. 3º. Esta Lei entra em vigor na data de sua publicação.
 

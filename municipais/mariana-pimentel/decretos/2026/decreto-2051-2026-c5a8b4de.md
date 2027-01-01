@@ -27,7 +27,7 @@ FIXA AS DATAS DE VENCIMENTO DO IPTU E
 TCL URBANA E RURAL PARA O ANO DE 2026.
 JOEL GHISIO, PREFEITO MUNICIPAL DE MARIANA
 PIMENTEL, no uso de suas atribuições legais conferidos no art. 66,
-incisos III e IV e pelo art. 80, Inciso I, alínea ―m‖ e ―o‖, ambos da Lei
+incisos III e IV e pelo art. 80, Inciso I, alínea “m” e “o”, ambos da Lei
 Orgânica Municipal;
 DECRETA:
 Art. 1º Ficam fixadas as datas de vencimento do IPTU (Imposto
@@ -88,7 +88,7 @@ b) Pagamento parcelado em 5 (cinco) parcelas:
 PENALIDADES:
 Os valores dos tributos não recolhidos nos seus respectivos
 vencimentos serão corrigidos monetariamente pela variação da
-URM‘S e, sobre os valores corrigidos, incidirá multa de 2% (dois por
+URM’S e, sobre os valores corrigidos, incidirá multa de 2% (dois por
 cento) nos primeiros 30 dias, 5% de 31 a 60 dias e 10% acima de 60
 dias e juros de 1% (um por cento) ao mês ou fração, decorridos 60
 (sessenta) dias do vencimento da obrigação tributária sem o seu

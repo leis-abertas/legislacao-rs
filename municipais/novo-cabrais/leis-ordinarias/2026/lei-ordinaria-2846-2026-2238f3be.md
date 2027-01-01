@@ -23,7 +23,7 @@ MAIQUEL ANDRIEL SECKLER BUTZKE, Prefeito Municipal de Novo Cabrais, em exercíci
 57, inciso IV, da Lei Orgânica, faz saber que a Câmara de Vereadores de Novo Cabrais aprovou e ele sanciona e promulga a seguinte Lei:
 Art. 1º Dá Nova Redação a Lei nº 336/2001, de 28 de Dezembro de 2001, passando a ter as seguintes alterações:
 ...............................
-―Art. 25 ........................
+“Art. 25 ........................
 ...............................
 § 2º - Os Agentes Comunitários de Saúde e Agente de Combate às Endemias passam a ter a seguinte valoração salarial segundo as classes: (NR)
 
@@ -47,7 +47,7 @@ E
 F
 3.991,31
 
-................‖
+................”
 Art. 2º Permanecendo inalterados os demais dispositivos da Lei nº 336/2001, de 28 de dezembro de 2001, alterada por leis posteriores.
 Art. 3º Esta Lei entrará em vigor na data de sua publicação, retroagindo seus efeitos a 1º de janeiro de 2026.
 Novo Cabrais, 22 de janeiro de 2026.

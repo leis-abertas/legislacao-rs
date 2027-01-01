@@ -18,10 +18,10 @@ baixado_em: 2026-10-15
 
 DECRETO Nº 64/2026
 Revoga dispositivo do Decreto Municipal nº 133, de
-11 de agosto de 2023, que ―Dispõe sobre a
+11 de agosto de 2023, que “Dispõe sobre a
 regulamentação unificada da Lei nº 14.133, de 1º de
 abril de 2021 (Lei de Licitações e Contratos
-Administrativos)‖.
+Administrativos)”.
 O PREFEITO MUNICIPAL DE OSÓRIO, no uso de suas atribuições
 legais, tendo em vista o Decreto Municipal nº 133, de 11 de agosto de
 2023, e de acordo com o processo nº 11941/2026,
@@ -38,7 +38,7 @@ legais e de acordo com o processo nº 12640/2026,
 D E C R E T A:
 Art. 1º O art. 6º do Decreto Municipal nº 103, de 17 de junho de 2021,
 passa a vigorar com a seguinte redação:
-―Art. 6° Os servidores públicos municipais poderão conduzir veículos
+“Art. 6° Os servidores públicos municipais poderão conduzir veículos
 oficiais, no interesse do serviço e no exercício de suas atribuições,
 desde que em caráter estritamente instrumental, subsidiário e como
 atividade-meio, especialmente quando destinados ao transporte de

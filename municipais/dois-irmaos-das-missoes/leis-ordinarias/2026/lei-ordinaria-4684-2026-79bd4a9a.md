@@ -29,7 +29,7 @@ gratificadas específicas do Magistério, de que trata o art. 31 da Lei
 Municipal nº 2.059, de 09 de novembro de 2006, com a redação
 estabelecida pela Lei Municipal nº 4.444, de 18 de janeiro de 2023,
 passando a vigorar nos seguintes termos:
-―Quantidade
+“Quantidade
 01
 04
 

@@ -108,7 +108,7 @@ I - gratificação natalina proporcional ao tempo de contrato;
 II - férias proporcionais ao tempo de contrato;
 III - inscrição no Regime Geral de Previdência Social - INSS;
 IV - Auxílio Alimentação;
-§4° O valor estabelecido no ―caput‖ deste artigo será reajustado na mesma data e índice que o dos vencimentos e vantagens dos servidores públicos
+§4° O valor estabelecido no “caput” deste artigo será reajustado na mesma data e índice que o dos vencimentos e vantagens dos servidores públicos
 municipais, quando houver
 Art. 3º As contratações temporárias de profissionais de que trata o artigo 1º e 2º, têm por finalidade atender a demanda da Secretaria Municipal de
 Educação, Cultura e Desporto decorrentes de afastamentos, licenças, aposentadorias, novas turmas, entre outros.
@@ -223,7 +223,7 @@ CONFORME CARGO).
 CLÁUSULA SEGUNDA:
 Pelo serviço acima mencionado e prestado, o Contratado(a) perceberá a quantia de (CONFORME O CARGO), pagos em moeda corrente
 nacional, conforme os demais servidores públicos.
-Parágrafo único. O valor estabelecido no ―caput‖ deste artigo será reajustado na mesma data e índice que o dos vencimentos e vantagens dos
+Parágrafo único. O valor estabelecido no “caput” deste artigo será reajustado na mesma data e índice que o dos vencimentos e vantagens dos
 servidores públicos municipais.
 CLÁUSULA TERCEIRA:
 A jornada de trabalho do Contratado(a) será de (CONFORME O CARGO).

@@ -18,9 +18,9 @@ baixado_em: 2026-10-15
 
 LEI MUNICIPAL Nº 2.291/2026 DE 06 DE MAIO DE 2026.
 LEI MUNICIPAL Nº 2.291/2026 DE 06 DE MAIO DE 2026.
-―AUTORIZA A ABERTURA DE CRÉDITO
+“AUTORIZA A ABERTURA DE CRÉDITO
 ADICIONAL ESPECIAL NO ORÇAMENTO DO
-MUNICÍPIO DO ANO DE 2026.‖
+MUNICÍPIO DO ANO DE 2026.”
 FÁBIO LUCIANO SCHAKOFSKI, Prefeito Municipal de Alegria,
 Estado do Rio Grande do Sul, no uso de suas atribuições legais
 conferidas pela Lei Orgânica Municipal, faz saber, que a Câmara

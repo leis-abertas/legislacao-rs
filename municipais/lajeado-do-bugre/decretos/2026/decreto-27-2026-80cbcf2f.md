@@ -19,13 +19,13 @@ baixado_em: 2026-10-15
 DECRETO Nº 27 /2026
 DECRETO MUNICIPAL N.º 027/2026, DE 20 DE ABRIL DE
 2026.
-―AUTORIZA
+“AUTORIZA
 O
 PODER
 EXECUTIVO
 MUNICIPAL, ABRIR CRÉDITO ESPECIAL,
 INCLUIR NO PPA E NA LDO E DÁ OUTRAS
-PROVIDÊNCIAS‖.
+PROVIDÊNCIAS”.
 MAICO DA SILVA DE LIMA, Prefeito Municipal em exercício de
 Lajeado do Bugre, Estado do Rio Grande do Sul, no uso de suas
 atribuições que lhe são conferidas pela Lei Orgânica Municipal, com
@@ -49,7 +49,7 @@ atribuições que lhe são conferidas pela Lei Orgânica Municipal, com
 base nos termos da Lei Municipal n° ° 1925/2026, de 20 de Abril de
 2026 promulga o seguinte:
 DECRETO 029/2026:
-―Art. 1º- Altera o Artigo 1º e 6° da Lei Municipal nº 1.873/2025
+“Art. 1º- Altera o Artigo 1º e 6° da Lei Municipal nº 1.873/2025
 passa a vigorar com a seguinte redação:
 “Art. 1º A Gratificação Especial (GE) será concedida aos servidores
 ocupantes do cargo de Motorista, lotados nas Secretarias Municipais

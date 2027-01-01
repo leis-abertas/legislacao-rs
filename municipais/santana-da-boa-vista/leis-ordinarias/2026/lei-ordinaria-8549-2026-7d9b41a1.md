@@ -63,20 +63,20 @@ disposto no Art. 42 da Lei Federal 4.320/1964, a abrir um Crédito
 Especial no valor de R$ 3.600.00,00 (três milhões e seiscentos mil
 reais), com inclusão no PPA- Plano Plurianual 2026/2029, na LDO –
 Lei de Diretrizes Orçamentárias e na LOA – Lei Orçamentária Anual,
-ambas de 2026, nos Programas ―0031 – GESTÃO E MANUT.
+ambas de 2026, nos Programas “0031 – GESTÃO E MANUT.
 R OR
-M N .‖ e ―0103 – SISTEMA DE
+M N .” e “0103 – SISTEMA DE
 CM N O
-ÁGU ‖, nas ações ―5002 –
+ÁGU ”, nas ações “5002 –
 MPL
 O
 RO
-RO OV ÁR ‖, ―6003 –
+RO OV ÁR ”, “6003 –
 M NU N O
 V
-‖ e ―5033 – CONSTRUÇÃO
+” e “5033 – CONSTRUÇÃO
 R
-RV ÓR O ‖, com os elementos abaixo relacionados
+RV ÓR O ”, com os elementos abaixo relacionados
 para aplicação no Departamento de Água e Esgotos - DAE, como
 segue:
 

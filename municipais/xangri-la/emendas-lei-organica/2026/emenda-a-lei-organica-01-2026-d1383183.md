@@ -55,10 +55,10 @@ ALINE SILVA,
 MARIANE LAVIEJA,
 2º Secretária
 
-―Altera a redação do artigo 21 da Lei Orgânica Municipal.”
+“Altera a redação do artigo 21 da Lei Orgânica Municipal.”
 Art. 1º Altera a redação do art. 21 da Lei Orgânica Municipal, que
 passa a vigorar com a seguinte redação:
-―Art. 21. O Poder Legislativo do Município é exercido pela Câmara
+“Art. 21. O Poder Legislativo do Município é exercido pela Câmara
 Municipal que é composta por 11 (onze) Vereadores”.
 Art. 2º Esta emenda à Lei Orgânica entra em vigor na data de sua
 publicação, produzindo efeitos para a legislatura 2029/2032 e

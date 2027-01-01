@@ -29,9 +29,9 @@ do Rio Grande, considerando ter sido aprovado pela Câmara e
 sancionado tacitamente pela Prefeita,
 FAZ SABER que este decreta e promulga a seguinte Lei:
 Art. 1º - Altera a Lei Municipal nº 3.514 de 24 de julho de 1980, que
-―Institui Novo Código de Posturas e dá Outras Providências", que
+“Institui Novo Código de Posturas e dá Outras Providências", que
 passa a vigorar com a seguinte redação:
-―CAPÍTULO XIV
+“CAPÍTULO XIV
 DA EXTINÇÃO DE INSETOS E ANIMAIS NOCIVOS
 [...]
 Art. 110-A – Os proprietários, locatários, possuidores ou responsáveis
@@ -144,7 +144,7 @@ regularização a partir da data da publicação da notificação.
 § 5º - No caso de reincidência no descumprimento das disposições da
 presente lei complementar, será automaticamente lavrado o auto de
 infração e aplicada a penalidade, conforme preveem os incisos do
-caput deste artigo.―
+caput deste artigo.“
 Art. 2º - Esta lei entra em vigor na data da sua publicação.
 VER. PAULO ROGÉRIO MATTOS GOMES
 Presidente da Câmara Municipal do Rio Grande

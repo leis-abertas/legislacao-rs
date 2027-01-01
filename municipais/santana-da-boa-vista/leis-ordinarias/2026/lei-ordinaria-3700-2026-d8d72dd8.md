@@ -24,8 +24,8 @@ GARLENO ALVES DA SILVA, Prefeito Municipal de Santana da
 Boa Vista, Estado do Rio Grande do Sul, no uso de suas atribuições
 legais, conferidas pela Lei Orgânica Municipal, FAÇO SABER, que o
 Legislativo Municipal aprovou e eu sanciono a seguinte Lei:
-Art. 1º – Fica denominado oficialmente de ―CRECHE MUNICIPAL
-PROFESSORA LURDES ELENA PINHEIRO DA ROSA‖ a creche
+Art. 1º – Fica denominado oficialmente de “CRECHE MUNICIPAL
+PROFESSORA LURDES ELENA PINHEIRO DA ROSA” a creche
 municipal do Programa Pró Infância no Município de Santana da Boa
 Vista.
 Art. 2º - O Executivo Municipal, na inauguração da Creche

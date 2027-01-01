@@ -84,7 +84,7 @@ Rua Luiz Sparrenberger - lado par; e, ao sudoeste, 54,90m, sendo
 11,20m, com o lote n°. 4 - matricula n°. 32.121, 13,80m, com o lote
 n°. 3 - matrícula n°. 32.120, 13,80m, com o lote n°. 2 - matrícula n°.
 32.119 e 16,10m, com o lote n°. 1 - matrícula n°. 32.118, fechando
-assim a figura geométrica do terreno.‖
+assim a figura geométrica do terreno.”
 Art. 3º As áreas descritas no artigo anterior ficam autorizadas a serem
 utilizadas exclusivamente para programas habitacionais de interesse
 social oficialmente reconhecidos pelo Governo Federal, incluindo o

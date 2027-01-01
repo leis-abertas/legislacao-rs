@@ -35,7 +35,7 @@ prazo mínimo de 48 (quarenta e oito) horas antes.
 7.1 O prazo para instalação dos equipamentos e da fibra óptica,
 configuração e ativação do serviço operacional é de 30 (trinta) dias.
 7.2 A CONTRATADA deverá fornecer todo suporte técnico na
-configuração de todos serviços atrelados com os devidos IP‘s
+configuração de todos serviços atrelados com os devidos IP’s
 públicos, a velocidade, desta forma a CONTRATANTE poderá fazer
 
 Permite à pessoa com transtorno do espectro autista o

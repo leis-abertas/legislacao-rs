@@ -17,11 +17,11 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL N.° 1196 DE 30 DE DEZEMBRO DE 2025.
 
 LEI MUNICIPAL N.° 1196 DE 30 DE DEZEMBRO DE 2025.
-ESTABELECE O PROGRAMA ―PATRULHA DE
+ESTABELECE O PROGRAMA “PATRULHA DE
 OBRAS MECANIZADA DO MUNICÍPIO DE
-MARIANA PIMENTEL‖, DISPÕE SOBRE O
-SERVIÇO ―PORTEIRA PARA DENTRO –
-INFRAESTRUTURA‖,
+MARIANA PIMENTEL”, DISPÕE SOBRE O
+SERVIÇO “PORTEIRA PARA DENTRO –
+INFRAESTRUTURA”,
 REVOGA
 A
 LEI
@@ -35,8 +35,8 @@ promulgo a seguinte Lei:
 CAPÍTULO I
 DA PATRULHA DE OBRAS MECANIZADA E SEU
 GERENCIAMENTO
-Art. 1º Esta Lei dispõe sobre o Programa ―Patrulha de Obras
-Mecanizada do Município de Mariana Pimentel‖, estabelece regras e
+Art. 1º Esta Lei dispõe sobre o Programa “Patrulha de Obras
+Mecanizada do Município de Mariana Pimentel”, estabelece regras e
 diretrizes gerais com a finalidade de realizar melhorias de
 infraestrutura urbana e rural, garantindo maior segurança viária,
 saneamento básico, drenagem, acessibilidade e apoio a pequenas
@@ -62,8 +62,8 @@ CAPÍTULO II
 DO PROGRAMA “PORTEIRA PARA DENTRO
 –
 INFRAESTRUTURA”
-Art. 6º Fica instituído o Programa ―Porteira para Dentro –
-Infraestrutura‖, vinculado à Secretaria Municipal de Obras, destinado
+Art. 6º Fica instituído o Programa “Porteira para Dentro –
+Infraestrutura”, vinculado à Secretaria Municipal de Obras, destinado
 a organizar, regulamentar e executar serviços de apoio em
 infraestrutura básica dentro das propriedades dos munícipes, até o
 limite das áreas residenciais, respeitadas as competências específicas
@@ -208,7 +208,7 @@ DISPOSIÇÕES FINAIS
 Art. 17º As despesas correrão por dotações próprias da LOA, LDO e
 PPA.
 Art. 18º As receitas oriundas de tarifas serão contabilizadas na rubrica
-de ―Outros Serviços‖.
+de “Outros Serviços”.
 Art. 19º O Prefeito poderá regulamentar esta Lei por Decreto,
 especialmente quanto ao valor da hora-máquina, reajustes,
 fiscalização e procedimentos.

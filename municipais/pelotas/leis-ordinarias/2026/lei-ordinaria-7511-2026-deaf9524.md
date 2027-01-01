@@ -20,10 +20,10 @@ LEI Nº 7.511/2026
 Câmara Municipal de Pelotas
 Lei nº 7.511, de 14 de janeiro de 2026.
 Dá nova redação à Lei nº. 7.488, de 24 de outubro de
-2025, que ―Consolida a Legislação do Sistema de
+2025, que “Consolida a Legislação do Sistema de
 Classificação de Cargos, Funções e Salários dos
 Servidores da Câmara Municipal de Pelotas, e dá
-outras providências‖.
+outras providências”.
 O Sr. Presidente da Câmara Municipal de Pelotas, Estado do Rio
 Grande do Sul.
 Faço saber que de acordo com o §4º do art. 86, da Lei Orgânica,
@@ -34,11 +34,11 @@ www.diariomunicipal.com.br/famurs
 98
 
 Rio Grande do Sul , 15 de Janeiro de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul • ANO XVII | Nº 4247
-Art. 1º Cria as alíneas ―t‖, ―u‖, ―v‖ e ―x‖, ao inciso I – Cargos
+Art. 1º Cria as alíneas “t”, “u”, “v” e “x”, ao inciso I – Cargos
 Comissionados - GAL, do parágrafo 3º., do artigo 7º., com as
 seguintes redações:
 
-―Art. 27 …
+“Art. 27 …
 I-…
 h) (04) Assessor Especial da Direção
 i) (01) Diretor de Comunicação
@@ -138,12 +138,12 @@ Legistativo
 Art. 9º Acrescenta, no Anexo IV, da Lei nº. 7.488, de 24 de outubro
 de 2025, as seguintes especificações de funções, para os cargos
 criados no artigo 2º. desta Lei:
-―Chefe de Áudio Visual – CCP-1 – GAL Atribuições:
+“Chefe de Áudio Visual – CCP-1 – GAL Atribuições:
 
 Art. 4º O parágrafo primeiro, e a alínea “a”, do inciso II, do artigo
 27, da Lei nº 7.488, de 24 de outubro de 2025, passa a ter a seguinte
 redação:
-―Art . 27 ...
+“Art . 27 ...
 II - ...
 a) (168) Assessor Parlamentar de Vereadores;”
 
@@ -171,7 +171,7 @@ Comunicação
 Art. 8º Cria, no Anexo III, da Lei nº. 7.488, de 24 de outubro de 2025,
 a seguinte coordenadoria, com os seguintes cargos básicos:
 
-―Art. 27 …
+“Art. 27 …
 I-…
 v) (01) Chefe de Áudio Visual
 x) (01) Chefe de Rádio
@@ -184,7 +184,7 @@ CCPE-2
 
 CCP-6
 
-Art 3º Cria as alíneas ―v‖, ―x‖, ―y‖ e ―z‖, ao inciso I, do artigo 27, da
+Art 3º Cria as alíneas “v”, “x”, “y” e “z”, ao inciso I, do artigo 27, da
 Lei nº. 7.488, de 24 de outubro de 2025, com as seguintes redações.
 
 Enquadramento
@@ -195,7 +195,7 @@ GAT
 
 14
 
-Art. 2º As alíneas ―h‖, ―i‖, ―k‖, ―n‖ ―o‖ e ―q‖, do inciso I, do artigo
+Art. 2º As alíneas “h”, “i”, “k”, “n” “o” e “q”, do inciso I, do artigo
 27, da Lei nº. 7.488, de 24 de outubro de 2025, passam a ter a seguinte
 redação.
 
@@ -216,7 +216,7 @@ GAL
 06
 05
 
-―Art. 7º …
+“Art. 7º …
 Parágrafo 3º …
 II – Cargos Comissionados – GAL
 t) Chefe de Áudio Visual
@@ -238,7 +238,7 @@ por
 
 Art. 6º Cria novo CCP, no inciso II, do Anexo I, da Lei nº. 7.488, de
 24 de outubro de 2025, com a seguinte redação:
-―CCP-6 - 2,05 PBS”
+“CCP-6 - 2,05 PBS”
 Art. 7º Altera, no Anexo II, redação no Grupo de Apoio
 Complementar Legislativo – GAC, no Quadro de Cargos Comissionados, e altera e cria novo CCP no quadro de Nomeação
 pelos Vereadores, mantendo no que não se aqui altera, o texto
@@ -331,19 +331,19 @@ promulgo a seguinte lei.
 Art. 1º Ficam alteradas as redações dos parágrafos 1º e 2º do art. 49 da
 Lei Municipal 5.832 de 02 de setembro de 2011 que passam a contar
 com a seguinte redação:
-―Art. 49. …………………
+“Art. 49. …………………
 ……………………….
 §1º Colocar cartazes sem autorização municipal: multa de 20 (vinte)
 URM;
 §2º Colocar cartazes em desacordo com a autorização: multa de 10
-(vinte) URM.‖
+(vinte) URM.”
 Art. 2º Inclui o parágrafo 3º no 49 da Lei Municipal 5.832 de 02 de
 setembro de 2011 com a seguinte redação:
-―Art. 49. …………………
+“Art. 49. …………………
 ……………………….
 §3º As penalidades previstas no parágrafos anteriores se aplicam à
 toda e qualquer pessoa física, jurídica, entidades, movimentos
-sociais.‖
+sociais.”
 Art. 3º Esta Lei entra em vigor na data da sua publicação.
 
 II - Auxiliar na elaboração de pareceres, relatórios, atas e demais

@@ -22,7 +22,7 @@ Estado do Rio Grande do Sul, no uso de suas atribuições legais
 conferidas pelo Art. 85, III da Lei Orgânica do Município, nos termos
 da Lei 4250/2025, regulamentada pelo Decreto Nº 4732/2025, torna
 público a edição da seguinte lei:
-LEI Nº 4357 de 18 de março de 2026 que ―REAJUSTA BOLSA
+LEI Nº 4357 de 18 de março de 2026 que “REAJUSTA BOLSA
 AUXÍLIO MENSAL AOS ESTÁGIOS DE ESTUDANTES EM
 ÓRGÃOS DA ADMINISTRAÇÃO MUNICIPAL, DE QUE
 TRATA A LEI 2.247/2010, DE 30-07-2010.”

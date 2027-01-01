@@ -70,7 +70,7 @@ Art. 1° Fica o Poder Executivo autorizado a firmar parceria, mediante
 Termo de Colaboração, com a ASSOCIAÇÃO PRÓ-ENSINO EM
 SANTA CRUZ DO SUL, pessoa jurídica, inscrita no CNPJ/MF sob o
 nº 95.438.412/0001-14, com sede nesta cidade, para a execução do
-Projeto ―Escola Inclusiva‖ - PEI, nos termos da Minuta anexa.
+Projeto “Escola Inclusiva” - PEI, nos termos da Minuta anexa.
 
 ALEXSANDER KNAK
 Vice-Prefeito no Exercício do Cargo de Prefeito Municipal

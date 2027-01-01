@@ -82,10 +82,10 @@ Carga horária total (semanal)
 30 horas
 
 § 1º - A remuneração, carga horária e atribuição ao contratado nos
-termos do ―caput‖ deste artigo, serão de acordo com as disposições do
+termos do “caput” deste artigo, serão de acordo com as disposições do
 respectivo Plano de Cargos e Funções, instituídos pelo Município.
 § 2º - Para contratação dos profissionais descritos nos itens 01 e 02 do
-―caput‖, a Secretaria da Administração deverá observar a ordem de
+“caput”, a Secretaria da Administração deverá observar a ordem de
 classificação do Concurso Público 01/2023 e Processos seletivos
 atinentes.
 Art. 2º - A contratação será pelo período de até o final do ano letivo,

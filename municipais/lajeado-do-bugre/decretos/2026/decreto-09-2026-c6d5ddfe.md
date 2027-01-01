@@ -60,7 +60,7 @@ manutenção de veículos (art. 75, I):
 R$ 130.984,20
 II – Dispensa de licitação para outros serviços e compras (art. 75, II):
 R$ 65.492,11
-III – Art. 75, IV, ―c‖:
+III – Art. 75, IV, “c”:
 R$ 392.952,63
 IV – Art. 75, §7º:
 R$ 10.478,74

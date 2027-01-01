@@ -18,7 +18,7 @@ baixado_em: 2026-10-15
 
 LEI MUNICIPAL Nº 3.248/2026, DE 23 DE JANEIRO DE 2026.
 Desafeta e Aliena Imóvel do Município à Indústria de
-Implementos Agrícolas ―Vence Tudo‖ Importações e
+Implementos Agrícolas “Vence Tudo” Importações e
 Exportações Ltda, e dá outras providências.
 
 GABINETE DO PREFEITO DE IBIRUBÁ, EM 23 DE JANEIRO

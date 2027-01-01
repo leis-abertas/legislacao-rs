@@ -29,12 +29,12 @@ a ser desenvolvido nas escolas da rede pública municipal, voltado aos
 adolescentes do Ensino Fundamental.
 Art. 2º. O Programa tem como objetivos:
 
-―INSTITUI O PROGRAMA MUNICIPAL "BANCO
+“INSTITUI O PROGRAMA MUNICIPAL "BANCO
 VERMELHO" E DETERMINA A INSTALAÇÃO
 DE BANCOS VERMELHOS EM ESPAÇOS
 PÚBLICOS DO MUNICÍPIO DE ALVORADA
 COMO MEDIDA DE CONSCIENTIZAÇÃO E
-COMBATE À VIOLÊNCIA DOMÉSTICA.‖
+COMBATE À VIOLÊNCIA DOMÉSTICA.”
 DOUGLAS MARTELLO DE SOUZA SILVEIRA, Prefeito
 Municipal de Alvorada, no uso de suas atribuições legais, faz saber
 em cumprimento ao art. 49, inciso IV da Lei Orgânica Municipal que

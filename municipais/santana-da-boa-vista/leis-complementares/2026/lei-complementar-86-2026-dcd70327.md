@@ -46,7 +46,7 @@ urbanísticas pertinentes, bem como o cumprimento das obrigações
 legais vigentes.” (NR)
 Art. 2º - Esta lei complementar entra em vigor na data de sua
 publicação.
-Sant‘Ana do Livramento, 06 de abril de 2026.
+Sant’Ana do Livramento, 06 de abril de 2026.
 EVANDRO GUTEBIER MACHADO
 Prefeito Municipal
 

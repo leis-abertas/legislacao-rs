@@ -27,13 +27,13 @@ Art. 1º Fica alterado o art. 1º da Lei nº 3.104, de 02 de agosto de 2022,
 que estabelece piso salarial para os empregos públicos de Agentes
 Comunitários de Saúde e Agentes de Combate as Endemias, passando
 a viger com a seguinte redação:
-―Art. 1º Fica estabelecido que o piso salarial para os empregos
+“Art. 1º Fica estabelecido que o piso salarial para os empregos
 públicos de Agentes Comunitário de Saúde e Agentes de Combate as
 Endemias, baseado na Emenda Constitucional n.º 120, de 5 de maio
-de 2022, a qual ―acrescenta §§ 7º, 8º, 9º, 10 e 11 ao art. 198 da
-Constituição Federal‖, passa a ser de R$ 3.242,00 (três mil e duzentos
+de 2022, a qual “acrescenta §§ 7º, 8º, 9º, 10 e 11 ao art. 198 da
+Constituição Federal”, passa a ser de R$ 3.242,00 (três mil e duzentos
 e quarenta e dois reais).
-....‖
+....”
 Art. 2º Fica revogada a Lei n.º 3.283, de 13 de janeiro de 2025.
 Art. 3º A presente lei entra em vigor na data de sua publicação, com
 efeitos a contar do dia 01 de janeiro de 2026.

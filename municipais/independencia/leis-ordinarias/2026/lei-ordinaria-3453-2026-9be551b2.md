@@ -42,10 +42,10 @@ Padrão
 04
 05
 
-―Art. 2ºO quadro excedente de que trata essa Lei é integrado pelas categorias funcionais, com números de cargos e padrões de vencimento abaixo
+“Art. 2ºO quadro excedente de que trata essa Lei é integrado pelas categorias funcionais, com números de cargos e padrões de vencimento abaixo
 relacionados e com as especificações constantes em anexo desta Lei:
 Art. 3º Os vencimentos dos cargos serão obtidos através da multiplicação dos coeficientes, relacionados no quadro abaixo, atribuídos pela Lei
-Municipal n.º 3.422/2025.‖
+Municipal n.º 3.422/2025.”
 PADRÃO
 01
 02

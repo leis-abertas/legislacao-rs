@@ -30,7 +30,7 @@ FAÇO SABER, em cumprimento ao disposto no inciso V, do artigo
 eu sanciono e promulgo a seguinte Lei:
 Art. 1º Fica alterado o art. 9º, da Lei Complementar nº 738, de 04 de
 abril de 2019, que passa a viger com a seguinte redação:
-―Art. 9º A investidura em cargo público ocorrerá com a posse.
+“Art. 9º A investidura em cargo público ocorrerá com a posse.
 Parágrafo único. São requisitos básicos para ingresso no serviço
 público municipal:
 I – ser brasileiro, nato ou naturalizado, ou estrangeiro, na forma da lei;

@@ -21,17 +21,17 @@ LEI Nº4.585 DE 11 DE MARÇO DE 2026
 SECRETARIA DA ADMINISTRAÇÃO
 LEI Nº4.584 DE 11 DE MARÇO DE 2026
 
-―INSTITUI A SEMANA MUNICIPAL DE
+“INSTITUI A SEMANA MUNICIPAL DE
 COMBATE AO FEMINICÍDIO, NO ÂMBITO DO
 MUNCÍPIO DE ARROIO DOS RATOS, E DÁ
-OUTRAS PROVIDÊNCIAS.‖
+OUTRAS PROVIDÊNCIAS.”
 
-―INSTITUI O PROGRAMA MUNICIPAL ‗ADOTE
-UM PONTO DE ÔNIBUS‘, DESTINADO À
+“INSTITUI O PROGRAMA MUNICIPAL ‘ADOTE
+UM PONTO DE ÔNIBUS’, DESTINADO À
 ADOÇÃO DE PONTOS DE PARADA DE
 TRANSPORTE COLETIVO URBANO POR
 PESSOAS FÍSICAS OU JURÍDICAS, E DÁ
-OUTRAS PROVIDÊNCIAS.‖
+OUTRAS PROVIDÊNCIAS.”
 
 DARCI RENATO FEITEN, Prefeito Municipal de Arroio dos Ratos
 - RS, no uso de suas atribuições legais,
@@ -69,8 +69,8 @@ atividades:
 I - Palestras, seminários, workshops e rodas de conversa sobre o tema;
 II - Campanhas educativas e de conscientização;
 
-Art. 1º - Fica instituído o Programa Municipal ―Adote um Ponto de
-Ônibus‖, com a finalidade de permitir que pessoas físicas ou jurídicas
+Art. 1º - Fica instituído o Programa Municipal “Adote um Ponto de
+Ônibus”, com a finalidade de permitir que pessoas físicas ou jurídicas
 adotem pontos de ônibus do Município de Arroio dos Ratos, para fins
 de manutenção, conservação, melhoria e embelezamento dos espaços.
 Art. 2º.- A adoção poderá ser feita mediante termo de cooperação
@@ -86,8 +86,8 @@ vigentes.
 Art. 4º.-Como contrapartida, o adotante poderá instalar, em local
 visível no ponto de ônibus, uma placa publicitária padrão, com a
 seguinte inscrição:
-―Este ponto de ônibus é cuidado por [Nome do adotante]. Apoie o
-comércio local.‖
+“Este ponto de ônibus é cuidado por [Nome do adotante]. Apoie o
+comércio local.”
 
 www.diariomunicipal.com.br/famurs
 

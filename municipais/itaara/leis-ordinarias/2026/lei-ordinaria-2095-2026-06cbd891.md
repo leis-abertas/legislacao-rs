@@ -52,9 +52,9 @@ Secretária de Planejamento e Gestão
 
 Art. 12. O art. 39, da Lei Complementar nº 9, de 31 de dezembro de
 2019, passa a vigorar com a seguinte redação:
-―Art. 39. Com exceção dos casos expressamente previstos nesta Lei
+“Art. 39. Com exceção dos casos expressamente previstos nesta Lei
 Complementar, a isenção do imposto não acarreta a isenção de outros
-tributos.‖
+tributos.”
 Art. 13. Esta Lei entra em vigor na data de sua publicação, com
 exceção do previsto nos arts. 10, 11 e 12, que terão vigência a partir
 de data prevista em decreto do Chefe do Poder Executivo.

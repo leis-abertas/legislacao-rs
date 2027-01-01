@@ -41,9 +41,9 @@ AUGUSTO PESTANA/RS, usando das atribuições que me são
 conferidas por lei, faço saber que a Câmara Municipal de Vereadores
 aprovou e eu sanciono e promulgo a seguinte:
 
-―Art. 27 – O valor do padrão de referência é fixado em R$ 1.464,22
+“Art. 27 – O valor do padrão de referência é fixado em R$ 1.464,22
 (um mil, quatrocentos e sessenta e quatro reais e vinte e dois
-centavos).‖
+centavos).”
 Art. 3º Fica o Poder Executivo autorizado a complementar a
 remuneração dos ocupantes de cargos que recebem menos que um
 salário mínimo nacional, a fim de cumprir o disposto no artigo 7º,

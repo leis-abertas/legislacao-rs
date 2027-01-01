@@ -20,7 +20,7 @@ LEI Nº 5.551 DE 01 DE OUTUBRO DE 2025
 MUNICÍPIO DE BOM RETIRO DO SUL
 GABINETE DO PREFEITO
 LEI Nº 5.551 DE 01 DE OUTUBRO DE 2025
-―Autoriza o Poder Executivo Municipal a abrir Crédito Adicional Suplementar no Orçamento Municipal e dá outras providências.‖
+“Autoriza o Poder Executivo Municipal a abrir Crédito Adicional Suplementar no Orçamento Municipal e dá outras providências.”
 
 www.diariomunicipal.com.br/famurs
 

@@ -18,9 +18,9 @@ baixado_em: 2026-10-15
 
 LEI COMPLEMENTAR Nº 167, DE 30 DE MARÇO DE 2026
 Altera dispositivos da Lei Complementar n.º 035, de
-7 de outubro de 2005, que ―Dispõe sobre o Regime
+7 de outubro de 2005, que “Dispõe sobre o Regime
 Jurídico dos Servidores Públicos do Municípioe dá
-outras providências‖.
+outras providências”.
 O PREFEITO MUNICIPAL de Santo Antônio da Patrulha, no uso das
 atribuições que lhe confere o art. 53, inciso IV, da Lei Orgânica do
 Município,

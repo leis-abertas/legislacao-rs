@@ -34,7 +34,7 @@ do Rio Grande do Sul, em cumprimento ao disposto no art. 58 da Lei
 Orgânica do Município:
 FAÇO SABER que o Poder Legislativo aprovou e eu sanciono e
 promulgo a seguinte Lei:
-Art. 1º Fica denominado ―Jardim Esperança‖ o loteamento
+Art. 1º Fica denominado “Jardim Esperança” o loteamento
 habitacional localizado no Bairro São João, nos arredores do polo
 industrial, destinado à construção de moradias para as famílias
 atingidas pelas enchentes que assolaram o Município.

@@ -42,7 +42,7 @@ www.diariomunicipal.com.br/famurs
 Art. 2º Fica alterado o inciso III, do §2º, do artigo 7º, da Lei
 Complementar nº 721, de 20 de julho de 2018, que passa a viger com
 a seguinte redação:
-―III - maternidade, por até 180 (cento e oitenta) dias, e paternidade,
+“III - maternidade, por até 180 (cento e oitenta) dias, e paternidade,
 por até 20 (vinte) dias, e licença adoção pelos mesmos prazos.”
 Art. 3º Esta Lei Complementar entra em vigor na data de sua
 publicação, com efeitos legais retroativos a contar de 01 de março de

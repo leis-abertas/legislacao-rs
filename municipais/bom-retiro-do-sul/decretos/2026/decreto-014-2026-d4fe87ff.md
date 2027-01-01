@@ -18,7 +18,7 @@ baixado_em: 2026-10-15
 
 DECRETO N° 014/2026
 DECRETO Nº 014/2026
-―Abre Crédito Adicional Especial no Orçamento Municipal e dá outras providências.‖
+“Abre Crédito Adicional Especial no Orçamento Municipal e dá outras providências.”
 CELSO PAZUCH, Prefeito Municipal de Bom Retiro do Sul, Estado do Rio Grande do Sul, no uso de suas atribuições legais e de conformidade com a Lei Municipal nº 5.627, de 24 de abril de 2026.
 DECRETA:
 Art. 1º Fica o Poder Executivo Municipal autorizado abrir Crédito Adicional Especial no valor de R$ 25.389,99 (vinte cinco mil, trezentos e oitenta e nove reais e noventa e nove centavos) no Orçamento Municipal,

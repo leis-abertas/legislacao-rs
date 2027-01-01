@@ -28,7 +28,7 @@ II – Cargos Comissionados – GAL
 y) Controlador;
 z) Operador;
 aa) Assessora Jurídica da Procuradoria da Mulher;
-bb) Assessora Técnica da Procuradoria da Mulher.‖
+bb) Assessora Técnica da Procuradoria da Mulher.”
 Art 2º Cria o parágrafo 4º, do artigo 7º, com a seguinte redação:
 
 Dispõe sobre o reajuste do valor do vale-alimentação
@@ -45,7 +45,7 @@ reajustado a partir de 1º de fevereiro de 2026, no percentual de
 12,886770% (doze vírgula oito oito seis sete sete zero por cento),
 índice este apurado do período de janeiro de 2023 a dezembro de
 2025, mais 5% (cinco por cento), a título de ganho real.
-Parágrafo único. O disposto no ―caput‖ deste artigo se dá como forma
+Parágrafo único. O disposto no “caput” deste artigo se dá como forma
 de recomposição do poder de compra e valorização do benefício.
 Art. 2º As despesas decorrentes desta Lei correrão à conta das
 dotações orçamentárias próprias.
@@ -54,21 +54,21 @@ seus efeitos a contar de 1º de fevereiro de 2026, sendo revogadas as
 disposições em contrário.
 Unidade de Apoio Legislativo, 02 de abril de 2026.
 
-―Art. 7º……………………………….
+“Art. 7º……………………………….
 ………………………………………..
 ………………………………………..
 §4º O cargo de Assessora Jurídica da Procuradoria da Mulher será
 exercido exclusivamente por mulher advogada, em razão da finalidade
-institucional do órgão e da natureza das atribuições desempenhadas.‖
-Art 3º Cria as alíneas ―y‖, ―z‖, ―aa‖ e ―bb‖ ao inciso I, do artigo 27, da
+institucional do órgão e da natureza das atribuições desempenhadas.”
+Art 3º Cria as alíneas “y”, “z”, “aa” e “bb” ao inciso I, do artigo 27, da
 Lei nº. 7.488, de 24 de outubro de 2025, com as seguintes redações:
-―Art. 27 ……………………..
+“Art. 27 ……………………..
 I - …………………………..
 ……………………………..
 y) Controlador;
 z) Operador;
 aa) Assessora Jurídica da Procuradoria da Mulher;
-bb) Assessora Técnica da Procuradoria da Mulher.‖
+bb) Assessora Técnica da Procuradoria da Mulher.”
 Art. 4º Altera e cria, no Anexo II, no Quadro de Cargos Comissionados, novo CCP, mantendo no que não se aqui altera, o
 texto original:
 Quadro de Cargos – Comissionados
@@ -98,7 +98,7 @@ O Sr. Presidente da Câmara Municipal de Pelotas, Estado do Rio
 Grande do Sul.
 Faço saber que de acordo com o §4º do art. 86, da Lei Orgânica,
 promulgo a seguinte lei.
-Art. 1º Cria as alíneas ―y‖, ―z‖, ―aa‖ e ―bb‖, ao inciso I – Cargos
+Art. 1º Cria as alíneas “y”, “z”, “aa” e “bb”, ao inciso I – Cargos
 Comissionados - GAL, do parágrafo 3, do artigo 7º, com as seguintes
 redações:
 
@@ -199,10 +199,10 @@ CCP - 3
 
 Lei nº 7.527, de 02 de Abril de 2026.
 Dá nova redação à Lei nº. 7.488, de 24 de outubro de
-2025, que ―Consolida a Legislação do Sistema de
+2025, que “Consolida a Legislação do Sistema de
 Classificação de Cargos, Funções e Salários dos
 Servidores da Câmara Municipal de Pelotas, e dá
-outras providências‖.
+outras providências”.
 
 Denominação
 Grupo

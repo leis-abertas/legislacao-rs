@@ -27,10 +27,10 @@ Estado do Rio Grande do Sul, no uso de suas atribuições legais
 conferidas pelo Art. 85, III da Lei Orgânica do Município, nos termos
 da Lei 4250/2025, regulamentada pelo Decreto Nº 4732/2025, torna
 público a edição da seguinte legislação
-LEI Nº 4324 de 13 de janeiro de 2026 que ―CONCEDE REVISÃO
+LEI Nº 4324 de 13 de janeiro de 2026 que “CONCEDE REVISÃO
 GERAL SALARIAL AOS SERVIDORES ATIVOS, INATIVOS
 E PENSIONISTAS DO QUADRO GERAL E MAGISTÉRIO DO
-MUNICÍPIO DE C IB TÉ E DÁ OUTR S PROVIDÊNCI S.‖
+MUNICÍPIO DE C IB TÉ E DÁ OUTR S PROVIDÊNCI S.”
 A íntegra do documento encontra-se disponível junto no
 site:www.caibate.rs.gov.br, e a título informativo no Painel de
 Publicações Oficiais da Prefeitura Municipal de Caibaté.
@@ -41,9 +41,9 @@ Estado do Rio Grande do Sul, no uso de suas atribuições legais
 conferidas pelo Art. 85, III da Lei Orgânica do Município, nos termos
 da Lei 4250/2025, regulamentada pelo Decreto Nº 4732/2025, torna
 público a edição da seguinte legislação
-LEI Nº 4327 de 13 de janeiro de 2026 que ―Concede Reajuste Aos
+LEI Nº 4327 de 13 de janeiro de 2026 que “Concede Reajuste Aos
 Vencimentos Dos Servidores Efetivos Do Poder Legislativo E Dá
-Outras Providências.‖
+Outras Providências.”
 A íntegra do documento encontra-se disponível junto no
 site:www.caibate.rs.gov.br, e a título informativo no Painel de
 Publicações Oficiais da Prefeitura Municipal de Caibaté.

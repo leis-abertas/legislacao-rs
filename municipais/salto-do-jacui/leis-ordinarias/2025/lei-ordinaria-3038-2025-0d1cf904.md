@@ -219,7 +219,7 @@ RECURSOS VINCULADOS
 
 DESPESAS CORRENTES
 3.0.00.00.00.00
-Pessoal e Encargos Sociais – exceto modalidade ―91‖ 3.1.00.00.00.00
+Pessoal e Encargos Sociais – exceto modalidade “91” 3.1.00.00.00.00
 Pessoal
 e
 Encargos
@@ -227,26 +227,26 @@ Social
 Operações
 3.1.91.00.00.00
 Intraorçamentárias
-Juros e Encargos da Dívida - exceto modalidade ―91‖ 3.2.00.00.00.00
+Juros e Encargos da Dívida - exceto modalidade “91” 3.2.00.00.00.00
 Juros e Encargos da Dívida - Operações
 3.2.91.00.00.00
 Intraorçamentárias
-Outras Despesas Correntes - exceto modalidade ―91‖ 3.3.00.00.00.00
+Outras Despesas Correntes - exceto modalidade “91” 3.3.00.00.00.00
 Outras Despesas Correntes
 3.3.91.00.00.00
 Operações Intraorçamentárias
 DESPESAS DE CAPITAL
 4.0.00.00.00.00
-Investimentos - exceto modalidade ―91‖
+Investimentos - exceto modalidade “91”
 4.4.00.00.00.00
 Investimentos –
 4.4.91.00.00.00
 Op.Intraorçamentárias
-Inversões Financeiras - exceto modalidade ―91‖
+Inversões Financeiras - exceto modalidade “91”
 4.5.00.00.00.00
 Inversões Financeiras – Op.Intraorçamentárias.
 4.5.91.00.00.00
-Amortização da Dívida - exceto modalidade ―91‖
+Amortização da Dívida - exceto modalidade “91”
 4.6.00.00.00.00
 Amortização da Dívida –
 4.6.91.00.00.00

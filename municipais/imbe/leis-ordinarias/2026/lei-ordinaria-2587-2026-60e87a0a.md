@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 2.587, DE 12 DE MARÇO DE 2026.
 
 LEI MUNICIPAL Nº 2.587, DE 12 DE MARÇO DE 2026.
-―AUTORIZA
+“AUTORIZA
 O
 PODER
 EXECUTIVO
@@ -25,7 +25,7 @@ MUNICIPAL A CONTRATAR OPERAÇÃO DE
 CRÉDITO JUNTO À CAIXA ECONÔMICA
 FEDERAL, NO ÂMBITO DO FUNDO NACIONAL
 DE INVESTIMENTO EM INFRAESTRUTURA
-SOCIAL – FIIS E DÁ OUTRAS PROVIDÊNCIAS.‖
+SOCIAL – FIIS E DÁ OUTRAS PROVIDÊNCIAS.”
 O POVO DO MUNICÍPIO DE IMBÉ, ESTADO DO RIO
 GRANDE DO SUL, POR SEUS REPRESENTANTES NA
 CÂMARA MUNICIPAL APROVOU, E EU, PREFEITO
@@ -36,8 +36,8 @@ ANO XVIII | Nº 4287
 
 SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO
 LEI MUNICIPAL Nº 2.588, DE 12 DE MARÇO DE 2026.
-―DECLARA DE UTILIDADE PÚBLICA A
-ASSOCIAÇÃO EDUCACIONAL GANGA YOGA.‖
+“DECLARA DE UTILIDADE PÚBLICA A
+ASSOCIAÇÃO EDUCACIONAL GANGA YOGA.”
 O POVO DO MUNICÍPIO DE IMBÉ, ESTADO DO RIO
 GRANDE DO SUL, POR SEUS REPRESENTANTES NA
 CÂMARA MUNICIPAL APROVOU, E EU, PREFEITO
@@ -64,8 +64,8 @@ nº 101, de 4 de maio de 2000.
 Art. 2º Para pagamento do principal, juros, tarifas bancárias e outros
 encargos da operação de crédito de que trata esta Lei, fica o Poder
 Executivo Municipal autorizado a ceder ou vincular em garantia, em
-caráter irrevogável e irretratável, a modo "pro solvendo‖, as receitas a
-que se referem o Art. 159, Inciso I, alíneas "b‖, "d‖, "e‖ e "f‖, nos
+caráter irrevogável e irretratável, a modo "pro solvendo”, as receitas a
+que se referem o Art. 159, Inciso I, alíneas "b”, "d”, "e” e "f”, nos
 termos do Art. 167, IV, todos da Constituição Federal, ou outros
 recursos que, com idêntica finalidade, venham a substituí-los, bem
 como outras garantias admitidas em direito.

@@ -18,18 +18,18 @@ baixado_em: 2026-10-15
 
 LEI N° 10.928, DE 20 DE FEVEREIRO DE 2026
 Altera dispositivos da Lei Municipal nº 10.737, de 14
-de outubro de 2025, que ―Dispõe sobre a Lei de
-Diretrizes Orçamentárias para o exercício de 2026.‖
+de outubro de 2025, que “Dispõe sobre a Lei de
+Diretrizes Orçamentárias para o exercício de 2026.”
 O PREFEITO MUNICIPAL de Santo Antônio da Patrulha, no uso das
 atribuições que lhe confere o art. 53, inciso IV, da Lei Orgânica do
 Município,
 FAÇO SABER que a Câmara Municipal aprovou e eu sanciono e
 promulgo a seguinte Lei:
 Art. 1° Fica alterado o inciso I , do artigo 26, da Lei n.º 10.737, de 14
-de outubro de 2025, que ―Dispõe sobre a Lei de Diretrizes
+de outubro de 2025, que “Dispõe sobre a Lei de Diretrizes
 Orçamentárias para o exercício de 2026", que passa (ou passam) a
 vigorar com a seguinte redação:
-―I – no Poder Executivo:
+“I – no Poder Executivo:
 a) nomeação de servidores para os cargos de Agente Sanitário 2
 vagas; Assistente Social 1 vaga; Atendente de Farmácia 1 vaga;
 Auxiliar de Serviços Técnicos 1 vaga, Cirurgião Dentista 20hs 4

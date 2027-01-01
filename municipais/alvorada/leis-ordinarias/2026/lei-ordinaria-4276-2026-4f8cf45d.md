@@ -17,8 +17,8 @@ baixado_em: 2026-10-15
 # LEI MUNICIPAL Nº 4.276, DE 10 DE ABRIL DE 2026.
 
 LEI MUNICIPAL Nº 4.276, DE 10 DE ABRIL DE 2026.
-―ALTERA OBRIGAÇÃO ACESSÓRIA RELATIVA
-à NOTIFICAÇÃO DE LANÇAMENTO DO ITBI.‖
+“ALTERA OBRIGAÇÃO ACESSÓRIA RELATIVA
+à NOTIFICAÇÃO DE LANÇAMENTO DO ITBI.”
 DOUGLAS MARTELLO DE SOUZA SILVEIRA, Prefeito
 Municipal de Alvorada, no uso de suas atribuições legais, faz saber
 em cumprimento ao art. 49, inciso IV da Lei Orgânica Municipal que
@@ -32,7 +32,7 @@ www.diariomunicipal.com.br/famurs
 Art. 1°. Art. 1º O art. 90 da Lei Municipal nº 2.586, de 26 de
 dezembro de 2012 - Código Tributário do Município de Alvorada,
 passa a vigorar com a seguinte redação:
-―Art. 90. (...)
+“Art. 90. (...)
 (...)
 § 1º No momento da notificação do lançamento do imposto, o sujeito
 passivo será cientificado da existência de eventuais créditos em aberto
@@ -53,7 +53,7 @@ créditos tributários em aberto a que teve ciência, hipótese em que
 ficarão suspensos os efeitos da confissão da dívida até a decisão
 definitiva na esfera administrativa, sem prejuízo do lançamento do
 ITBI e da liberação da respectiva guia, observada a legislação
-aplicável.‖
+aplicável.”
 
 3.4.4.90.52
 –

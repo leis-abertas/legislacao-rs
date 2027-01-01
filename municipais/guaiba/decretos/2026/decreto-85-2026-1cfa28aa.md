@@ -20,7 +20,7 @@ DECRETO Nº 85/2026
 DECRETO Nº 85/2026
 Abre Crédito Adicional Especial no valor de R$ 6.000,00 (SEIS MIL REAIS), e dá outras providências.
 O Prefeito Municipal de GUAÍBA, RIO GRANDE DO SUL, no uso de suas atribuições legais e de acordo com a Lei nº 4897, art. 3º, inciso III,
-alínea ―a‖, de 25 de março de 2026,
+alínea “a”, de 25 de março de 2026,
 DECRETA:
 Art. 1º - Abre no orçamento vigente o crédito adicional de caráter especial no valor global de R$ 1.000,00 (UM MIL REAIS), sob a seguinte
 classificação econômica e programática:

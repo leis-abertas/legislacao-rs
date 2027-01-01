@@ -62,8 +62,8 @@ reduzido 61, no montante de R$ 500,00 (Quinhentos reais).
 DEFESA CIVIL, do Anexo de Metas Prioritárias da Lei de Diretrizes
 Orçamentárias 2026 (Lei nº 10.181, de 02/12/2025) e no Plano
 Plurianual 2026 – 2029 (Lei nº 10.055, de 19/08/2025) o Projeto
-―EXPANSÃO E APERFEIÇOAMENTO DAS AÇÕES DA DEFESA
-CIVIL‖, para a Secretaria Municipal de Segurança e Trânsito.
+“EXPANSÃO E APERFEIÇOAMENTO DAS AÇÕES DA DEFESA
+CIVIL”, para a Secretaria Municipal de Segurança e Trânsito.
 
 Art. 1º Fica o Poder Executivo autorizado a abrir crédito especial no
 montante de R$ 320.000,00 (trezentos e vinte mil reais), através da
